@@ -1,0 +1,86 @@
+[
+    {
+        "saved_from": "5.1 Introduction to Market Failure",
+        "for": "public goods / common access resources chapters",
+        "text": "Public goods have which two characteristics?",
+        "video_start_in_5_1": 299,
+        "answers": [
+            {
+                "text": "Rivalrous and excludable",
+                "is_correct": false
+            },
+            {
+                "text": "Rivalrous and non-excludable",
+                "is_correct": false
+            },
+            {
+                "text": "Non-rivalrous and excludable",
+                "is_correct": false
+            },
+            {
+                "text": "Non-rivalrous and non-excludable",
+                "is_correct": true
+            },
+            {
+                "text": "Scarce and expensive",
+                "is_correct": false
+            }
+        ]
+    },
+    {
+        "saved_from": "5.1 Introduction to Market Failure",
+        "for": "public goods / common access resources chapters",
+        "text": "The free rider problem is most closely associated with which type of market failure?",
+        "video_start_in_5_1": 315,
+        "answers": [
+            {
+                "text": "Monopoly",
+                "is_correct": false
+            },
+            {
+                "text": "Public goods",
+                "is_correct": true
+            },
+            {
+                "text": "Negative externalities of production",
+                "is_correct": false
+            },
+            {
+                "text": "Price floors",
+                "is_correct": false
+            },
+            {
+                "text": "Demerit goods",
+                "is_correct": false
+            }
+        ]
+    },
+    {
+        "saved_from": "5.1 Introduction to Market Failure",
+        "for": "public goods / common access resources chapters",
+        "text": "Ocean fish stocks are often overfished because they are",
+        "video_start_in_5_1": 247,
+        "answers": [
+            {
+                "text": "rivalrous and non-excludable common access resources",
+                "is_correct": true
+            },
+            {
+                "text": "non-rivalrous public goods",
+                "is_correct": false
+            },
+            {
+                "text": "produced by a monopoly",
+                "is_correct": false
+            },
+            {
+                "text": "subject to a binding price ceiling",
+                "is_correct": false
+            },
+            {
+                "text": "goods with a positive externality of consumption",
+                "is_correct": false
+            }
+        ]
+    }
+]
