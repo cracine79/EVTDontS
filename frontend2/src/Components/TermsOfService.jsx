@@ -14,7 +14,7 @@ export const TermsOfService = () => {
                 </div>
                 <div className='sm:w-5/12 w-5/6 mb-20'>
                     <div className='my-4'>
-                        Welcome to <strong>Economics Videos That Don't Suck</strong> ('we', 'our', 'us')  By using our website www.evtds.com (the "Site") and signing up for an account, you agree to comply with and be bound by the following Terms of Service ("Terms"). If you do not agree with these Terms, please do not use our Site.
+                        Welcome to <strong>Economics Videos That Don't Suck</strong> ('we', 'our', 'us')  By using our website www.economicsvideos.com (the "Site") and signing up for an account, you agree to comply with and be bound by the following Terms of Service ("Terms"). If you do not agree with these Terms, please do not use our Site.
                     </div>
                     <div>
                     These Terms govern your access to and use of our services, including signing up for an account, watching videos, taking quizzes, and interacting with our features.

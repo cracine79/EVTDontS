@@ -9,12 +9,12 @@ export const PrivacyPolicy = () => {
         <div className='w-full flex flex-col  items-center  mt-28'>
             <div className='sm:w-1/2 w-5/6 flex flex-col  items-center'>
                 <div className='mt-12 text-4xl font-bold'>Privacy Policy</div>
-                <div className='mt-2 text-green-800'>Effective December 12, 2024</div>
+                <div className='mt-2 '>Effective December 2, 2026</div>
             </div>
           
             <div className='sm:w-5/12 w-5/6 mb-20'>
                 <div className='my-4'>
-                    At Economics Videos That Don't Suck ("we", "our", "us"), we are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and share information about you when you visit our website www.evtds.com (the "Site").
+                    At Economics Videos That Don't Suck ("we", "our", "us"), we are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and share information about you when you visit our website www.economicsvideos.com (the "Site").
                 </div>
                 <div>
                 By using our Site, you consent to the practices outlined in this Privacy Policy. If you do not agree with this policy, please do not use our Site.
@@ -24,8 +24,9 @@ export const PrivacyPolicy = () => {
                 <div className='mt-4'>We collect the following types of information when you visit our Site:</div>
                 <ul className='list-disc ml-8'>
                     <li className='my-2'><span className='font-bold'>Personal Information</span>: This includes information that you provide directly to us, such as your name, email address, and any other information you submit through contact forms, newsletters, or account registration.</li>
-                    <li><span className='font-bold'>Usage Data</span>: We may automatically collect certain information about your device and usage of the Site, such as your IP address, browser type, pages visited,  time spent on the Site, as well as recording types of questions answered and quiz scores. This information is typically collected through cookies and other tracking technologies.</li>
-                    <li className='my-2'><span className='font-bold'>Cookies</span>: We use cookies to enhance your experience on our Site. Cookies are small text files placed on your device to remember your preferences and track usage patterns. You can control cookie settings through your browser, but disabling cookies may affect your experience.</li>
+                    <li><span className='font-bold'>Usage Data</span>: We automatically collect limited information about how the Site is used, such as pages visited, the referring website, browser and device type, and approximate country. We use a privacy-friendly analytics service that does not use cookies and does not track you across other websites. When you are logged in, we also record the questions you answer and your quiz scores so we can show you your progress and feedback.</li>
+                    <li className='my-2'><span className='font-bold'>Cookies and Local Storage</span>: We do not use advertising or tracking cookies. When you log in, we store a login token in your browser's local storage to keep you signed in, and we remember small preferences, such as whether you have seen the dashboard tutorial. These are needed for the Site to work and are not used to track you. You can clear them at any time through your browser settings; doing so will log you out.</li>
+                    <li><span className='font-bold'>Embedded Videos</span>: Some pages include YouTube videos, which we load in YouTube's privacy-enhanced mode. YouTube does not store information about you from our pages unless you play a video. Once you play one, YouTube's own privacy policy applies.</li>
                </ul>
 
                <div className='text-2xl mt-8'>2. How We Use Your Information</div>

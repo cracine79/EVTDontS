@@ -101,7 +101,7 @@ const RewatchPlayer = ({ clip, onClose }) => {
                 </div>
                 <div className="aspect-video bg-black">
                     <iframe className="w-full h-full" title={clip.chapter}
-                        src={`https://www.youtube.com/embed/${clip.yt}?start=${clip.start}&autoplay=1&rel=0`}
+                        src={`https://www.youtube-nocookie.com/embed/${clip.yt}?start=${clip.start}&autoplay=1&rel=0`}
                         allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen></iframe>
                 </div>
                 <div className="px-5 py-3 flex flex-wrap items-center gap-3 text-sm">
