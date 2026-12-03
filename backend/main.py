@@ -44,6 +44,14 @@ def create_app(config):
         # see each visitor's real IP (not the router's) and URLs are built as https
         app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
         migrate_directory = 'backend/migrations'
+
+        # Send any plain-http visit to https. Squarespace's domain forwards (evtds.com, bare
+        # economicsvideos.com) land on http://www..., so the site itself has to do the upgrade.
+        @app.before_request
+        def force_https():
+            if not request.is_secure:
+                code = 301 if request.method in ('GET', 'HEAD') else 308  # 308 keeps POST bodies
+                return redirect(request.url.replace('http://', 'https://', 1), code=code)
     else:
         migrate_directory = 'migrations'
     
