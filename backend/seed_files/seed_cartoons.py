@@ -19,6 +19,14 @@ def seed_cartoons():
     chapter2_1.quiz_blurb_img_url='https://evtds-seeds.s3.us-east-2.amazonaws.com/Demand+cartoon.jpeg'
     chapter2_1a = db.session.get(Chapter, 9)
     chapter2_1a.quiz_blurb_img_url='https://evtds-seeds.s3.us-east-2.amazonaws.com/Shifts+to+demand.jpeg'
+    chapter2_2 = db.session.get(Chapter, 10)
+    chapter2_2.quiz_blurb_img_url='https://evtds-seeds.s3.us-east-2.amazonaws.com/supply+.png'
+    chapter2_2a = db.session.get(Chapter, 11)
+    chapter2_2a.quiz_blurb_img_url='https://evtds-seeds.s3.us-east-2.amazonaws.com/Shifts+to+supply.jpeg'
+    chapter2_3 = db.session.get(Chapter, 12)
+    chapter2_3.quiz_blurb_img_url='https://evtds-seeds.s3.us-east-2.amazonaws.com/equilibrium.jpeg'
+    chapter2_6a = db.session.get(Chapter, 15)
+    chapter2_6a.quiz_blurb_img_url='https://evtds-seeds.s3.us-east-2.amazonaws.com/Marginal+Benefit+and+Demand.jpeg'
 
     db.session.commit()
 
