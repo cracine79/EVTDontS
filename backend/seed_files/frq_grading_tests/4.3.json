@@ -1,0 +1,371 @@
+{
+ "chapter": "4.3 Price Ceilings",
+ "source": "Owner scored in the \"4.3 Price Ceilings — FRQ grading test\" doc (2026-12-04); every score matched the pre-filled rubric guesses.",
+ "items": [
+  {
+   "id": "1d-1",
+   "frq": "Bread",
+   "part": "d",
+   "answer": "70 − 30 = 40",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Equilibrium, where Demand crosses Supply: quantity 50, price $7.\nSupply at the $5 price ceiling (quantity supplied): quantity 30, price $5.\nDemand at the $5 price ceiling (quantity demanded): quantity 70, price $5.\nDemand at the quantity supplied (highest price a buyer would pay): quantity 30, price $9.\nMarked point at quantity 50, price $7 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled PC, QS).\nMarked point at quantity 70, price $5 (labeled PC, QD).\nMarked point at quantity 30, price $9 (labeled QS)."
+  },
+  {
+   "id": "1d-2",
+   "frq": "Bread",
+   "part": "d",
+   "answer": "40",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Equilibrium, where Demand crosses Supply: quantity 50, price $7.\nSupply at the $5 price ceiling (quantity supplied): quantity 30, price $5.\nDemand at the $5 price ceiling (quantity demanded): quantity 70, price $5.\nDemand at the quantity supplied (highest price a buyer would pay): quantity 30, price $9.\nMarked point at quantity 50, price $7 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled PC, QS).\nMarked point at quantity 70, price $5 (labeled PC, QD).\nMarked point at quantity 30, price $9 (labeled QS)."
+  },
+  {
+   "id": "1d-3",
+   "frq": "Bread",
+   "part": "d",
+   "answer": "50 − 30 = 20",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Equilibrium, where Demand crosses Supply: quantity 50, price $7.\nSupply at the $5 price ceiling (quantity supplied): quantity 30, price $5.\nDemand at the $5 price ceiling (quantity demanded): quantity 70, price $5.\nDemand at the quantity supplied (highest price a buyer would pay): quantity 30, price $9.\nMarked point at quantity 50, price $7 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled PC, QS).\nMarked point at quantity 70, price $5 (labeled PC, QD).\nMarked point at quantity 30, price $9 (labeled QS)."
+  },
+  {
+   "id": "1d-4",
+   "frq": "Bread",
+   "part": "d",
+   "answer": "Qd − Qs = 70 − 30 = 40 loaves",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Equilibrium, where Demand crosses Supply: quantity 50, price $7.\nSupply at the $5 price ceiling (quantity supplied): quantity 30, price $5.\nDemand at the $5 price ceiling (quantity demanded): quantity 70, price $5.\nDemand at the quantity supplied (highest price a buyer would pay): quantity 30, price $9.\nMarked point at quantity 50, price $7 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled PC, QS).\nMarked point at quantity 70, price $5 (labeled PC, QD).\nMarked point at quantity 30, price $9 (labeled QS)."
+  },
+  {
+   "id": "1d-5",
+   "frq": "Bread",
+   "part": "d",
+   "answer": "QS − QD = 70 − 30 = 40",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Equilibrium, where Demand crosses Supply: quantity 50, price $7.\nSupply at the $5 price ceiling (quantity supplied): quantity 30, price $5.\nDemand at the $5 price ceiling (quantity demanded): quantity 70, price $5.\nDemand at the quantity supplied (highest price a buyer would pay): quantity 30, price $9.\nMarked point at quantity 50, price $7 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled PC, QD).\nMarked point at quantity 70, price $5 (labeled PC, QS).\nMarked point at quantity 30, price $9 (labeled QD)."
+  },
+  {
+   "id": "2a-1",
+   "frq": "Infant formula",
+   "part": "a",
+   "answer": "1,300 − 400 = 900",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Infant formula",
+   "part": "a",
+   "answer": "900 cans",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Infant formula",
+   "part": "a",
+   "answer": "1,300 − 1,000 = 300",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Infant formula",
+   "part": "b",
+   "answer": "½ × 4 × 400 = $800",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Infant formula",
+   "part": "b",
+   "answer": ".5(10 − 6)(400) = 800",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-3",
+   "frq": "Infant formula",
+   "part": "b",
+   "answer": "½ × 4 × 1,300 = $2,600",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Infant formula",
+   "part": "b",
+   "answer": "½ × 10 × 1,000 = $5,000",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Infant formula",
+   "part": "c",
+   "answer": "Before: ½ × 20 × 1,000 = 10,000. After: 18 × 400 + ½ × 8 × 400 = 8,800. 8,800 − 10,000 = −1,200",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Infant formula",
+   "part": "c",
+   "answer": "CS before = 10,000 and CS after = 7,200 + 1,600 = 8,800, so CS decreases by $1,200",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-3",
+   "frq": "Infant formula",
+   "part": "c",
+   "answer": "½ × 26 × 1,300 = 16,900, so CS rises by 6,900",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Infant formula",
+   "part": "c",
+   "answer": "18 × 400 + ½ × 8 × 400 = $8,800",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-5",
+   "frq": "Infant formula",
+   "part": "c",
+   "answer": "10,000 − 8,800 = 1,200",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Infant formula",
+   "part": "d",
+   "answer": "½ × 18 × 600 = $5,400",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Infant formula",
+   "part": "d",
+   "answer": "Social surplus before 15,000, after 8,800 + 800 = 9,600. 15,000 − 9,600 = 5,400",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-3",
+   "frq": "Infant formula",
+   "part": "d",
+   "answer": "½ × 6 × 600 = $1,800",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-4",
+   "frq": "Infant formula",
+   "part": "d",
+   "answer": "18 × 600 = 10,800",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-1",
+   "frq": "Infant formula",
+   "part": "e",
+   "answer": "$28. The demand curve is at $28 at 400 cans, so that's what the buyer would pay.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Infant formula",
+   "part": "e",
+   "answer": "$28",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-3",
+   "frq": "Infant formula",
+   "part": "e",
+   "answer": "$16, because that's the equilibrium price.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-4",
+   "frq": "Infant formula",
+   "part": "e",
+   "answer": "$28, because that is the marginal benefit of the 400th can.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-1",
+   "frq": "Plywood",
+   "part": "a",
+   "answer": "Shortage. At the lower price buyers want more plywood and sellers offer less, so QD > QS.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Plywood",
+   "part": "a",
+   "answer": "Shortage, because the price is lower.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-3",
+   "frq": "Plywood",
+   "part": "a",
+   "answer": "Shortage, quantity demanded is greater than quantity supplied.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-1",
+   "frq": "Plywood",
+   "part": "b",
+   "answer": "Buyers who get plywood pay less. Buyers who can't find any, even though they'd pay more, are worse off.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Plywood",
+   "part": "b",
+   "answer": "Buyers are better off because the price is lower.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-3",
+   "frq": "Plywood",
+   "part": "b",
+   "answer": "Better off: people who still get plywood cheaper. Worse off: people who can't get any because of the shortage.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-4",
+   "frq": "Plywood",
+   "part": "b",
+   "answer": "Better off: buyers. Worse off: sellers.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Plywood",
+   "part": "c",
+   "answer": "Worse off, because they have to sell at a lower price.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Plywood",
+   "part": "c",
+   "answer": "Worse off.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-3",
+   "frq": "Plywood",
+   "part": "c",
+   "answer": "Better off, because more people want to buy plywood.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-1",
+   "frq": "Plywood",
+   "part": "d",
+   "answer": "MB > MC at the quantity sold, so it is not allocatively efficient. Too little plywood is produced.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Plywood",
+   "part": "d",
+   "answer": "It is not efficient because there is a shortage.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-3",
+   "frq": "Plywood",
+   "part": "d",
+   "answer": "Marginal benefit is higher than marginal cost, so there's an underallocation of resources. Not efficient.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-4",
+   "frq": "Plywood",
+   "part": "d",
+   "answer": "MC > MB, so too much is produced and it is not efficient.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3e-1",
+   "frq": "Plywood",
+   "part": "e",
+   "answer": "Some buyers would pay more than the ceiling to get plywood, so sellers sell it illegally at a higher price.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3e-2",
+   "frq": "Plywood",
+   "part": "e",
+   "answer": "Because the price ceiling is illegal.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3e-3",
+   "frq": "Plywood",
+   "part": "e",
+   "answer": "There isn't enough plywood, so people who really need it will secretly pay sellers extra.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3f-1",
+   "frq": "Plywood",
+   "part": "f",
+   "answer": "First come, first served.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3f-2",
+   "frq": "Plywood",
+   "part": "f",
+   "answer": "Whoever pays the most.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3f-3",
+   "frq": "Plywood",
+   "part": "f",
+   "answer": "The government rations it, so each family gets a set amount.",
+   "earlier_answers": {},
+   "earned": true
+  }
+ ]
+}

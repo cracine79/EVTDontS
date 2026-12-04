@@ -13,8 +13,10 @@
 //     "E0": {"cross": ["D", "S"]},
 //     "T":  {"shiftOf": "S", "dir": "up", "label": "Supply + Tax"},   // the student's shifted curve
 //     "E1": {"cross": ["D", "T"]},
-//     "PP": {"on": "S", "atQ": "E1"}
+//     "PP": {"on": "S", "atQ": "E1"},
+//     "QS": {"on": "S", "atP": 5}       // a point on a curve at a given price (price ceilings and floors)
 //   },
+//   "noShift": true,                    // hide "Shift a curve" when no part needs it
 //   "example": { ...a state that earns every point }
 // }
 // Labels like "P_consumer" are drawn as P with a subscript.
@@ -92,6 +94,9 @@ export function derive(setup, st) {
         } else if (d.cross) {
             const [a, b] = d.cross.map(curve)
             out[name] = (a && b) ? g.intersect(a, b) : null
+        } else if (d.on && d.atP != null) {
+            const c = curve(d.on)
+            out[name] = c && c.b !== 0 ? { q: r2((d.atP - c.a) / c.b), p: d.atP } : null
         } else if (d.on) {
             const at = out[d.atQ], c = curve(d.on)
             out[name] = at && c ? { q: at.q, p: r2(g.pAt(c, at.q)) } : null
@@ -224,6 +229,7 @@ export function gradeGraphPart(setup, st, check) {
         const parts = []
         if (check.price) parts.push(`${subHtml(check.price)} = $${fmt(pt.p)}`)
         if (check.qty) parts.push(`${subHtml(check.qty)} = ${fmt(pt.q)}`)
+        if (!parts.length) return { earned: true, feedback: esc(check.ok || `Marked at a quantity of ${fmt(pt.q)} and a price of $${fmt(pt.p)}.`) }
         return { earned: true, feedback: `${parts.join(' and ')}, read from your graph.` }
     }
     if (check.type === 'shade') {
@@ -276,7 +282,7 @@ export function mountBuilder(root, setup, { initial, onChange } = {}) {
 
     root.innerHTML = `
       <div class="gb-toolbar" role="toolbar" aria-label="Graph tools">
-        <button type="button" class="gb-tool" data-tool="shift">Shift a curve</button>
+        ${setup.noShift ? '' : '<button type="button" class="gb-tool" data-tool="shift">Shift a curve</button>'}
         <button type="button" class="gb-tool" data-tool="mark">Mark a point</button>
         ${setup.shades.map((s) => `<button type="button" class="gb-tool" data-tool="${esc(s.id)}"><span class="gb-swatch" data-swatch="${esc(s.id)}"></span>Shade ${esc(s.short || s.name.toLowerCase())}</button>`).join('')}
       </div>
