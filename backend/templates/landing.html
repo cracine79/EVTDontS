@@ -2,6 +2,7 @@
 
 {% block title %}Economics Videos That Don't Suck | Free AP Micro & Macro Videos and Quizzes{% endblock %}
 
+{% block html_class %}themed{% endblock %}
 {% block spa_redirect %}{% with target="/app/userhome" %}{% include "_spa_redirect.html" %}{% endwith %}{% endblock %}
 
 {% block structured_data %}
@@ -25,30 +26,30 @@
 <section class="pt-24 sm:pt-32 pb-14 px-6 sm:px-12 lg:px-20">
   <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
     <div>
-      <p class="uppercase tracking-widest text-[#7fd3e6] text-sm font-bold mb-4">Free AP Micro · Macro · College Econ</p>
+      <p class="uppercase tracking-widest text-link text-sm font-bold mb-4">Free AP Micro · Macro · College Econ</p>
       <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold leading-tight">
-        Economics videos that <span class="text-[#FFC93C]">don't suck.</span>
+        Economics videos that <span class="text-hl">don't suck.</span>
       </h1>
-      <p class="mt-6 text-lg sm:text-xl text-gray-200 max-w-xl">
+      <p class="mt-6 text-lg sm:text-xl text-muted max-w-xl">
         Thorough, funny videos and AP-style practice quizzes that make supply, demand and everything after actually click.
         Stop memorizing. Start understanding.
       </p>
       <div class="mt-8 flex flex-col sm:flex-row gap-4 sm:items-center">
         <a href="{{ url_for('public.videos') }}" class="btn-primary text-lg sm:text-xl px-8 py-3 whitespace-nowrap"><i class="fa-solid fa-play"></i> Browse the free videos</a>
-        <a href="{{ auth_url('signup') }}" class="text-center font-bold whitespace-nowrap underline underline-offset-4 decoration-2 hover:text-[#7fd3e6]">or sign up to track your progress →</a>
+        <a href="{{ auth_url('signup') }}" class="text-center font-bold whitespace-nowrap underline underline-offset-4 decoration-2 hover:text-link">or sign up to track your progress →</a>
       </div>
-      <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-gray-200">
-        <li><i class="fa-solid fa-video mr-2 text-[#FFC93C]"></i>{{ total_videos }} videos</li>
-        <li><i class="fa-solid fa-layer-group mr-2 text-[#C6E83A]"></i>{{ live_units }} units (more coming)</li>
-        <li><i class="fa-solid fa-circle-check mr-2 text-[#FF6FAE]"></i>AP-style quizzes</li>
-        <li><i class="fa-solid fa-tag mr-2 text-[#4CC2F5]"></i>100% free</li>
+      <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-muted">
+        <li><i class="fa-solid fa-video mr-2 text-[var(--u1-text,#FFC93C)]"></i>{{ total_videos }} videos</li>
+        <li><i class="fa-solid fa-layer-group mr-2 text-[var(--u2-text,#C6E83A)]"></i>{{ live_units }} units (more coming)</li>
+        <li><i class="fa-solid fa-circle-check mr-2 text-[var(--u3-text,#FF6FAE)]"></i>AP-style quizzes</li>
+        <li><i class="fa-solid fa-tag mr-2 text-[var(--u4-text,#4CC2F5)]"></i>100% free</li>
       </ul>
-      <p class="mt-6 text-sm text-gray-300 max-w-xl">
-        <i class="fa-solid fa-chalkboard-user text-[#7fd3e6] mr-2"></i>Made by Mr. Racine: nearly 20 years teaching econ in high school and university classrooms, and still waiting for a student to say “opportunity cost” without being asked.
+      <p class="mt-6 text-sm text-muted max-w-xl">
+        <i class="fa-solid fa-chalkboard-user text-link mr-2"></i>Made by Mr. Racine: nearly 20 years teaching econ in high school and university classrooms, and still waiting for a student to say “opportunity cost” without being asked.
       </p>
     </div>
     <div>
-      <video id="hero-video" class="w-full rounded-3xl shadow-2xl aspect-[1344/850] bg-[#2B3D45]"
+      <video id="hero-video" class="w-full rounded-3xl shadow-2xl aspect-[1344/850] bg-band"
              poster="/app/intro2-hero-poster.jpg" width="1344" height="850" loop muted playsinline preload="none">
         <source data-src="/app/intro2-hero.mp4" type="video/mp4" />
       </video>
@@ -57,33 +58,33 @@
 </section>
 
 {# ---------- TAGLINE ---------- #}
-<div class="bg-[#2B3D45] border-y border-white/10">
+<div class="bg-band border-y border-line">
   <div class="max-w-7xl mx-auto px-6 py-5 grid grid-cols-1 sm:grid-cols-3 gap-2 text-center text-lg sm:text-2xl font-bold">
-    <span>Stop memorizing.</span><span class="text-[#C6E83A]">Start understanding.</span><span>Economics, but finally entertaining.</span>
+    <span>Stop memorizing.</span><span class="text-[var(--u2-text,#C6E83A)]">Start understanding.</span><span>Economics, but finally entertaining.</span>
   </div>
 </div>
 
 {# ---------- UNITS ---------- #}
-<section id="units" class="bg-[#2B3D45] pt-12 pb-16 px-6 sm:px-12 lg:px-20">
+<section id="units" class="bg-band pt-12 pb-16 px-6 sm:px-12 lg:px-20">
   <div class="max-w-7xl mx-auto">
     <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8">
       <div>
-        <p class="uppercase tracking-widest text-sm font-bold text-gray-300">Microeconomics</p>
+        <p class="uppercase tracking-widest text-sm font-bold text-muted">Microeconomics</p>
         <h2 class="text-3xl sm:text-4xl font-bold mt-1">Pick a unit and dive in</h2>
       </div>
-      <a href="{{ url_for('public.videos') }}" class="text-[#7fd3e6] font-bold hover:underline">See all {{ total_videos }} videos →</a>
+      <a href="{{ url_for('public.videos') }}" class="text-link font-bold hover:underline">See all {{ total_videos }} videos →</a>
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
       {% for u in units %}
         {% set first = u.cards[0] if u.cards else None %}
         {% if u.coming_soon %}
-        <div class="block bg-[#344A53] rounded-2xl overflow-hidden border-t-8 unit-border"
-             style="--unit: {{ u.color }}; --unit-text: {{ u.text }}; --unit-light: {{ u.light }}">
-          <div class="aspect-video flex items-center justify-center text-2xl font-black unit-bg opacity-90">COMING SOON</div>
+        <div class="block bg-surface rounded-2xl overflow-hidden unit-card unit-border"
+             style="--unit: var(--u{{ u.number }}, {{ u.color }}); --unit-text: var(--u{{ u.number }}-ink, {{ u.text }}); --unit-light: var(--u{{ u.number }}-text, {{ u.light }})">
+          <div class="aspect-video flex items-center justify-center text-2xl font-black unit-soon">COMING SOON</div>
         {% else %}
         <a href="{{ url_for('public.videos') }}#unit-{{ u.number }}"
-           class="group block bg-[#344A53] rounded-2xl overflow-hidden border-t-8 unit-border transition hover:-translate-y-1"
-           style="--unit: {{ u.color }}; --unit-text: {{ u.text }}; --unit-light: {{ u.light }}">
+           class="group block bg-surface rounded-2xl overflow-hidden unit-card unit-border transition hover:-translate-y-1"
+           style="--unit: var(--u{{ u.number }}, {{ u.color }}); --unit-text: var(--u{{ u.number }}-ink, {{ u.text }}); --unit-light: var(--u{{ u.number }}-text, {{ u.light }})">
           {% if first and first.yt %}
             <img src="https://i.ytimg.com/vi/{{ first.yt }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="270" class="w-full aspect-video object-cover">
           {% endif %}
@@ -98,7 +99,7 @@
               {% if u.coming_soon %}Coming soon{% else %}{{ u.video_count }} video{{ '' if u.video_count == 1 else 's' }}{% endif %}
             </p>
             {% if u.cards %}
-              <p class="text-gray-300 text-sm mt-2">{{ u.cards[:4] | map(attribute='title') | join(', ') }}{% if u.cards | length > 4 %}…{% endif %}</p>
+              <p class="text-muted text-sm mt-2">{{ u.cards[:4] | map(attribute='title') | join(', ') }}{% if u.cards | length > 4 %}…{% endif %}</p>
             {% endif %}
           </div>
         {% if u.coming_soon %}</div>{% else %}</a>{% endif %}
@@ -114,12 +115,12 @@
 
     <div class="mt-12 grid md:grid-cols-2 gap-10 items-center">
       <div>
-        <div class="flex items-center gap-4"><span class="step-num bg-[#FFC93C]">1</span>
-          <h3 class="text-3xl sm:text-4xl font-extrabold leading-tight">Watch the Videos<br><span class="text-gray-300 text-2xl sm:text-3xl">(that don't suck)</span></h3></div>
+        <div class="flex items-center gap-4"><span class="step-num bg-[var(--u1,#FFC93C)]">1</span>
+          <h3 class="text-3xl sm:text-4xl font-extrabold leading-tight">Watch the Videos<br><span class="text-muted text-2xl sm:text-3xl">(that don't suck)</span></h3></div>
         <p class="mt-4 text-lg sm:text-xl">For real, they don’t. We’ve edited out all the parts that flopped, so all you need to do is kick back, press play, and maybe even laugh while learning. (We said maybe.)</p>
       </div>
       <div>
-        <video id="sample-video" class="hidden md:block rounded-3xl w-full shadow-xl aspect-video bg-[#2B3D45]" loop muted playsinline preload="none"
+        <video id="sample-video" class="hidden md:block rounded-3xl w-full shadow-xl aspect-video bg-band" loop muted playsinline preload="none"
                poster="/app/MobileMiniVid.webp" width="1280" height="720">
           <source data-src="/app/Sample-web.mp4" type="video/mp4" />
         </video>
@@ -130,7 +131,7 @@
     <div class="mt-16 grid md:grid-cols-2 gap-10 items-center">
       <img src="/app/quiz-question.png" class="rounded-xl shadow-xl order-2 md:order-1" alt="A sample AP-style practice quiz question on simultaneous shifts in supply and demand" loading="lazy" width="1632" height="1464">
       <div class="order-1 md:order-2">
-        <div class="flex items-center gap-4"><span class="step-num bg-[#C6E83A]">2</span>
+        <div class="flex items-center gap-4"><span class="step-num bg-[var(--u2,#C6E83A)]">2</span>
           <h3 class="text-3xl sm:text-4xl font-extrabold leading-tight">Take practice quizzes like a Boss</h3></div>
         <p class="mt-4 text-lg sm:text-xl">Unlike some resources, our practice quizzes DON'T suck. Nope, these bad boys are almost identical to the AP questions you’ll face on game day. Why waste time practicing with the wrong tools when you can sharpen your skills with the real deal?</p>
       </div>
@@ -138,7 +139,7 @@
 
     <div class="mt-16 grid md:grid-cols-2 gap-10 items-center">
       <div>
-        <div class="flex items-center gap-4"><span class="step-num bg-[#FF6FAE]">3</span>
+        <div class="flex items-center gap-4"><span class="step-num bg-[var(--u3,#FF6FAE)]">3</span>
           <h3 class="text-3xl sm:text-4xl font-extrabold leading-tight">Turn Goofs into Gold</h3></div>
         <p class="mt-4 text-lg sm:text-xl">Got a question wrong? No worries! Our genius algorithm will make sure it haunts you—in the best way possible. In subsequent review sessions we’ll serve up custom quizzes that focus on your weakest spots until you’re an econ ninja.</p>
       </div>
@@ -148,7 +149,7 @@
     <div class="mt-16 grid md:grid-cols-2 gap-10 items-center">
       <img src="/app/Econowarrior.webp" class="w-3/4 mx-auto order-2 md:order-1" alt="The Econo-Warrior" loading="lazy" width="900" height="863">
       <div class="order-1 md:order-2">
-        <div class="flex items-center gap-4"><span class="step-num bg-[#4CC2F5]">4</span>
+        <div class="flex items-center gap-4"><span class="step-num bg-[var(--u4,#4CC2F5)]">4</span>
           <h3 class="text-3xl sm:text-4xl font-extrabold leading-tight">Keep going, you Econo-Warrior</h3></div>
         <p class="mt-4 text-lg sm:text-xl">The learning never stops, and neither does our algorithm. We’ll keep feeding you personalized practice until you’re ready to crush the AP exam and beyond. Think of it as a never-ending supply of knowledge. You’re welcome.</p>
       </div>
@@ -157,14 +158,14 @@
 </section>
 
 {# ---------- CLOSING CTA ---------- #}
-<section class="bg-[#2B3D45] py-16 px-6 text-center">
+<section class="bg-band py-16 px-6 text-center">
   <h2 class="text-3xl sm:text-5xl font-bold">Sign up to access quizzes, track progress, and more!</h2>
-  <p class="mt-4 text-lg sm:text-xl text-gray-200">It's 100% free and we never send you emails. C'mon, what else are you doing right now?</p>
+  <p class="mt-4 text-lg sm:text-xl text-muted">It's 100% free and we never send you emails. C'mon, what else are you doing right now?</p>
   <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
     <a href="{{ auth_url('signup') }}" class="btn-primary text-xl px-10 py-3">Get Started!</a>
     <a href="{{ url_for('public.videos') }}" class="btn-secondary text-xl px-10 py-3">Jump to Videos</a>
   </div>
-  <p class="mt-4 text-gray-300">You can always sign up later.</p>
+  <p class="mt-4 text-muted">You can always sign up later.</p>
 </section>
 {% endblock %}
 

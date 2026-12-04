@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="{% block html_class %}{% endblock %}">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -33,6 +33,9 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/app/favicon-192.png" />
   <link rel="apple-touch-icon" href="/app/apple-touch-icon.png" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  {% if self.html_class() %}<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">{% endif %}
   <link rel="preconnect" href="https://i.ytimg.com">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"></noscript>
@@ -47,10 +50,10 @@
     gtag('config', 'G-NVR5XLFCQ3');
   </script>
 </head>
-<body class="bg-[#344A53] text-white">
+<body class="bg-page text-ink">
   <div class="flex flex-col min-h-screen">
     <div class="relative">
-      <nav class="w-full bg-[#0088A8] flex items-center justify-between fixed top-0 z-50 px-4 sm:px-8 lg:px-12 py-3 gap-4">
+      <nav class="w-full bg-nav text-nav-ink border-b border-nav-line flex items-center justify-between fixed top-0 z-50 px-4 sm:px-8 lg:px-12 py-3 gap-4">
         <a href="/" class="flex items-center gap-2 shrink-0">
           <img src="/app/evtds_logo_circle.png" alt="Economics Videos That Don't Suck logo" class="h-12 w-12 sm:h-16 sm:w-16 -my-1" width="64" height="64" />
           <span class="text-[10px] sm:text-xs font-extrabold tracking-widest text-white bg-[#0B1F3A] rounded-full px-2 py-0.5">BETA</span>
@@ -60,21 +63,21 @@
         </div>
         <div class="flex items-center gap-3 sm:gap-5 xl:gap-6 text-sm sm:text-base xl:text-lg font-bold whitespace-nowrap">
           {# logged out #}
-          <a class="lo-only hidden md:block hover:text-[#344A53]" href="/videos">Jump To Videos</a>
-          <a class="lo-only hidden md:block hover:text-[#344A53]" href="/app/aboutus">About Us</a>
-          <a class="lo-only hidden md:block hover:text-[#344A53]" href="/app/contactus">Contact Us</a>
+          <a class="lo-only hidden md:block hover:text-nav-hover" href="/videos">Jump To Videos</a>
+          <a class="lo-only hidden md:block hover:text-nav-hover" href="/app/aboutus">About Us</a>
+          <a class="lo-only hidden md:block hover:text-nav-hover" href="/app/contactus">Contact Us</a>
           {# logged in (same links as the app's nav) #}
           {% set in_library = request.path.startswith('/videos') %}
-          <a class="li-only hidden md:flex items-center gap-2 {{ 'text-[#FFC93C]' if in_library else 'hover:text-[#344A53]' }}" href="/videos"><i class="fa-solid fa-video"></i> Video Library</a>
-          <a class="li-only hidden md:flex items-center gap-2 hover:text-[#344A53]" href="/app/userhome"><i class="fa-solid fa-house"></i> My Dashboard</a>
-          <a class="li-only hidden xl:flex items-center gap-2 hover:text-[#344A53]" href="/app/quizgenerator"><i class="fa-solid fa-bolt"></i> Review Quiz</a>
-          <button type="button" class="lg:hidden hover:text-[#344A53]" id="mobile-search-toggle" aria-label="Search videos"><i class="fa-solid fa-magnifying-glass"></i></button>
-          <a class="lo-only hover:text-[#344A53]" href="{{ auth_url('login') }}">Log In</a>
+          <a class="li-only hidden md:flex items-center gap-2 {{ 'text-nav-active' if in_library else 'hover:text-nav-hover' }}" href="/videos"><i class="fa-solid fa-video"></i> Video Library</a>
+          <a class="li-only hidden md:flex items-center gap-2 hover:text-nav-hover" href="/app/userhome"><i class="fa-solid fa-house"></i> My Dashboard</a>
+          <a class="li-only hidden xl:flex items-center gap-2 hover:text-nav-hover" href="/app/quizgenerator"><i class="fa-solid fa-bolt"></i> Review Quiz</a>
+          <button type="button" class="lg:hidden hover:text-nav-hover" id="mobile-search-toggle" aria-label="Search videos"><i class="fa-solid fa-magnifying-glass"></i></button>
+          <a class="lo-only hover:text-nav-hover" href="{{ auth_url('login') }}">Log In</a>
           <a class="lo-only btn-primary px-4 sm:px-5 py-2 text-sm sm:text-base" href="{{ auth_url('signup') }}">Get Started</a>
           {% include "_user_menu.html" %}
         </div>
       </nav>
-      <div id="mobile-search" class="left-0 fixed top-0 bg-[#0088a8] py-2 mt-[64px] sm:mt-[80px] w-full shadow-md z-40 transition-transform duration-300 -translate-y-[200%] lg:hidden">
+      <div id="mobile-search" class="left-0 fixed top-0 bg-nav text-nav-ink border-b border-nav-line py-2 mt-[64px] sm:mt-[80px] w-full shadow-md z-40 transition-transform duration-300 -translate-y-[200%] lg:hidden">
         <div class="flex w-full flex-col items-center justify-center relative px-4">
           {% include "_search.html" %}
         </div>
@@ -86,21 +89,21 @@
     </main>
 
     <footer class="w-full">
-      <div class="h-auto bg-[#0088a8] flex flex-col items-center w-full">
-        <div class="mt-8 text-white sm:text-lg md:text-lg lg:text-xl text-xs w-11/12 sm:w-3/4 md:w-1/3 flex justify-between z-20">
+      <div class="h-auto bg-nav text-nav-ink border-t border-nav-line flex flex-col items-center w-full">
+        <div class="mt-8 sm:text-lg md:text-lg lg:text-xl text-xs w-11/12 sm:w-3/4 md:w-1/3 flex justify-between z-20">
           <a class="text-center" href="/app/aboutus">About Us</a> |
           <a class="text-center" href="/app/privacypolicy">Privacy Policy</a> |
           <a class="text-center" href="/app/termsofservice">Terms of Service</a> |
           <a class="text-center" href="/app/contactus">Contact Us</a>
         </div>
         <div class="flex sm:w-1/4 sm:justify-around w-3/4 justify-around">
-          <a class="text-white hover:text-[#99AEBB] text-2xl sm:text-4xl mt-6 z-20" href="https://github.com/cracine79" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a class="text-white hover:text-[#99AEBB] text-2xl sm:text-4xl mt-6 z-20" href="https://www.youtube.com/channel/UC84BLMH2b5kquBloCaiddrw" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-          <a class="text-white hover:text-[#99AEBB] text-2xl sm:text-4xl mt-6 z-20" href="https://www.instagram.com/econ_quick_hits/?igsh=MTl5cWM1aWN6ZnBoaw%3D%3D" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a class="text-white hover:text-[#99AEBB] text-2xl sm:text-4xl mt-6 z-20" href="https://www.linkedin.com/in/charlee-racine-50241a7b/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-          <a class="text-white hover:text-[#99AEBB] text-2xl sm:text-4xl mt-6 z-20" href="https://cracine79.github.io/CharLee-Portfolio/" aria-label="Portfolio"><i class="fa-solid fa-folder-open"></i></a>
+          <a class="hover:text-nav-dim text-2xl sm:text-4xl mt-6 z-20" href="https://github.com/cracine79" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a class="hover:text-nav-dim text-2xl sm:text-4xl mt-6 z-20" href="https://www.youtube.com/channel/UC84BLMH2b5kquBloCaiddrw" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a class="hover:text-nav-dim text-2xl sm:text-4xl mt-6 z-20" href="https://www.instagram.com/econ_quick_hits/?igsh=MTl5cWM1aWN6ZnBoaw%3D%3D" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a class="hover:text-nav-dim text-2xl sm:text-4xl mt-6 z-20" href="https://www.linkedin.com/in/charlee-racine-50241a7b/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a class="hover:text-nav-dim text-2xl sm:text-4xl mt-6 z-20" href="https://cracine79.github.io/CharLee-Portfolio/" aria-label="Portfolio"><i class="fa-solid fa-folder-open"></i></a>
         </div>
-        <div class="text-white ml-8 mt-4 flex flex-col text-sm sm:text-md justify-center items-center mb-4">
+        <div class="ml-8 mt-4 flex flex-col text-sm sm:text-md justify-center items-center mb-4">
           <p>EVTDS is a work in progress</p>
           <p>Built from scratch by CharLee Racine</p>
           <p>© 2024 EVTDS. All rights reserved</p>

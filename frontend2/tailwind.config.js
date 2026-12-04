@@ -6,6 +6,27 @@ export default {
             "../backend/templates/**/*.html",],
   theme: {
     extend: {
+      // Theme colors, defined as CSS variables in src/index.css. Pages with <html class="themed">
+      // get the light (A) or dark (C) palette from the computer's setting; others keep today's colors.
+      colors: {
+        page: 'var(--page)',
+        band: 'var(--band)',
+        surface: 'var(--surface)',
+        ink: 'var(--ink)',
+        muted: 'var(--muted)',
+        line: 'var(--line)',
+        accent: 'var(--accent)',
+        'accent-ink': 'var(--accent-ink)',
+        link: 'var(--link)',
+        hl: 'var(--hl)',
+        nav: 'var(--nav)',
+        'nav-ink': 'var(--nav-ink)',
+        'nav-hover': 'var(--nav-hover)',
+        'nav-active': 'var(--nav-active)',
+        'nav-dim': 'var(--nav-dim)',
+        'nav-line': 'var(--nav-line)',
+        hover: 'var(--hover)',
+      },
       margin: {
         '5p': '5%',
         '10p': '10%',
