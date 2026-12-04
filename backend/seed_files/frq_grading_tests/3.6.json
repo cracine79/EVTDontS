@@ -1,0 +1,220 @@
+{
+ "chapter": "3.6 Price Elasticity of Supply",
+ "source": "Made-up answers scored by the site owner on 2026-12-04 (3.6 FRQ Grading Test Answers doc). Owner then changed 1b-3 to Earned to keep the consistency rule, so the doc differs from this key there; 1(d), 2(c) and 3(c) rubrics were loosened to match the owner's scores.",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Car wash",
+   "part": "a",
+   "answer": "%ΔP = 2/10 = 20%. %ΔQs = 15/50 = 30%. PES = 30/20 = 1.5",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Car wash",
+   "part": "a",
+   "answer": "PES = 20% ÷ 30% = 0.67",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-3",
+   "frq": "Car wash",
+   "part": "a",
+   "answer": "PES = 1.5",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-1",
+   "frq": "Car wash",
+   "part": "b",
+   "answer": "Elastic, because 1.5 > 1.",
+   "earlier_answers": {
+    "a": "PES = 1.5"
+   },
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Car wash",
+   "part": "b",
+   "answer": "Elastic because the car wash owner responds a lot when the price changes.",
+   "earlier_answers": {
+    "a": "PES = 1.5"
+   },
+   "earned": false
+  },
+  {
+   "id": "1b-3",
+   "frq": "Car wash",
+   "part": "b",
+   "answer": "Inelastic, because PES is less than 1.",
+   "earlier_answers": {
+    "a": "PES = 0.67"
+   },
+   "earned": true
+  },
+  {
+   "id": "1c-1",
+   "frq": "Car wash",
+   "part": "c",
+   "answer": "1.5 × −10% = −15%. Quantity supplied falls 15%.",
+   "earlier_answers": {
+    "a": "PES = 1.5"
+   },
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Car wash",
+   "part": "c",
+   "answer": "1.5 × 10% = 15%, so they wash 15% more cars.",
+   "earlier_answers": {
+    "a": "PES = 1.5"
+   },
+   "earned": false
+  },
+  {
+   "id": "1d-1",
+   "frq": "Car wash",
+   "part": "d",
+   "answer": "Spare capacity. He has empty bays, so he can wash more cars quickly when the price goes up, which makes supply more elastic.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Car wash",
+   "part": "d",
+   "answer": "The empty bays mean he can easily wash more cars when the price rises, so supply is more elastic.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-3",
+   "frq": "Car wash",
+   "part": "d",
+   "answer": "Spare capacity.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-1",
+   "frq": "Frozen pizza and handmade violins",
+   "part": "a",
+   "answer": "3 / 10 = 0.3",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Frozen pizza and handmade violins",
+   "part": "a",
+   "answer": "PES = 10% / 3% = 3.33",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Frozen pizza and handmade violins",
+   "part": "b",
+   "answer": "Inelastic. Quantity supplied went up 3%, less than the 10% rise in price.",
+   "earlier_answers": {
+    "a": "PES = 0.3"
+   },
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Frozen pizza and handmade violins",
+   "part": "b",
+   "answer": "Inelastic, because violin makers can't make more very fast.",
+   "earlier_answers": {
+    "a": "PES = 0.3"
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Frozen pizza and handmade violins",
+   "part": "c",
+   "answer": "It takes years to train a violin maker and the tools are specialized, so the factors of production are immobile. Pizza factories can hire workers in a day.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Frozen pizza and handmade violins",
+   "part": "c",
+   "answer": "Violins are handmade, so it is hard to make more of them quickly.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-3",
+   "frq": "Frozen pizza and handmade violins",
+   "part": "c",
+   "answer": "Violins are a luxury good, so people won't buy many more when the price rises.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-1",
+   "frq": "Cherries in the short and long run",
+   "part": "a",
+   "answer": "5% / 25% = 0.2",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Cherries in the short and long run",
+   "part": "a",
+   "answer": "PES = 25 / 5 = 5",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "Cherries in the short and long run",
+   "part": "b",
+   "answer": "30 ÷ 25 = 1.2",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Cherries in the short and long run",
+   "part": "b",
+   "answer": "(30 − 5) / 25 = 1",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Cherries in the short and long run",
+   "part": "c",
+   "answer": "After five years farmers can plant more cherry trees and buy more land, so they can grow a lot more.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Cherries in the short and long run",
+   "part": "c",
+   "answer": "Producers have more time to adjust.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-3",
+   "frq": "Cherries in the short and long run",
+   "part": "c",
+   "answer": "In the long run, firms can move more factors of production into growing cherries.",
+   "earlier_answers": {},
+   "earned": true
+  }
+ ]
+}
