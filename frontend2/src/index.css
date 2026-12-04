@@ -14,6 +14,7 @@
   --nav: #0088A8; --nav-ink: #fff; --nav-hover: #344A53; --nav-active: #FFC93C; --nav-dim: #99AEBB; --nav-line: transparent;
   --hover: rgba(255,255,255,.1); --menu-pill: rgba(52,74,83,.4); --menu-pill-hover: rgba(52,74,83,.7);
   --on-unit: #1a1a1a; --card-top: 8px; --card-shadow: none;
+  --track: #344A53; --well: rgba(52,74,83,.6); --well-hover: #344A53; --switch-off: #6b7280;
   --font-body: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   --font-head: var(--font-body);
 }
@@ -24,6 +25,7 @@ html.themed {
   --nav: #0088A8; --nav-ink: #FFFFFF; --nav-hover: #0B1F3A; --nav-active: #FFC93C; --nav-dim: #0B1F3A; --nav-line: transparent;
   --hover: rgba(28,35,38,.06); --menu-pill: rgba(255,255,255,.18); --menu-pill-hover: rgba(255,255,255,.28);
   --on-unit: #1a1a1a; --card-top: 6px; --card-shadow: 0 0 0 1px #DDE3E0, 0 2px 6px rgba(28,35,38,.05);
+  --track: #DDE3E0; --well: #FFFFFF; --well-hover: #F7F8F6; --switch-off: #B8C2C6;
   --u1: #FFC93C; --u2: #A6CE2A; --u3: #FF6FAE; --u4: #3DB5EC; --u5: #FF8A3D; --u6: #8B5CF6; --u7: #2FC9A3; --u8: #4C6EF5;
   --u1-ink: #1a1a1a; --u2-ink: #1a1a1a; --u3-ink: #1a1a1a; --u4-ink: #1a1a1a; --u5-ink: #1a1a1a; --u6-ink: #fff; --u7-ink: #1a1a1a; --u8-ink: #fff;
   --u1-text: #A87A00; --u2-text: #4F7A0F; --u3-text: #D23A7E; --u4-text: #0F7DB8; --u5-text: #D0590F; --u6-text: #6D3FE0; --u7-text: #0E8C6C; --u8-text: #3451D1;
@@ -38,6 +40,7 @@ html.themed {
     --nav: #15171C; --nav-ink: #ECEFF3; --nav-hover: #FFC93C; --nav-active: #FFC93C; --nav-dim: #8CCFE0; --nav-line: #2E333B;
     --hover: rgba(255,255,255,.07); --menu-pill: #20242B; --menu-pill-hover: #2A2F37;
     --on-unit: #15171C; --card-top: 4px; --card-shadow: 0 0 0 1px #2E333B;
+    --track: #2E333B; --well: #20242B; --well-hover: #2A2F37; --switch-off: #4A515B;
     --u1: #F2C14E; --u2: #A8CF45; --u3: #F07AA8; --u4: #5CC3F0; --u5: #F59A5B; --u6: #A88BFF; --u7: #4FD1B0; --u8: #8EA2FF;
     --u1-ink: #15171C; --u2-ink: #15171C; --u3-ink: #15171C; --u4-ink: #15171C; --u5-ink: #15171C; --u6-ink: #15171C; --u7-ink: #15171C; --u8-ink: #15171C;
     --u1-text: #F2C14E; --u2-text: #A8CF45; --u3-text: #F07AA8; --u4-text: #5CC3F0; --u5-text: #F59A5B; --u6-text: #A88BFF; --u7-text: #4FD1B0; --u8-text: #8EA2FF;

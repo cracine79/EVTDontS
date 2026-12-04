@@ -5,7 +5,10 @@
   (function () {
     if (!window.EVTDS || !EVTDS.token()) return;
 
-    function gradeColor(g) { return g >= 85 ? '#C6E83A' : g >= 60 ? '#FFC93C' : '#FF6FAE'; }
+    // Grade colors: a fill (behind dark text) and a text color (on the page). The theme variables
+    // fall back to the old colors on pages that aren't themed.
+    function gradeColor(g) { return g >= 85 ? 'var(--u2, #C6E83A)' : g >= 60 ? 'var(--u1, #FFC93C)' : 'var(--u3, #FF6FAE)'; }
+    function gradeText(g) { return g >= 85 ? 'var(--u2-text, #C6E83A)' : g >= 60 ? 'var(--u1-text, #FFC93C)' : 'var(--u3-text, #FF6FAE)'; }
     function el(html) { var t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstChild; }
     function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
@@ -19,8 +22,8 @@
         var watched = prog(a.dataset.sideChapter).video_completed;
         var onCurrentPage = a.getAttribute('aria-current') === 'page';
         var icon = watched
-          ? '<i class="fa-solid fa-circle-check mr-1.5 ' + (onCurrentPage ? '' : 'text-[#C6E83A]') + '" title="Watched"></i>'
-          : '<i class="fa-regular fa-circle mr-1.5 ' + (onCurrentPage ? '' : 'text-gray-500') + '" title="Not watched yet"></i>';
+          ? '<i class="fa-solid fa-circle-check mr-1.5 ' + (onCurrentPage ? '' : 'text-[var(--u2-text,#C6E83A)]') + '" title="Watched"></i>'
+          : '<i class="fa-regular fa-circle mr-1.5 ' + (onCurrentPage ? '' : 'text-muted') + '" title="Not watched yet"></i>';
         a.insertAdjacentHTML('afterbegin', icon);
       });
 
@@ -33,13 +36,13 @@
             thumb.appendChild(el('<span class="absolute top-2 left-2 bg-black/80 text-[#C6E83A] text-xs font-bold px-2 py-0.5 rounded-full"><i class="fa-solid fa-circle-check mr-1"></i>Watched</span>'));
           }
           if (String(id) === String(current)) {
-            thumb.appendChild(el('<span class="absolute top-2 right-2 bg-[#FFC93C] text-[#111] text-xs font-extrabold px-2 py-0.5 rounded">UP NEXT</span>'));
+            thumb.appendChild(el('<span class="absolute top-2 right-2 bg-accent text-accent-ink text-xs font-extrabold px-2 py-0.5 rounded">UP NEXT</span>'));
           }
         }
         var line = card.querySelector('[data-quiz-line]');
         if (line) {
           if (p.quiz_grade !== null && p.quiz_grade !== undefined) {
-            line.outerHTML = '<p class="text-xs font-bold mt-3"><span class="px-2 py-0.5 rounded-full text-[#111]" style="background:' +
+            line.outerHTML = '<p class="text-xs font-bold mt-3"><span class="px-2 py-0.5 rounded-full" style="color:var(--on-unit, #111);background:' +
               gradeColor(p.quiz_grade) + '">Quiz ' + p.quiz_grade + '%</span></p>';
           } else {
             line.innerHTML = '<i class="fa-solid fa-pen-to-square mr-1"></i>Quiz not taken yet';
@@ -84,7 +87,7 @@
         buttons = '<a href="' + card.getAttribute('href') + '" class="btn-primary px-6 py-2.5"><i class="fa-solid fa-play"></i> Watch the video</a>';
       } else {
         status = 'Watched · ' + (hasGrade
-          ? 'quiz score <b style="color:' + gradeColor(p.quiz_grade) + '">' + p.quiz_grade + '%</b>'
+          ? 'quiz score <b style="color:' + gradeText(p.quiz_grade) + '">' + p.quiz_grade + '%</b>'
           : 'quiz not taken yet') + '. Choose wisely, unlike that guy in Indiana Jones.';
         buttons = '<a href="' + quizUrl + '" class="btn-primary px-6 py-2.5"><i class="fa-solid fa-' + (hasGrade ? 'rotate-right' : 'pen-to-square') + '"></i> ' +
           (hasGrade ? 'Retake the quiz' : 'Take the quiz') + '</a>' +
@@ -95,7 +98,7 @@
         '<div class="p-6">' +
           '<p class="uppercase tracking-widest text-sm font-bold unit-text">Pick up where you left off</p>' +
           '<h1 class="mt-1 text-2xl sm:text-3xl font-extrabold">' + esc(title) + '</h1>' +
-          '<p class="mt-1 text-gray-300">' + status + '</p>' +
+          '<p class="mt-1 text-muted">' + status + '</p>' +
           '<div class="mt-4 flex flex-wrap gap-3">' + buttons + '</div>' +
         '</div>';
       box.classList.remove('hidden');

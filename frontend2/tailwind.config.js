@@ -26,6 +26,10 @@ export default {
         'nav-dim': 'var(--nav-dim)',
         'nav-line': 'var(--nav-line)',
         hover: 'var(--hover)',
+        track: 'var(--track)',
+        well: 'var(--well)',
+        'well-hover': 'var(--well-hover)',
+        'switch-off': 'var(--switch-off)',
       },
       margin: {
         '5p': '5%',

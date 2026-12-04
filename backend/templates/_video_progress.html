@@ -6,11 +6,12 @@
     if (!box || !window.EVTDS || !EVTDS.token()) return;
     var chapterId = box.dataset.chapterId;
     var STATUS = {
-      mastered: { color: '#C6E83A', label: 'Mastered' },
-      getting_there: { color: '#FFC93C', label: 'Getting there' },
-      needs_work: { color: '#FF8A3D', label: 'Needs work' },
+      // color = bar fill, text = label on the page (theme variables, old colors as fallback)
+      mastered: { color: 'var(--u2, #C6E83A)', text: 'var(--u2-text, #C6E83A)', label: 'Mastered' },
+      getting_there: { color: 'var(--u1, #FFC93C)', text: 'var(--u1-text, #FFC93C)', label: 'Getting there' },
+      needs_work: { color: 'var(--u5, #FF8A3D)', text: 'var(--u5-text, #FF8A3D)', label: 'Needs work' },
     };
-    function gradeColor(g) { return g >= 85 ? '#C6E83A' : g >= 60 ? '#FFC93C' : '#FF6FAE'; }
+    function gradeText(g) { return g >= 85 ? 'var(--u2-text, #C6E83A)' : g >= 60 ? 'var(--u1-text, #FFC93C)' : 'var(--u3-text, #FF6FAE)'; }
     function sideLink(id) { return document.querySelector('[data-side-chapter="' + id + '"]'); }
     function sideTitle(id) { var a = sideLink(id); return a ? a.textContent.trim() : ''; }
 
@@ -19,7 +20,7 @@
     function showWatched(on) {
       watched = on;
       toggle.setAttribute('aria-checked', on ? 'true' : 'false');
-      toggle.querySelector('.switch-track').style.background = on ? '#C6E83A' : '';
+      toggle.querySelector('.switch-track').style.background = on ? 'var(--u2, #C6E83A)' : '';
       toggle.querySelector('.switch-knob').style.left = on ? '23px' : '3px';
       toggle.querySelector('.switch-knob').style.background = on ? '#111' : '#fff';
       toggle.querySelector('[data-watched-label]').textContent = on ? 'Watched' : 'Not watched yet';
@@ -51,7 +52,7 @@
       if (hasGrade) {
         grade.textContent = p.quiz_grade + '%';
         grade.className = 'font-extrabold';
-        grade.style.color = gradeColor(p.quiz_grade);
+        grade.style.color = gradeText(p.quiz_grade);
       }
       var hint = box.querySelector('[data-grade-hint]');
       if (isCurrent && nextId) hint.textContent = 'Score above 60% to move on to ' + sideTitle(nextId).split(' ')[0] + '.';
@@ -67,9 +68,9 @@
         var label = li.querySelector('[data-topic-label]');
         label.textContent = t.mastery_percent + '% · ' + s.label;
         label.className = 'text-xs text-right font-bold';
-        label.style.color = s.color;
+        label.style.color = s.text;
         if (t.review_due) {
-          li.firstElementChild.insertAdjacentHTML('beforeend', ' <i class="fa-solid fa-rotate text-[#4CC2F5] text-xs" title="Due for a refresher"></i>');
+          li.firstElementChild.insertAdjacentHTML('beforeend', ' <i class="fa-solid fa-rotate text-[var(--u4-text,#4CC2F5)] text-xs" title="Due for a refresher"></i>');
         }
       });
 

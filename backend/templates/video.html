@@ -2,6 +2,7 @@
 
 {% block title %}{{ short_name }} | Economics Video &amp; Practice Quiz{% endblock %}
 {% block description %}{{ description }}{% endblock %}
+{% block html_class %}themed{% endblock %}
 {% block og_type %}video.other{% endblock %}
 {% block og_image %}{% if yt %}https://i.ytimg.com/vi/{{ yt }}/hqdefault.jpg{% else %}{{ site_url }}/app/EVTDSBlue.png{% endif %}{% endblock %}
 
@@ -27,13 +28,13 @@
 
 {% macro small_card(c, u, active=False) -%}
   <a href="{{ url_for('public.video', slug=c.slug) }}" class="group block"
-     style="--unit: {{ u.color }}; --unit-text: {{ u.text }}; --unit-light: {{ u.light }}">
+     style="--unit: var(--u{{ u.number }}, {{ u.color }}); --unit-text: var(--u{{ u.number }}-ink, {{ u.text }}); --unit-light: var(--u{{ u.number }}-text, {{ u.light }})">
     <div class="relative rounded-xl overflow-hidden {% if active %}ring-4 unit-ring{% endif %}">
       {% if c.yt %}<img src="https://i.ytimg.com/vi/{{ c.yt }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="270" class="w-full aspect-video object-cover">{% endif %}
-      {% if c.duration %}<span class="absolute bottom-1.5 right-1.5 bg-black/80 text-xs px-1.5 rounded">{{ c.duration }}</span>{% endif %}
+      {% if c.duration %}<span class="absolute bottom-1.5 right-1.5 bg-black/80 text-white text-xs px-1.5 rounded">{{ c.duration }}</span>{% endif %}
       {% if active %}<span class="absolute top-1.5 left-1.5 text-[11px] font-extrabold px-1.5 rounded unit-bg">NOW PLAYING</span>{% endif %}
     </div>
-    <p class="mt-2 text-sm font-semibold group-hover:underline"><span class="text-gray-400">{{ c.num }}</span> {{ c.title }}</p>
+    <p class="mt-2 text-sm font-semibold group-hover:underline"><span class="text-muted">{{ c.num }}</span> {{ c.title }}</p>
   </a>
 {%- endmacro %}
 
@@ -41,21 +42,21 @@
 <div class="pt-[64px] sm:pt-[80px] flex">
   {% with current_id=chapter.id %}{% include "_library_sidebar.html" %}{% endwith %}
 
-  <div class="flex-1 min-w-0" style="--unit: {{ unit.color }}; --unit-text: {{ unit.text }}; --unit-light: {{ unit.light }}">
+  <div class="flex-1 min-w-0" style="--unit: var(--u{{ unit.number }}, {{ unit.color }}); --unit-text: var(--u{{ unit.number }}-ink, {{ unit.text }}); --unit-light: var(--u{{ unit.number }}-text, {{ unit.light }})">
     <div class="h-2 unit-bg"></div>
 
     <article class="max-w-6xl mx-auto px-5 sm:px-8 py-8">
       {# ---------- breadcrumb + title ---------- #}
-      <nav class="text-sm text-gray-300 flex flex-wrap items-center gap-2" aria-label="Breadcrumb">
-        <a href="{{ url_for('public.videos') }}" class="hover:text-white">Video Library</a><span>›</span>
-        <a href="{{ url_for('public.videos') }}#unit-{{ unit.number }}" class="inline-flex items-center gap-2 hover:text-white">
+      <nav class="text-sm text-muted flex flex-wrap items-center gap-2" aria-label="Breadcrumb">
+        <a href="{{ url_for('public.videos') }}" class="hover:text-ink">Video Library</a><span>›</span>
+        <a href="{{ url_for('public.videos') }}#unit-{{ unit.number }}" class="inline-flex items-center gap-2 hover:text-ink">
           <span class="text-xs font-extrabold px-2 py-0.5 rounded unit-bg">UNIT {{ unit.number }}</span>{{ unit.title }}
         </a>
       </nav>
       <h1 class="mt-3 text-3xl sm:text-4xl font-extrabold leading-tight">
-        {% if card.num %}<span class="text-gray-400 font-bold mr-1">{{ card.num }}</span>{% endif %}{{ card.title }}
+        {% if card.num %}<span class="text-muted font-bold mr-1">{{ card.num }}</span>{% endif %}{{ card.title }}
       </h1>
-      <p class="mt-2 text-gray-300 text-sm flex flex-wrap gap-x-4 gap-y-1">
+      <p class="mt-2 text-muted text-sm flex flex-wrap gap-x-4 gap-y-1">
         {% if card.duration %}<span><i class="fa-regular fa-clock mr-1"></i>{{ card.duration }}</span>{% endif %}
         {% if upload_label %}<span><i class="fa-regular fa-calendar mr-1"></i>{{ upload_label }}</span>{% endif %}
         {% if card.quiz_count %}<span><i class="fa-solid fa-circle-check mr-1 unit-text"></i>{{ card.quiz_count }}-question practice quiz</span>{% endif %}
@@ -92,32 +93,32 @@
 
           {# Logged-in students: their progress on this chapter (filled in by the script below) #}
           <section id="my-progress" data-chapter-id="{{ chapter.id }}" aria-labelledby="my-progress-heading"
-                   class="li-only hidden mt-6 bg-[#2B3D45] rounded-2xl p-5 sm:p-6 border-l-8 unit-border">
+                   class="li-only hidden mt-6 bg-band rounded-2xl p-5 sm:p-6 border-l-8 unit-border">
             <div class="flex flex-wrap items-center justify-between gap-3">
               <h2 id="my-progress-heading" class="text-lg font-bold">Your progress</h2>
-              <span data-upnext class="hidden text-xs font-extrabold bg-[#FFC93C] text-[#111] rounded px-2 py-0.5">UP NEXT IN YOUR STUDY PLAN</span>
+              <span data-upnext class="hidden text-xs font-extrabold bg-accent text-accent-ink rounded px-2 py-0.5">UP NEXT IN YOUR STUDY PLAN</span>
             </div>
             <div class="mt-4 grid sm:grid-cols-2 gap-4 text-sm">
               <button type="button" role="switch" aria-checked="false" data-watched-toggle
-                      class="flex items-center gap-3 bg-[#344A53]/60 hover:bg-[#344A53] rounded-xl px-4 py-3 text-left">
-                <span class="switch-track shrink-0 w-11 h-6 rounded-full bg-gray-500 relative transition-colors">
+                      class="flex items-center gap-3 bg-well hover:bg-well-hover rounded-xl px-4 py-3 text-left">
+                <span class="switch-track shrink-0 w-11 h-6 rounded-full bg-switch-off relative transition-colors">
                   <span class="switch-knob absolute top-[3px] left-[3px] w-[18px] h-[18px] rounded-full bg-white transition-all"></span>
                 </span>
-                <span><b data-watched-label>Not watched yet</b><br><span class="text-gray-300 text-xs">Marked automatically when the video ends</span></span>
+                <span><b data-watched-label>Not watched yet</b><br><span class="text-muted text-xs">Marked automatically when the video ends</span></span>
               </button>
-              <div class="bg-[#344A53]/60 rounded-xl px-4 py-3">
-                <p><b>Chapter quiz:</b> <span data-grade class="font-extrabold text-gray-300">Not taken yet</span></p>
-                <p data-grade-hint class="mt-1 text-xs text-gray-300"></p>
+              <div class="bg-well rounded-xl px-4 py-3">
+                <p><b>Chapter quiz:</b> <span data-grade class="font-extrabold text-muted">Not taken yet</span></p>
+                <p data-grade-hint class="mt-1 text-xs text-muted"></p>
               </div>
             </div>
             {% if chapter_topics %}
-            <p class="mt-5 text-xs uppercase tracking-widest font-bold text-gray-400">Topic mastery</p>
+            <p class="mt-5 text-xs uppercase tracking-widest font-bold text-muted">Topic mastery</p>
             <ul class="mt-2 space-y-2 text-sm">
               {% for t in chapter_topics %}
               <li data-topic-id="{{ t.id }}" class="grid grid-cols-[minmax(0,1fr)_5rem_auto] sm:grid-cols-[minmax(0,1fr)_7rem_8.5rem] gap-3 items-center">
                 <span>{{ t.name }}</span>
-                <span class="h-2 rounded-full bg-[#344A53] overflow-hidden"><span data-topic-bar class="block h-full rounded-full" style="width:0"></span></span>
-                <span data-topic-label class="text-xs text-right text-gray-400">Not tried yet</span>
+                <span class="h-2 rounded-full bg-track overflow-hidden"><span data-topic-bar class="block h-full rounded-full" style="width:0"></span></span>
+                <span data-topic-label class="text-xs text-right text-muted">Not tried yet</span>
               </li>
               {% endfor %}
             </ul>
@@ -126,7 +127,7 @@
           </section>
 
           {% if key_moments %}
-          <section class="mt-8 bg-[#2B3D45] rounded-2xl p-5" aria-labelledby="moments-heading">
+          <section class="mt-8 bg-band rounded-2xl p-5" aria-labelledby="moments-heading">
             <h2 id="moments-heading" class="text-lg font-bold">In this video</h2>
             <ol class="mt-3 grid sm:grid-cols-2 gap-x-6 gap-y-2 text-[15px]">
               {% for m in key_moments %}
@@ -145,15 +146,15 @@
         {# ---------- description + transcript ---------- #}
         <div>
           <h2 class="text-lg font-bold">About this video</h2>
-          <div class="mt-3 whitespace-pre-line text-gray-100 leading-relaxed">{{ video_blurb | safe }}</div>
+          <div class="mt-3 whitespace-pre-line leading-relaxed">{{ video_blurb | safe }}</div>
 
           {% if transcript_paragraphs %}
-            <details class="plain mt-6 bg-[#2B3D45] rounded-2xl p-5">
+            <details class="plain mt-6 bg-band rounded-2xl p-5">
               <summary class="cursor-pointer flex items-center justify-between font-bold text-lg">
                 <span><i class="fa-solid fa-file-lines mr-2 unit-text"></i>Read the transcript</span>
                 <i class="fa-solid fa-chevron-down text-sm"></i>
               </summary>
-              <div class="mt-4 max-h-96 overflow-y-auto pr-2 space-y-3 text-gray-200 text-[15px] leading-relaxed">
+              <div class="mt-4 max-h-96 overflow-y-auto pr-2 space-y-3 text-[15px] leading-relaxed">
                 {% for para in transcript_paragraphs %}<p>{{ para }}</p>{% endfor %}
               </div>
             </details>
@@ -166,21 +167,21 @@
       <nav class="mt-12 grid md:grid-cols-[2fr_1fr] gap-6" aria-label="More videos">
         {% if next_card %}
           {% set nu = unit_of[next_card.chapter.id] %}
-          <a href="{{ url_for('public.video', slug=next_card.slug) }}" class="group flex flex-col sm:flex-row bg-[#2B3D45] rounded-2xl overflow-hidden hover:ring-2 unit-ring"
-             style="--unit: {{ nu.color }}; --unit-text: {{ nu.text }}; --unit-light: {{ nu.light }}">
+          <a href="{{ url_for('public.video', slug=next_card.slug) }}" class="group flex flex-col sm:flex-row bg-band rounded-2xl overflow-hidden hover:ring-2 unit-ring"
+             style="--unit: var(--u{{ nu.number }}, {{ nu.color }}); --unit-text: var(--u{{ nu.number }}-ink, {{ nu.text }}); --unit-light: var(--u{{ nu.number }}-text, {{ nu.light }})">
             {% if next_card.yt %}<img src="https://i.ytimg.com/vi/{{ next_card.yt }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="270" class="sm:w-64 aspect-video object-cover">{% endif %}
             <div class="p-5 flex flex-col justify-center">
               <span class="text-xs uppercase tracking-widest font-bold unit-text">Next video →{% if nu.number != unit.number %} · Unit {{ nu.number }}{% endif %}</span>
               <h3 class="text-xl font-bold mt-1">{{ next_card.chapter.name }}</h3>
-              {% if next_card.teaser %}<p class="text-sm text-gray-300 mt-1">{% if next_card.duration %}{{ next_card.duration }} · {% endif %}{{ next_card.teaser }}</p>{% endif %}
+              {% if next_card.teaser %}<p class="text-sm text-muted mt-1">{% if next_card.duration %}{{ next_card.duration }} · {% endif %}{{ next_card.teaser }}</p>{% endif %}
             </div>
           </a>
         {% else %}<div></div>{% endif %}
         {% if prev_card %}
-          <a href="{{ url_for('public.video', slug=prev_card.slug) }}" class="flex items-center gap-4 bg-[#2B3D45]/60 rounded-2xl p-4 hover:bg-[#2B3D45]">
+          <a href="{{ url_for('public.video', slug=prev_card.slug) }}" class="flex items-center gap-4 border border-line rounded-2xl p-4 hover:bg-band">
             {% if prev_card.yt %}<img src="https://i.ytimg.com/vi/{{ prev_card.yt }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="270" class="w-28 aspect-video object-cover rounded-lg">{% endif %}
             <div>
-              <span class="text-xs uppercase tracking-widest font-bold text-gray-400">← Previous</span>
+              <span class="text-xs uppercase tracking-widest font-bold text-muted">← Previous</span>
               <h3 class="font-bold">{{ prev_card.chapter.name }}</h3>
             </div>
           </a>
