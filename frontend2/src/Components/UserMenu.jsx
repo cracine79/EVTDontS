@@ -39,7 +39,7 @@ export const UserMenu = () => {
                 <i className="fa-solid fa-chevron-down text-xs"></i>
             </button>
             {open && (
-                <div className="absolute right-0 mt-2 w-60 bg-band border border-line rounded-2xl shadow-2xl py-2 text-base font-semibold z-50">
+                <div className="absolute right-0 mt-2 w-60 bg-band text-ink border border-line rounded-2xl shadow-2xl py-2 text-base font-semibold z-50">
                     <button type="button" className={item} onClick={() => go('/userhome')}><i className={`fa-solid fa-house ${icon}`}></i>My dashboard</button>
                     <a className={item} href="/videos"><i className={`fa-solid fa-video ${icon}`}></i>Video library</a>
                     <button type="button" className={item} onClick={() => go('/quizgenerator')}><i className={`fa-solid fa-bolt ${icon}`}></i>Review quiz</button>
