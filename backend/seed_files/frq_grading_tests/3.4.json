@@ -1,0 +1,182 @@
+{
+ "chapter": "3.4 Cross Price Elasticity of Demand (XED)",
+ "source": "Made-up answers scored by the site owner on 2026-12-04 (3.4 FRQ Grading Test Answers doc). Owner then flipped 1c-2 to Not earned to keep the work-shown rule, so the doc differs from this key there.",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Game consoles and video games",
+   "part": "a",
+   "answer": "%ΔP = (500 − 400)/400 = 25%. %ΔQ = (480 − 600)/600 = −20%. XED = −20/25 = −0.8",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Game consoles and video games",
+   "part": "a",
+   "answer": "XED = 20% / 25% = 0.8",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-1",
+   "frq": "Game consoles and video games",
+   "part": "b",
+   "answer": "Complements, because the XED is negative.",
+   "earlier_answers": {
+    "a": "XED = −0.8"
+   },
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Game consoles and video games",
+   "part": "b",
+   "answer": "Complements because people who buy a console need games to play on it.",
+   "earlier_answers": {
+    "a": "XED = −0.8"
+   },
+   "earned": false
+  },
+  {
+   "id": "1c-1",
+   "frq": "Game consoles and video games",
+   "part": "c",
+   "answer": "−0.8 × −10% = 8%, so video game sales go up 8%.",
+   "earlier_answers": {
+    "a": "XED = −0.8"
+   },
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Game consoles and video games",
+   "part": "c",
+   "answer": "Sales of games go up 8% because consoles are cheaper.",
+   "earlier_answers": {
+    "a": "XED = −0.8"
+   },
+   "earned": false
+  },
+  {
+   "id": "2a-1",
+   "frq": "Two brands of orange juice",
+   "part": "a",
+   "answer": "Price of Sunny up 25% (4 to 5). Valley sales up 30% (200 to 260). XED = 30/25 = 1.2",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Two brands of orange juice",
+   "part": "a",
+   "answer": "XED = 25% ÷ 30% = 0.83",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Two brands of orange juice",
+   "part": "b",
+   "answer": "Substitutes. When Sunny's price went up, people bought more Valley, so both changes went in the same direction.",
+   "earlier_answers": {
+    "a": "XED = 1.2"
+   },
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Two brands of orange juice",
+   "part": "b",
+   "answer": "Substitutes, positive.",
+   "earlier_answers": {
+    "a": "XED = 1.2"
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-1",
+   "frq": "Two brands of orange juice",
+   "part": "c",
+   "answer": "Decrease. Sunny is cheaper now so some people switch from Valley to Sunny.",
+   "earlier_answers": {
+    "b": "Substitutes"
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Two brands of orange juice",
+   "part": "c",
+   "answer": "Decrease.",
+   "earlier_answers": {
+    "b": "Substitutes"
+   },
+   "earned": false
+  },
+  {
+   "id": "3a-1",
+   "frq": "Tennis rackets",
+   "part": "a",
+   "answer": "Substitutes since 2.0 is positive.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Tennis rackets",
+   "part": "a",
+   "answer": "Substitutes, because people buy one racket or the other.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "Tennis rackets",
+   "part": "b",
+   "answer": "Tennis balls because 1.5 is bigger than 0.1 when you ignore the negative signs.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Tennis rackets",
+   "part": "b",
+   "answer": "Sunscreen, since −0.1 is greater than −1.5.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Tennis rackets",
+   "part": "c",
+   "answer": "−1.5 = %ΔQ / 10%, so %ΔQ = −15%.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Tennis rackets",
+   "part": "c",
+   "answer": "1.5 × 10% = 15%, so tennis ball sales rise 15%.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-1",
+   "frq": "Tennis rackets",
+   "part": "d",
+   "answer": "Pro rackets. 2.0 is bigger than 1.5 in absolute value.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Tennis rackets",
+   "part": "d",
+   "answer": "Tennis balls, since −1.5 is negative so they're complements, and Pro rackets are only substitutes.",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}
