@@ -1,4 +1,5 @@
-"""Topic mastery and review selection, computed from a student's answer history (UserPerformance).
+"""Topic mastery and review selection, computed from a student's answer history
+(quiz answers in UserPerformance plus FRQ parts in FrqPartAttempt).
 
 How a topic's mastery score works:
   * Recent answers count more. The newest answer has weight 1, the one before it RECENCY_DECAY,
@@ -23,7 +24,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta
 
 from exts import db
-from models import Question, UserPerformance
+from models import FrqPart, FrqPartAttempt, Question, UserPerformance
 
 # ---- tuning knobs ----
 RECENCY_DECAY = 0.85           # weight of each older answer relative to the next newer one
@@ -64,6 +65,15 @@ def _history(user_id, topic_ids=None):
     by_topic = defaultdict(list)
     for question_id, is_correct, answered_at, topic_id in q.all():
         by_topic[topic_id].append((question_id, bool(is_correct), answered_at))
+    # FRQ parts count like quiz answers (keyed ('frq', part_id) so they never match a question id)
+    f = (db.session.query(FrqPartAttempt.part_id, FrqPartAttempt.earned,
+                          FrqPartAttempt.answered_at, FrqPart.topic_id)
+         .join(FrqPart, FrqPart.id == FrqPartAttempt.part_id)
+         .filter(FrqPartAttempt.user_id == user_id))
+    if topic_ids is not None:
+        f = f.filter(FrqPart.topic_id.in_(list(topic_ids)))
+    for part_id, earned, answered_at, topic_id in f.all():
+        by_topic[topic_id].append((('frq', part_id), bool(earned), answered_at))
     for answers in by_topic.values():
         answers.sort(key=lambda a: a[2], reverse=True)
     return by_topic

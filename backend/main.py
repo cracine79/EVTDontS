@@ -9,6 +9,7 @@ from flask_compress import Compress
 from flask_migrate import Migrate
 from progress import progress_ns
 from quiz import quiz_ns
+from frq import frq_ns
 from results import results_ns
 from units import units_ns
 from chapters import chapters_ns
@@ -60,6 +61,7 @@ def create_app(config):
     api.add_namespace(auth_ns)
     api.add_namespace(progress_ns)
     api.add_namespace(quiz_ns)
+    api.add_namespace(frq_ns)
     api.add_namespace(results_ns)
     api.add_namespace(units_ns)
     api.add_namespace(chapters_ns)

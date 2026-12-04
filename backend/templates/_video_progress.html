@@ -74,19 +74,35 @@
         }
       });
 
-      // Main button: take/retake the quiz (yellow when it's the next thing to do)
-      var quizUrl = '/app/quiz?chapter=' + chapterId;
+      // Buttons: the next thing to do comes first, yellow and full width; the rest sit side by side
+      // underneath on one line each (stacked on phones). Before the quiz is passed that's the quiz;
+      // after, it's FRQ practice (or the next chapter in their plan when the chapter has no FRQs).
       var needsQuiz = !hasGrade || p.quiz_grade < 85;
-      var html = '<a href="' + quizUrl + '" class="' + (needsQuiz ? 'btn-primary text-lg px-7 py-3' : 'btn-secondary px-6 py-2.5') + '">' +
-        '<i class="fa-solid fa-' + (hasGrade ? 'rotate-right' : 'pen-to-square') + '"></i> ' +
-        (hasGrade ? 'Retake the chapter quiz' : 'Take the chapter quiz') + '</a>';
-      if (nextId && sideLink(nextId)) {
-        html += '<a href="' + sideLink(nextId).getAttribute('href') + '" class="' + (needsQuiz ? 'btn-secondary px-6 py-2.5' : 'btn-primary text-lg px-7 py-3') + '">' +
-          'Next in your plan: ' + sideTitle(nextId).split(' ')[0] + ' <i class="fa-solid fa-arrow-right"></i></a>';
-      } else if (!isCurrent && data.current_chapter_id && sideLink(data.current_chapter_id)) {
-        html += '<a href="' + sideLink(data.current_chapter_id).getAttribute('href') + '" class="btn-secondary px-6 py-2.5">' +
-          'Back to your plan: ' + sideTitle(data.current_chapter_id).split(' ')[0] + ' <i class="fa-solid fa-arrow-right"></i></a>';
+      var hasFrqs = box.hasAttribute('data-has-frqs');
+      var buttons = [{
+        href: '/app/quiz?chapter=' + chapterId, main: needsQuiz,
+        label: '<i class="fa-solid fa-' + (hasGrade ? 'rotate-right' : 'pen-to-square') + '"></i> ' +
+          (hasGrade ? (needsQuiz ? 'Retake the chapter quiz' : 'Retake the quiz') : 'Take the chapter quiz')
+      }];
+      if (hasFrqs) {
+        buttons.push({ href: '/app/frq/' + encodeURIComponent(box.dataset.chapterSlug), main: !needsQuiz,
+                       label: '<i class="fa-solid fa-file-lines"></i> Practice FRQs' });
       }
+      if (nextId && sideLink(nextId)) {
+        buttons.push({ href: sideLink(nextId).getAttribute('href'), main: !needsQuiz && !hasFrqs,
+                       label: 'Next: ' + sideTitle(nextId).split(' ')[0] + ' <i class="fa-solid fa-arrow-right"></i>' });
+      } else if (!isCurrent && data.current_chapter_id && sideLink(data.current_chapter_id)) {
+        buttons.push({ href: sideLink(data.current_chapter_id).getAttribute('href'), main: false,
+                       label: 'Back to your plan: ' + sideTitle(data.current_chapter_id).split(' ')[0] + ' <i class="fa-solid fa-arrow-right"></i>' });
+      }
+      buttons.sort(function (a, b) { return b.main - a.main; });
+      var rest = buttons.filter(function (b) { return !b.main; }).length;
+      var html = buttons.map(function (b) {
+        var wide = b.main || rest === 1;   // the main button, or a lone secondary, spans both columns
+        return '<a href="' + b.href + '" class="' +
+          (b.main ? 'btn-primary text-lg px-7 py-3' : 'btn-secondary px-5 py-2.5 whitespace-nowrap') +
+          (wide ? ' sm:col-span-2' : '') + '">' + b.label + '</a>';
+      }).join('');
       box.querySelector('[data-actions]').innerHTML = html;
       box.classList.remove('hidden');
     }).catch(function () {});

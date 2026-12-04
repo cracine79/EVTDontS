@@ -1,0 +1,324 @@
+{
+ "chapter": "3.1 Price Elasticity of Demand (PED)",
+ "source": "Made-up answers scored by the site owner on 2026-12-04 (3.1 FRQ Grading Test Answers doc), with 9 scores corrected to match the rubric rules the owner confirmed.",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Movie tickets",
+   "part": "a",
+   "answer": "(10 − 8)/8 = 0.25 × 100 = 25% increase",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Movie tickets",
+   "part": "a",
+   "answer": "25%",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-3",
+   "frq": "Movie tickets",
+   "part": "a",
+   "answer": "(10 − 8)/10 = 20%",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-1",
+   "frq": "Movie tickets",
+   "part": "b",
+   "answer": "%ΔQ = (450 − 500)/500 = −10%. PED = −10% / 25% = −0.4",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Movie tickets",
+   "part": "b",
+   "answer": "PED = 0.4 because quantity went down 10% and price went up 25%",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-3",
+   "frq": "Movie tickets",
+   "part": "b",
+   "answer": "PED = 50/2 = 25",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-1",
+   "frq": "Movie tickets",
+   "part": "c",
+   "answer": "Inelastic because 0.4 < 1",
+   "earlier_answers": {
+    "b": "0.4"
+   },
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Movie tickets",
+   "part": "c",
+   "answer": "Inelastic. Quantity demanded is relatively insensitive to changes in price.",
+   "earlier_answers": {
+    "b": "0.4"
+   },
+   "earned": false
+  },
+  {
+   "id": "1c-3",
+   "frq": "Movie tickets",
+   "part": "c",
+   "answer": "Elastic because 2.5 is greater than 1, so the % change in quantity demanded is bigger than the % change in price.",
+   "earlier_answers": {
+    "b": "2.5"
+   },
+   "earned": true
+  },
+  {
+   "id": "1d-1",
+   "frq": "Movie tickets",
+   "part": "d",
+   "answer": "0.4 × 10 = 4% increase in quantity demanded",
+   "earlier_answers": {
+    "b": "0.4"
+   },
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Movie tickets",
+   "part": "d",
+   "answer": "It would go up 4%",
+   "earlier_answers": {
+    "b": "0.4"
+   },
+   "earned": false
+  },
+  {
+   "id": "1d-3",
+   "frq": "Movie tickets",
+   "part": "d",
+   "answer": "2.5 × 10% = 25%, so quantity demanded rises by 25%",
+   "earlier_answers": {
+    "b": "2.5"
+   },
+   "earned": true
+  },
+  {
+   "id": "2a-1",
+   "frq": "Concert T-shirts",
+   "part": "a",
+   "answer": "%ΔP = 5/20 = 25%, %ΔQ = −80/200 = −40%, PED = 40/25 = 1.6",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Concert T-shirts",
+   "part": "a",
+   "answer": "PED = [(120 − 200)/200] ÷ [(25 − 20)/20] = −0.4 ÷ 0.25 = −1.6",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-3",
+   "frq": "Concert T-shirts",
+   "part": "a",
+   "answer": "%ΔQ = −80/120 = −66.7%, %ΔP = 5/25 = 20%, PED = 3.3",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Concert T-shirts",
+   "part": "b",
+   "answer": "Elastic since 1.6 > 1",
+   "earlier_answers": {
+    "a": "1.6"
+   },
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Concert T-shirts",
+   "part": "b",
+   "answer": "Elastic because consumers are very sensitive to the price of T-shirts",
+   "earlier_answers": {
+    "a": "1.6"
+   },
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Concert T-shirts",
+   "part": "b",
+   "answer": "Elastic, because the 40% drop in demand is bigger than the 25% rise in price",
+   "earlier_answers": {
+    "a": "1.6"
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-1",
+   "frq": "Concert T-shirts",
+   "part": "c",
+   "answer": "More than 10% because demand is elastic, so quantity demanded changes by a bigger percentage than price",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Concert T-shirts",
+   "part": "c",
+   "answer": "More than 10%, it's elastic",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-3",
+   "frq": "Concert T-shirts",
+   "part": "c",
+   "answer": "Less than 10% because PED is 1.6",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Concert T-shirts",
+   "part": "d",
+   "answer": "32/1.6 = 20%",
+   "earlier_answers": {
+    "a": "1.6"
+   },
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Concert T-shirts",
+   "part": "d",
+   "answer": "1.6 = 32/x, so x = 20% decrease in price",
+   "earlier_answers": {
+    "a": "1.6"
+   },
+   "earned": true
+  },
+  {
+   "id": "2d-3",
+   "frq": "Concert T-shirts",
+   "part": "d",
+   "answer": "32 × 1.6 = 51.2%",
+   "earlier_answers": {
+    "a": "1.6"
+   },
+   "earned": false
+  },
+  {
+   "id": "3a-1",
+   "frq": "Special cases",
+   "part": "a",
+   "answer": "%ΔP = 10/50 = 20%, %ΔQ = 0%, PED = 0/20 = 0",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Special cases",
+   "part": "a",
+   "answer": "PED = 0 since quantity didn't change",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-3",
+   "frq": "Special cases",
+   "part": "a",
+   "answer": "PED = 20/0 = undefined",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "Special cases",
+   "part": "b",
+   "answer": "Perfectly inelastic",
+   "earlier_answers": {
+    "a": "0"
+   },
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Special cases",
+   "part": "b",
+   "answer": "Inelastic",
+   "earlier_answers": {
+    "a": "0"
+   },
+   "earned": false
+  },
+  {
+   "id": "3b-3",
+   "frq": "Special cases",
+   "part": "b",
+   "answer": "Perfectly elastic",
+   "earlier_answers": {
+    "a": "PED = 20/0 = undefined (infinite)"
+   },
+   "earned": true
+  },
+  {
+   "id": "3c-1",
+   "frq": "Special cases",
+   "part": "c",
+   "answer": "Infinity",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Special cases",
+   "part": "c",
+   "answer": "PED = ∞, perfectly elastic",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-3",
+   "frq": "Special cases",
+   "part": "c",
+   "answer": "Perfectly elastic",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-1",
+   "frq": "Special cases",
+   "part": "d",
+   "answer": "Unit elastic",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Special cases",
+   "part": "d",
+   "answer": "Unitary elastic because PED = 1",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-3",
+   "frq": "Special cases",
+   "part": "d",
+   "answer": "Perfectly elastic since quantity changed by the same amount as price",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}

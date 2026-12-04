@@ -75,7 +75,7 @@ export const TopicMovement = ({ topicIds, describe }) => {
 const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
 
 // Pop-up player that starts the chapter video at the part that explains a question
-const RewatchPlayer = ({ clip, onClose }) => {
+export const RewatchPlayer = ({ clip, onClose }) => {
     const closeRef = useRef(null)
     useEffect(() => {
         const onKey = (e) => { if (e.key === 'Escape') onClose() }

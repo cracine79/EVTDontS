@@ -86,13 +86,15 @@
             {% endif %}
           </div>
 
-          <div class="lo-only mt-6 flex flex-col sm:flex-row gap-4">
-            <a href="/app/freequiz/{{ chapter.slug | urlencode }}" class="btn-primary text-lg px-7 py-3"><i class="fa-solid fa-pen-to-square"></i> Take the free quiz</a>
-            <a href="{{ auth_url('signup') }}" class="btn-secondary text-lg px-7 py-3"><i class="fa-solid fa-chart-line"></i> Sign up to track progress</a>
+          {# Main next step on its own row, the rest as single-line buttons side by side (stacked on phones) #}
+          <div class="lo-only mt-6 grid sm:grid-cols-2 gap-3">
+            <a href="/app/freequiz/{{ chapter.slug | urlencode }}" class="btn-primary text-lg px-7 py-3 sm:col-span-2"><i class="fa-solid fa-pen-to-square"></i> Take the free quiz</a>
+            {% if has_frqs %}<a href="/app/frq/{{ chapter.slug | urlencode }}" class="btn-secondary px-5 py-2.5 whitespace-nowrap"><i class="fa-solid fa-file-lines"></i> Practice FRQs</a>{% endif %}
+            <a href="{{ auth_url('signup') }}" class="btn-secondary px-5 py-2.5 whitespace-nowrap{% if not has_frqs %} sm:col-span-2{% endif %}"><i class="fa-solid fa-chart-line"></i> Track your progress</a>
           </div>
 
           {# Logged-in students: their progress on this chapter (filled in by the script below) #}
-          <section id="my-progress" data-chapter-id="{{ chapter.id }}" aria-labelledby="my-progress-heading"
+          <section id="my-progress" data-chapter-id="{{ chapter.id }}" data-chapter-slug="{{ chapter.slug }}"{% if has_frqs %} data-has-frqs{% endif %} aria-labelledby="my-progress-heading"
                    class="li-only hidden mt-6 bg-band rounded-2xl p-5 sm:p-6 border-l-8 unit-border">
             <div class="flex flex-wrap items-center justify-between gap-3">
               <h2 id="my-progress-heading" class="text-lg font-bold">Your progress</h2>
@@ -123,7 +125,7 @@
               {% endfor %}
             </ul>
             {% endif %}
-            <div data-actions class="mt-5 flex flex-col sm:flex-row gap-3"></div>
+            <div data-actions class="mt-5 grid sm:grid-cols-2 gap-3"></div>
           </section>
 
           {% if key_moments %}

@@ -48,3 +48,4 @@ wrapt==2.5.2
 zipp==3.21.0
 zstandard==0.25.0
 python-slugify
+anthropic==0.125.0

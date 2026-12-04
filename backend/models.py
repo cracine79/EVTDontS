@@ -244,3 +244,63 @@ class UserTopicProgress(db.Model):
 
     user = relationship('User', back_populates='topic_progresses')
     topic = relationship('QuestionTopic', back_populates = 'user_progresses')
+
+
+class Frq(db.Model):
+    """A free-response question (AP-style FRQ) for a chapter: a setup paragraph plus lettered parts."""
+    __tablename__ = 'frq'
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    chapter_id: Mapped[int] = mapped_column(ForeignKey('chapter.id', name='frq_chapter_id'), nullable=False)
+    order: Mapped[int] = mapped_column(Integer, nullable=False)
+    title: Mapped[str] = mapped_column(String(100), nullable=False)
+    stem: Mapped[str] = mapped_column(Text, nullable=False)
+    # Same format as Question.figure (frontend2 QuestionFigure.jsx)
+    figure: Mapped[dict] = mapped_column(JSON, nullable=True)
+
+    chapter: Mapped["Chapter"] = relationship('Chapter')
+    parts: Mapped[list["FrqPart"]] = relationship('FrqPart', back_populates='frq', order_by='FrqPart.order')
+
+
+class FrqPart(db.Model):
+    """One lettered part of an FRQ, worth one point, scored against its rubric line."""
+    __tablename__ = 'frq_part'
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    frq_id: Mapped[int] = mapped_column(ForeignKey('frq.id', name='frq_part_frq_id'), nullable=False)
+    topic_id: Mapped[int] = mapped_column(ForeignKey('question_topic.id', name='frq_part_topic_id'), nullable=False)
+    order: Mapped[int] = mapped_column(Integer, nullable=False)
+    label: Mapped[str] = mapped_column(String(10), nullable=False)       # "a", "b", ...
+    prompt: Mapped[str] = mapped_column(Text, nullable=False)
+    rubric: Mapped[str] = mapped_column(Text, nullable=False)            # what earns the point
+    sample_full: Mapped[str] = mapped_column(Text, nullable=False)       # an answer that earns it
+    sample_miss: Mapped[str] = mapped_column(Text, nullable=True)        # a common answer that doesn't
+    video_start: Mapped[int] = mapped_column(Integer, nullable=True)     # rewatch point (seconds)
+
+    frq: Mapped["Frq"] = relationship('Frq', back_populates='parts')
+    topic: Mapped["QuestionTopic"] = relationship('QuestionTopic')
+
+
+class FrqPartAttempt(db.Model):
+    """A student's answer to one FRQ part and whether it earned the point.
+    scored_by is 'self' (student ticked the rubric) or 'ai'."""
+    __tablename__ = 'frq_part_attempt'
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey('user.id', name='frq_attempt_user_id'), nullable=False, index=True)
+    part_id: Mapped[int] = mapped_column(ForeignKey('frq_part.id', name='frq_attempt_part_id'), nullable=False)
+    answer_text: Mapped[str] = mapped_column(Text, nullable=False, default='')
+    earned: Mapped[bool] = mapped_column(Boolean, nullable=False)
+    scored_by: Mapped[str] = mapped_column(String(10), nullable=False, default='self')
+    feedback: Mapped[str] = mapped_column(Text, nullable=True)
+    answered_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+
+    part: Mapped["FrqPart"] = relationship('FrqPart')
+
+
+class FrqGradeUsage(db.Model):
+    """One AI-graded FRQ submission: drives the per-student daily limit and the site's monthly budget."""
+    __tablename__ = 'frq_grade_usage'
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey('user.id', name='frq_usage_user_id'), nullable=False, index=True)
+    frq_id: Mapped[int] = mapped_column(ForeignKey('frq.id', name='frq_usage_frq_id'), nullable=False)
+    model: Mapped[str] = mapped_column(String(50), nullable=False)
+    cost_usd: Mapped[float] = mapped_column(db.Float, nullable=False, default=0.0)
+    created_at: Mapped[datetime] = mapped_column(DateTime, nullable=False, index=True)

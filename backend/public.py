@@ -13,7 +13,7 @@ from sqlalchemy import text
 from exts import db
 from datetime import datetime, timedelta, timezone
 
-from models import Chapter, Question, QuestionTopic, Unit
+from models import Chapter, Frq, Question, QuestionTopic, Unit
 from quiz import chapter_quiz_size
 
 public_bp = Blueprint('public', __name__)
@@ -366,6 +366,7 @@ def video(slug):
         description=description,
         short_name=current['title'],
         chapter_topics=QuestionTopic.query.filter_by(chapter_id=chapter.id).order_by(QuestionTopic.id).all(),
+        has_frqs=Frq.query.filter_by(chapter_id=chapter.id).first() is not None,
     )
 
 

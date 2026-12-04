@@ -27,6 +27,7 @@ import { ContactUs } from './Components/ContactUs';
 import { MessageSent } from './Components/MessageSent';
 import { UserlessResults } from './Components/UserlessResults';
 import { FreeQuiz } from './Components/FreeQuiz';
+import { FrqPractice } from './Components/FrqPractice';
 import { AuthGate } from './Components/AuthGate';
 
 const Layout = () => {
@@ -84,6 +85,10 @@ const router = createBrowserRouter([
       {
         path:"/freequiz/:chapterslug",
         element:<FreeQuiz />
+      },
+      {
+        path:"/frq/:chapterslug",
+        element:<FrqPractice />
       },
       {
         path:'/quizgenerator',
