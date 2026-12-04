@@ -1,0 +1,283 @@
+{
+ "chapter": "4.1 Taxes",
+ "source": "Made-up answers scored by the site owner on 2026-12-04 (4.1 Taxes — FRQ grading test doc). Owner then kept consistency points (1g-4, 2b-3, 2g-2 flipped to Earned), kept 2f-2 Not earned as decided in review, and loosened the 3(d) rubric so deadweight loss earns (3d-2).",
+ "items": [
+  {
+   "id": "1g-1",
+   "frq": "Bottled water",
+   "part": "g",
+   "answer": "$3 × 20 = $60",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Supply + Tax: drawn up $3 from Supply.\nOriginal equilibrium, where Demand crosses Supply: quantity 40, price $6.\nAfter-tax equilibrium, where Demand crosses the student's Supply + Tax (price consumers pay and quantity after the tax): quantity 20, price $8.\nOriginal Supply at the after-tax quantity (price producers receive): quantity 20, price $5.\nMarked point at quantity 40, price $6 (labeled PE, QE).\nMarked point at quantity 20, price $8 (labeled Pconsumer, QT).\nMarked point at quantity 20, price $5 (labeled Pproducer, QT)."
+  },
+  {
+   "id": "1g-2",
+   "frq": "Bottled water",
+   "part": "g",
+   "answer": "$60",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Supply + Tax: drawn up $3 from Supply.\nOriginal equilibrium, where Demand crosses Supply: quantity 40, price $6.\nAfter-tax equilibrium, where Demand crosses the student's Supply + Tax (price consumers pay and quantity after the tax): quantity 20, price $8.\nOriginal Supply at the after-tax quantity (price producers receive): quantity 20, price $5.\nMarked point at quantity 40, price $6 (labeled PE, QE).\nMarked point at quantity 20, price $8 (labeled Pconsumer, QT).\nMarked point at quantity 20, price $5 (labeled Pproducer, QT)."
+  },
+  {
+   "id": "1g-3",
+   "frq": "Bottled water",
+   "part": "g",
+   "answer": "$3 × 40 = $120",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Supply + Tax: drawn up $3 from Supply.\nOriginal equilibrium, where Demand crosses Supply: quantity 40, price $6.\nAfter-tax equilibrium, where Demand crosses the student's Supply + Tax (price consumers pay and quantity after the tax): quantity 20, price $8.\nOriginal Supply at the after-tax quantity (price producers receive): quantity 20, price $5.\nMarked point at quantity 40, price $6 (labeled PE, QE).\nMarked point at quantity 20, price $8 (labeled Pconsumer, QT).\nMarked point at quantity 20, price $5 (labeled Pproducer, QT)."
+  },
+  {
+   "id": "1g-4",
+   "frq": "Bottled water",
+   "part": "g",
+   "answer": "2 × 26.67 = $53.33",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Supply + Tax: drawn up $2 from Supply.\nOriginal equilibrium, where Demand crosses Supply: quantity 40, price $6.\nAfter-tax equilibrium, where Demand crosses the student's Supply + Tax (price consumers pay and quantity after the tax): quantity 26.67, price $7.33.\nOriginal Supply at the after-tax quantity (price producers receive): quantity 26.67, price $5.33.\nMarked point at quantity 40, price $6 (labeled PE, QE).\nMarked point at quantity 26.67, price $7.33 (labeled Pconsumer, QT).\nMarked point at quantity 26.67, price $5.33 (labeled Pproducer, QT)."
+  },
+  {
+   "id": "1g-5",
+   "frq": "Bottled water",
+   "part": "g",
+   "answer": "(8 − 5) × 20 = 60",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Supply + Tax: drawn up $3 from Supply.\nOriginal equilibrium, where Demand crosses Supply: quantity 40, price $6.\nAfter-tax equilibrium, where Demand crosses the student's Supply + Tax (price consumers pay and quantity after the tax): quantity 20, price $8.\nOriginal Supply at the after-tax quantity (price producers receive): quantity 20, price $5.\nMarked point at quantity 40, price $6 (labeled PE, QE).\nMarked point at quantity 20, price $8 (labeled Pconsumer, QT).\nMarked point at quantity 20, price $5 (labeled Pproducer, QT)."
+  },
+  {
+   "id": "2a-1",
+   "frq": "Yoga classes",
+   "part": "a",
+   "answer": "Consumers pay $22, producers get $17.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Yoga classes",
+   "part": "a",
+   "answer": "$22",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Yoga classes",
+   "part": "a",
+   "answer": "Consumers pay $22 and producers receive $20.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Yoga classes",
+   "part": "b",
+   "answer": "$17 × 400 = $6,800",
+   "earlier_answers": {
+    "a": "Consumers pay $22, producers get $17."
+   },
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Yoga classes",
+   "part": "b",
+   "answer": "$22 × 400 = $8,800",
+   "earlier_answers": {
+    "a": "Consumers pay $22, producers get $17."
+   },
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Yoga classes",
+   "part": "b",
+   "answer": "20 × 400 = 8,000",
+   "earlier_answers": {
+    "a": "Consumers pay $22 and producers receive $20."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-1",
+   "frq": "Yoga classes",
+   "part": "c",
+   "answer": "(22 − 17) × 400 = 2,000",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Yoga classes",
+   "part": "c",
+   "answer": "$5 × 500 = $2,500",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Yoga classes",
+   "part": "d",
+   "answer": "½ × (30 − 22) × 400 = $1,600",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Yoga classes",
+   "part": "d",
+   "answer": "(30 − 22) × 400 = 3,200",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-1",
+   "frq": "Yoga classes",
+   "part": "e",
+   "answer": "½ × 5 × 100 = $250",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Yoga classes",
+   "part": "e",
+   "answer": "5 × 100 = 500",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2f-1",
+   "frq": "Yoga classes",
+   "part": "f",
+   "answer": "(22 − 20) / 5 = 40%",
+   "earlier_answers": {
+    "a": "Consumers pay $22, producers get $17."
+   },
+   "earned": true
+  },
+  {
+   "id": "2f-2",
+   "frq": "Yoga classes",
+   "part": "f",
+   "answer": "Consumers pay $2 of the $5 tax.",
+   "earlier_answers": {
+    "a": "Consumers pay $22, producers get $17."
+   },
+   "earned": false
+  },
+  {
+   "id": "2g-1",
+   "frq": "Yoga classes",
+   "part": "g",
+   "answer": "Supply. Producers pay 60% of the tax, and whichever side is more inelastic pays more.",
+   "earlier_answers": {
+    "f": "(22 − 20) / 5 = 40%"
+   },
+   "earned": true
+  },
+  {
+   "id": "2g-2",
+   "frq": "Yoga classes",
+   "part": "g",
+   "answer": "Demand is more inelastic, because consumers pay the bigger share of the tax (60%).",
+   "earlier_answers": {
+    "f": "Consumers pay 3/5 = 60% of the tax."
+   },
+   "earned": true
+  },
+  {
+   "id": "2g-3",
+   "frq": "Yoga classes",
+   "part": "g",
+   "answer": "Demand, because consumers have to pay the higher price.",
+   "earlier_answers": {
+    "f": "(22 − 20) / 5 = 40%"
+   },
+   "earned": false
+  },
+  {
+   "id": "3a-1",
+   "frq": "Gasoline",
+   "part": "a",
+   "answer": "Price goes up and quantity goes down.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Gasoline",
+   "part": "a",
+   "answer": "The price of gas increases.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "Gasoline",
+   "part": "b",
+   "answer": "Less than $0.50, because producers end up paying some of the tax.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Gasoline",
+   "part": "b",
+   "answer": "Less than $0.50, because demand is inelastic.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Gasoline",
+   "part": "c",
+   "answer": "Consumers, because PED < PES.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Gasoline",
+   "part": "c",
+   "answer": "Consumers, because gas is a necessity and people have to drive to work.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-1",
+   "frq": "Gasoline",
+   "part": "d",
+   "answer": "MB > MC at the new quantity, so it's not allocatively efficient. Too few resources go to gasoline.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Gasoline",
+   "part": "d",
+   "answer": "No, it is not allocatively efficient because the tax creates deadweight loss.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3e-1",
+   "frq": "Gasoline",
+   "part": "e",
+   "answer": "Quantity stays the same, because buyers purchase the same amount no matter the price, so the price rises by the whole $0.50.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3e-2",
+   "frq": "Gasoline",
+   "part": "e",
+   "answer": "Quantity doesn't change.",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}

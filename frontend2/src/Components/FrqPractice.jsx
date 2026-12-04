@@ -5,22 +5,40 @@ import { apiFetch } from "../api"
 import { updateTopicProg } from "../Slices/topicProgSlice"
 import { updateTopics } from "../Slices/topicsSlice"
 import { QuestionFigure } from "./QuestionFigure"
+import { GraphBuilder } from "./GraphBuilder"
+import { describeGraph, freshState, gradeGraphPart } from "./graphEngine"
 import { RewatchPlayer, TopicMovement } from "./ResultsParts"
 import { goToVideoPage, splitChapterName, unitStyle } from "./ui"
 
 const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
+const stripTags = (html) => (html || '').replace(/<[^>]+>/g, '')
+// "P_consumer" in FRQ text -> P with a subscript
+const Sub = ({ text }) => String(text ?? '').split(/\b([PQ])_([A-Za-z]+)\b/).map((piece, i, arr) =>
+    i % 3 === 1 ? <span key={i}>{piece}<sub>{arr[i + 1]}</sub></span> : i % 3 === 2 ? null : piece)
 
 // One part after checking: the student's answer, the rubric, examples, and either the AI's score and
 // feedback (feedback given) or the student's own earned / not yet choice
-const ScorePart = ({ part, answer, earned, feedback, onScore, onRewatch }) => (
+const ScorePart = ({ part, answer, earned, feedback, autoFeedback, onScore, onRewatch }) => (
     <li className="panel rounded-2xl p-5 sm:p-6 border-l-8"
         style={{ borderColor: earned === true ? 'var(--u2)' : earned === false ? 'var(--u3)' : 'var(--line)' }}>
-        <p className="font-semibold"><span className="unit-text font-extrabold mr-1">({part.label})</span> {part.prompt}</p>
+        <p className="font-semibold"><span className="unit-text font-extrabold mr-1">({part.label})</span> <Sub text={part.prompt} /></p>
+        {part.kind === 'graph' ? (
+            <div className={`mt-3 rounded-xl border px-4 py-3 text-sm ${earned ? 'tint-good' : 'tint-bad'}`}>
+                <p className="font-extrabold">
+                    {earned ? <><i className="fa-solid fa-check text-good-text mr-2"></i>Point earned</>
+                        : <><i className="fa-solid fa-xmark text-bad-text mr-2"></i>Point not earned yet</>}
+                    <span className="ml-2 font-semibold text-muted">· scored from your graph</span>
+                </p>
+                {/* feedback HTML comes from graphEngine.js, which escapes everything except <sub> labels */}
+                <p className="mt-1" dangerouslySetInnerHTML={{ __html: autoFeedback || '' }}></p>
+            </div>
+        ) : (
         <div className="mt-3 rounded-xl bg-band px-4 py-3 text-sm">
             <p className="text-xs uppercase tracking-widest font-bold text-muted">Your answer</p>
             <p className="mt-1 whitespace-pre-line">{answer.trim() || <span className="italic text-muted">No answer</span>}</p>
         </div>
-        {feedback && (
+        )}
+        {feedback && part.kind !== 'graph' && (
             <div className={`mt-3 rounded-xl border px-4 py-3 text-sm ${earned ? 'tint-good' : 'tint-bad'}`}>
                 <p className="font-extrabold">
                     {earned ? <><i className="fa-solid fa-check text-good-text mr-2"></i>Point earned</>
@@ -30,18 +48,18 @@ const ScorePart = ({ part, answer, earned, feedback, onScore, onRewatch }) => (
             </div>
         )}
         <div className="mt-3 grid gap-2 text-sm">
-            <p><b>Earns the point:</b> {part.rubric}</p>
+            <p><b>Earns the point:</b> <Sub text={part.rubric} /></p>
             <p className="rounded-xl tint-good border px-4 py-2">
-                <i className="fa-solid fa-check text-good-text mr-2"></i><b>Example that earns it:</b> {part.sample_full}
+                <i className="fa-solid fa-check text-good-text mr-2"></i><b>Example that earns it:</b> <Sub text={part.sample_full} />
             </p>
             {part.sample_miss && (
                 <p className="rounded-xl tint-bad border px-4 py-2">
-                    <i className="fa-solid fa-xmark text-bad-text mr-2"></i><b>Example that doesn't:</b> {part.sample_miss}
+                    <i className="fa-solid fa-xmark text-bad-text mr-2"></i><b>Example that doesn't:</b> <Sub text={part.sample_miss} />
                 </p>
             )}
         </div>
         <div className="mt-4 flex flex-wrap items-center gap-3">
-            {!feedback && <>
+            {!feedback && part.kind !== 'graph' && <>
             <span className="text-sm font-bold">Did your answer earn the point?</span>
             <button type="button" aria-pressed={earned === true} onClick={() => onScore(true)}
                 className={`rounded-full border-2 px-4 py-1.5 text-sm font-bold transition ${earned === true ? 'tint-good border-good' : 'border-line hover:border-ink'}`}>
@@ -96,6 +114,9 @@ export const FrqPractice = () => {
     const [feedback, setFeedback] = useState({}) // part id -> AI feedback (empty when self-scored)
     const [grading, setGrading] = useState(false)
     const [notice, setNotice] = useState(null)   // why AI scoring didn't happen
+    const [graphState, setGraphState] = useState(null)   // the student's graph (graph FRQs)
+    const [autoFeedback, setAutoFeedback] = useState({}) // part id -> graph builder feedback (HTML)
+    const [showExample, setShowExample] = useState(false)
     const [clip, setClip] = useState(null)
     const closeClip = useCallback(() => setClip(null), [])
 
@@ -112,6 +133,7 @@ export const FrqPractice = () => {
 
     const reset = (i) => {
         setIndex(i); setAnswers({}); setChecking(false); setScores({}); setSaved(null); setFeedback({}); setNotice(null)
+        setGraphState(null); setAutoFeedback({}); setShowExample(false)
         window.scrollTo(0, 0)
     }
 
@@ -130,6 +152,20 @@ export const FrqPractice = () => {
     }
 
     const frq = frqs[index]
+    const graphParts = frq.parts.filter((p) => p.kind === 'graph')
+    const myGraph = () => graphState || (frq.graph ? freshState(frq.graph) : null)
+    // Score the graph parts by rule (instant, no AI). Returns {part id: {earned, feedback}}.
+    const scoreGraph = () => {
+        const out = {}
+        for (const p of graphParts) out[p.id] = gradeGraphPart(frq.graph, myGraph(), p.check)
+        setAutoFeedback(Object.fromEntries(Object.entries(out).map(([id, r]) => [id, r.feedback])))
+        return out
+    }
+    const startChecking = () => {
+        const g = scoreGraph()
+        setScores(Object.fromEntries(Object.entries(g).map(([id, r]) => [id, r.earned])))
+        setShowExample(false); setChecking(true); window.scrollTo(0, 0)
+    }
     const allScored = frq.parts.every((p) => typeof scores[p.id] === 'boolean')
     const points = frq.parts.filter((p) => scores[p.id] === true).length
     const isLast = index === frqs.length - 1
@@ -143,7 +179,9 @@ export const FrqPractice = () => {
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
                     frq_id: frq.id,
-                    parts: frq.parts.map((p) => ({ part_id: p.id, answer: answers[p.id] || '', earned: scores[p.id] })),
+                    parts: frq.parts.map((p) => p.kind === 'graph'
+                        ? { part_id: p.id, answer: describeGraph(frq.graph, myGraph()), earned: scores[p.id], feedback: stripTags(autoFeedback[p.id]) }
+                        : { part_id: p.id, answer: answers[p.id] || '', earned: scores[p.id] }),
                 }),
             })
             showResults(await res.json())
@@ -169,15 +207,24 @@ export const FrqPractice = () => {
 
     const getScored = async () => {
         setGrading(true); setNotice(null)
+        const g = scoreGraph()
+        setScores(Object.fromEntries(Object.entries(g).map(([id, r]) => [id, r.earned])))
         try {
             const res = await apiFetch('/api/frq/grade', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ frq_id: frq.id, answers }),
+                body: JSON.stringify({
+                    frq_id: frq.id, answers,
+                    ...(frq.graph ? {
+                        graph_results: Object.fromEntries(Object.entries(g).map(([id, r]) => [id, { earned: r.earned, feedback: stripTags(r.feedback) }])),
+                        graph_summary: describeGraph(frq.graph, myGraph()),
+                    } : {}),
+                }),
             })
             const out = await res.json()
             setScores(Object.fromEntries(Object.entries(out.parts).map(([id, r]) => [id, r.earned])))
-            setFeedback(Object.fromEntries(Object.entries(out.parts).map(([id, r]) => [id, r.feedback])))
+            const graphIds = new Set(graphParts.map((p) => String(p.id)))
+            setFeedback(Object.fromEntries(Object.entries(out.parts).filter(([id]) => !graphIds.has(id)).map(([id, r]) => [id, r.feedback])))
             setQuota(out.quota)
             showResults(out)
         } catch (e) {
@@ -186,7 +233,7 @@ export const FrqPractice = () => {
             setNotice(m ? m[1] : "We couldn't score this right now. You can score it yourself instead.")
             apiFetch('/api/frq/quota').then((r) => r.json()).then(setQuota).catch(() => {})
         } finally {
-            setGrading(false); setChecking(true); window.scrollTo(0, 0)
+            setGrading(false); setShowExample(false); setChecking(true); window.scrollTo(0, 0)
         }
     }
     const scoredByAi = Object.keys(feedback).length > 0
@@ -203,8 +250,23 @@ export const FrqPractice = () => {
                     <p className="mt-2 text-sm text-muted">
                         {frq.parts.length} parts, 1 point each. Answer every part like you would on the AP exam: show your work and explain.
                     </p>
-                    <p className="mt-5 text-lg leading-relaxed">{frq.stem}</p>
+                    <p className="mt-5 text-lg leading-relaxed"><Sub text={frq.stem} /></p>
                     {frq.figure && <QuestionFigure question={frq} className="max-w-md mt-4" />}
+                    {frq.graph && (
+                        <div className="mt-6">
+                            {!checking && <p className="mb-3 text-sm font-bold">Answer the graph parts on this graph.</p>}
+                            <GraphBuilder setup={frq.graph} value={graphState} onChange={setGraphState}
+                                readOnly={checking} showExample={showExample} />
+                            {checking && frq.graph.example && (
+                                <div className="mt-3 flex flex-wrap items-center gap-3 text-sm">
+                                    {showExample && <span className="font-bold">Showing an example answer.</span>}
+                                    <button type="button" className="btn-secondary px-4 py-1.5" onClick={() => setShowExample(!showExample)}>
+                                        {showExample ? 'Back to my graph' : 'Show an example answer'}
+                                    </button>
+                                </div>
+                            )}
+                        </div>
+                    )}
                 </section>
 
                 {!checking ? (
@@ -213,11 +275,15 @@ export const FrqPractice = () => {
                             {frq.parts.map((p) => (
                                 <li key={p.id} className="panel rounded-2xl p-5 sm:p-6">
                                     <label htmlFor={`part-${p.id}`} className="font-semibold block">
-                                        <span className="unit-text font-extrabold mr-1">({p.label})</span> {p.prompt}
+                                        <span className="unit-text font-extrabold mr-1">({p.label})</span> <Sub text={p.prompt} />
                                     </label>
+                                    {p.kind === 'graph' ? (
+                                        <p className="mt-2 text-sm text-muted"><i className="fa-solid fa-chart-line mr-2"></i>Answer this part on the graph above.</p>
+                                    ) : (
                                     <textarea id={`part-${p.id}`} className="field mt-3 h-28 resize-y" maxLength={3000}
                                         value={answers[p.id] || ''} placeholder="Your answer"
                                         onChange={(e) => setAnswers({ ...answers, [p.id]: e.target.value })}></textarea>
+                                    )}
                                 </li>
                             ))}
                         </ol>
@@ -226,16 +292,16 @@ export const FrqPractice = () => {
                             {aiReady ? (
                                 <>
                                     <button type="button" className="btn-primary text-lg px-8 py-3" disabled={grading ||
-                                        !frq.parts.some((p) => (answers[p.id] || '').trim())} onClick={getScored}>
+                                        !(frq.graph || frq.parts.some((p) => (answers[p.id] || '').trim()))} onClick={getScored}>
                                         {grading ? <><i className="fa-solid fa-spinner fa-spin"></i> Scoring your answers...</>
                                             : <><i className="fa-solid fa-wand-magic-sparkles"></i> Get scored</>}
                                     </button>
                                     <button type="button" className="btn-secondary text-lg px-8 py-2.5" disabled={grading}
-                                        onClick={() => { setChecking(true); window.scrollTo(0, 0) }}>Score it myself</button>
+                                        onClick={startChecking}>Score it myself</button>
                                 </>
                             ) : (
                                 <button type="button" className="btn-primary text-lg px-8 py-3"
-                                    onClick={() => { setChecking(true); window.scrollTo(0, 0) }}>
+                                    onClick={startChecking}>
                                     <i className="fa-solid fa-clipboard-check"></i> Check my answers
                                 </button>
                             )}
@@ -261,6 +327,7 @@ export const FrqPractice = () => {
                         <ol className="mt-5 space-y-5">
                             {frq.parts.map((p) => (
                                 <ScorePart key={p.id} part={p} answer={answers[p.id] || ''} earned={scores[p.id]} feedback={feedback[p.id]}
+                                    autoFeedback={autoFeedback[p.id]}
                                     onScore={(v) => { setScores({ ...scores, [p.id]: v }); setSaved(null) }} onRewatch={setClip} />
                             ))}
                         </ol>
@@ -270,7 +337,7 @@ export const FrqPractice = () => {
                                 <button type="button" className="btn-primary text-lg px-8 py-3" disabled={!allScored || saving} onClick={save}>
                                     {saving ? 'Saving...' : allScored ? `Done: ${points} of ${frq.parts.length} points` : 'Score every part to finish'}
                                 </button>
-                                <button type="button" className="btn-secondary text-lg px-8 py-2.5" onClick={() => setChecking(false)}>Edit my answers</button>
+                                <button type="button" className="btn-secondary text-lg px-8 py-2.5" onClick={() => { setShowExample(false); setChecking(false) }}>Edit my answers</button>
                             </div>
                         ) : (
                             <section className="mt-8 panel rounded-3xl p-6 sm:p-8 border-t-8 unit-border text-center">

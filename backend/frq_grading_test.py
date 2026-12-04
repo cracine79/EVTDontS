@@ -5,7 +5,7 @@
     ../.venv/bin/python frq_grading_test.py --effort low --runs 3  # repeat to check it's consistent
 
 Reads seed_files/frq_grading_tests/<chapter>.json (each item: an answer, the student's earlier answers
-it builds on, and the owner's score), grades every item, and prints each disagreement, the agreement
+it builds on, for graph FRQs a description of the student's graph, and the owner's score), grades every item, and prints each disagreement, the agreement
 rate and the cost. Needs ANTHROPIC_API_KEY (in backend/.env, the project root .env, or the environment).
 """
 import argparse
@@ -54,7 +54,8 @@ def main():
         def run(item):
             frq = frqs[item['frq']]
             answers = dict(item['earlier_answers'], **{item['part']: item['answer']})
-            result, usage = frq_grader.grade_frq(frq, answers, [item['part']], args.model, args.effort)
+            result, usage = frq_grader.grade_frq(frq, answers, [item['part']], args.model, args.effort,
+                                                 graph_summary=item.get('graph_summary'))
             return item, result[item['part']], usage
 
         total_cost, rows = 0.0, []

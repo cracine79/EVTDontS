@@ -1,7 +1,8 @@
 """Free-response practice (AP-style FRQs).
 
 Each chapter can have a few FRQs; each FRQ has lettered parts worth one point each. Students type an
-answer per part. Logged-in students can have it scored by AI (frq_grader.py, up to DAILY_LIMIT FRQs a
+answer per part, or for graph parts (kind 'graph') answer on the graph builder, which scores them by rules
+in the browser (scored_by 'auto'); only typed parts go to the AI grader. Logged-in students can have it scored by AI (frq_grader.py, up to DAILY_LIMIT FRQs a
 day while the site is under its monthly budget); otherwise they score themselves against each part's
 rubric line. Logged-in students' scores are saved per part (scored_by 'ai' or 'self') and count toward
 topic mastery like quiz answers (see mastery.py).
@@ -31,9 +32,12 @@ def frq_json(frq):
         'title': frq.title,
         'stem': frq.stem,
         'figure': frq.figure,
+        'graph': frq.graph,
         'parts': [{
             'id': p.id,
             'label': p.label,
+            'kind': p.kind,
+            'check': p.check,
             'prompt': p.prompt,
             'rubric': p.rubric,
             'sample_full': p.sample_full,
@@ -60,12 +64,14 @@ class ChapterFrqs(Resource):
 
 def save_attempts(user, scored, scored_by):
     """Save scored parts and update topic progress. scored: [(part, answer, earned, feedback)].
+    Graph parts are always saved as scored_by 'auto' (the graph builder's rules scored them).
     Returns (topic_progress with mastery, topics) for the app's progress screens."""
     now = datetime.now()
     counts = {}  # topic_id -> [asked, earned]
     for part, answer, earned, feedback in scored:
         db.session.add(FrqPartAttempt(user_id=user.id, part_id=part.id, answer_text=answer[:MAX_ANSWER_CHARS],
-                                      earned=earned, scored_by=scored_by, feedback=feedback, answered_at=now))
+                                      earned=earned, scored_by='auto' if part.kind == 'graph' else scored_by,
+                                      feedback=feedback, answered_at=now))
         c = counts.setdefault(part.topic_id, [0, 0])
         c[0] += 1
         c[1] += earned
@@ -94,6 +100,12 @@ def save_attempts(user, scored, scored_by):
     return add_mastery(topic_progress, user.id), topics
 
 
+def _graph_feedback(part, item):
+    if part.kind != 'graph':
+        return None
+    return str(item.get('feedback') or '')[:1000] or None
+
+
 def _user_and_frq(data):
     user = User.query.filter_by(username=get_jwt_identity()).first()
     frq_id = data.get('frq_id')
@@ -105,7 +117,8 @@ def _user_and_frq(data):
 class FrqAttempts(Resource):
     @jwt_required()
     def post(self):
-        """Save a logged-in student's self-scored FRQ: {frq_id, parts: [{part_id, answer, earned}]}."""
+        """Save a logged-in student's self-scored FRQ: {frq_id, parts: [{part_id, answer, earned, feedback?}]}.
+        Graph parts arrive already scored by the graph builder, with its feedback."""
         data = request.get_json(silent=True) or {}
         user, frq = _user_and_frq(data)
         if not user:
@@ -113,7 +126,8 @@ class FrqAttempts(Resource):
         if not frq:
             return {'message': 'FRQ not found'}, 404
         parts = {p.id: p for p in frq.parts}
-        scored = [(parts[item['part_id']], str(item.get('answer') or ''), item['earned'], None)
+        scored = [(parts[item['part_id']], str(item.get('answer') or ''), item['earned'],
+                   _graph_feedback(parts[item['part_id']], item))
                   for item in data.get('parts') or []
                   if item.get('part_id') in parts and isinstance(item.get('earned'), bool)]
         if not scored:
@@ -164,8 +178,10 @@ class FrqGrade(Resource):
 
     @jwt_required()
     def post(self):
-        """AI-grade a logged-in student's FRQ: {frq_id, answers: {part_id: text}}.
-        Uses one of the student's daily grades. On any grading problem, returns 503 with fallback=True
+        """AI-grade a logged-in student's FRQ: {frq_id, answers: {part_id: text}}, plus for graph FRQs
+        graph_results: {part_id: {earned, feedback}} (scored by the graph builder) and graph_summary (a text
+        description of the student's graph, so typed parts can earn consistency points). Only typed parts go
+        to the AI. Uses one of the student's daily grades. On any grading problem, returns 503 with fallback=True
         so the page can switch to self-scoring (nothing is charged to the student's limit)."""
         data = request.get_json(silent=True) or {}
         user, frq = _user_and_frq(data)
@@ -179,20 +195,37 @@ class FrqGrade(Resource):
 
         raw = data.get('answers') or {}
         answers = {p.label: str(raw.get(str(p.id)) or '')[:MAX_ANSWER_CHARS] for p in frq.parts}
-        if not any(a.strip() for a in answers.values()):
+        text_parts = [p for p in frq.parts if p.kind != 'graph']
+        graph_parts = [p for p in frq.parts if p.kind == 'graph']
+        graph_raw = data.get('graph_results') or {}
+        graph_results = {}
+        for p in graph_parts:
+            r = graph_raw.get(str(p.id))
+            if not isinstance(r, dict) or not isinstance(r.get('earned'), bool):
+                return {'message': 'Missing graph scores.'}, 400
+            graph_results[p.label] = {'earned': r['earned'], 'feedback': str(r.get('feedback') or '')[:1000]}
+        graph_summary = str(data.get('graph_summary') or '')[:MAX_ANSWER_CHARS]
+        typed = [p for p in text_parts if answers[p.label].strip()]
+        if not typed and not graph_parts:
             return {'message': 'Answer at least one part first.'}, 400
 
-        model = frq_grader.DEFAULT_MODEL
-        try:
-            results, usage = frq_grader.grade_frq(frq, answers, model=model)
-        except Exception:
-            current_app.logger.exception('FRQ grading failed')
-            return {'message': "We couldn't score this right now. You can score it yourself instead.",
-                    'fallback': True}, 503
-
-        db.session.add(FrqGradeUsage(user_id=user.id, frq_id=frq.id, model=model,
-                                     cost_usd=frq_grader.cost_usd(model, usage), created_at=datetime.now()))
-        scored = [(p, answers[p.label], bool(results[p.label]['earned']), results[p.label]['feedback'])
+        results = {}
+        if typed:
+            model = frq_grader.DEFAULT_MODEL
+            try:
+                results, usage = frq_grader.grade_frq(frq, answers, grade_labels=[p.label for p in text_parts],
+                                                      model=model, graph_summary=graph_summary)
+            except Exception:
+                current_app.logger.exception('FRQ grading failed')
+                return {'message': "We couldn't score this right now. You can score it yourself instead.",
+                        'fallback': True}, 503
+            db.session.add(FrqGradeUsage(user_id=user.id, frq_id=frq.id, model=model,
+                                         cost_usd=frq_grader.cost_usd(model, usage), created_at=datetime.now()))
+        for p in text_parts:   # typed parts left blank: not earned, no AI call needed
+            results.setdefault(p.label, {'earned': False, 'feedback': 'No answer was given for this part.'})
+        results.update(graph_results)
+        scored = [(p, answers[p.label] if p.kind != 'graph' else graph_summary,
+                   bool(results[p.label]['earned']), results[p.label]['feedback'])
                   for p in frq.parts]
         topic_progress, topics = save_attempts(user, scored, 'ai')
         return {

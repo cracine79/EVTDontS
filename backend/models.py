@@ -256,6 +256,8 @@ class Frq(db.Model):
     stem: Mapped[str] = mapped_column(Text, nullable=False)
     # Same format as Question.figure (frontend2 QuestionFigure.jsx)
     figure: Mapped[dict] = mapped_column(JSON, nullable=True)
+    # Graph builder setup for FRQs answered partly on a graph (frontend2 graphEngine.js)
+    graph: Mapped[dict] = mapped_column(JSON, nullable=True)
 
     chapter: Mapped["Chapter"] = relationship('Chapter')
     parts: Mapped[list["FrqPart"]] = relationship('FrqPart', back_populates='frq', order_by='FrqPart.order')
@@ -274,6 +276,9 @@ class FrqPart(db.Model):
     sample_full: Mapped[str] = mapped_column(Text, nullable=False)       # an answer that earns it
     sample_miss: Mapped[str] = mapped_column(Text, nullable=True)        # a common answer that doesn't
     video_start: Mapped[int] = mapped_column(Integer, nullable=True)     # rewatch point (seconds)
+    # 'text' = typed answer (AI or self scored); 'graph' = answered on the graph builder, scored by rules
+    kind: Mapped[str] = mapped_column(String(10), nullable=False, default='text', server_default='text')
+    check: Mapped[dict] = mapped_column(JSON, nullable=True)             # rule for graph parts (graphEngine.js)
 
     frq: Mapped["Frq"] = relationship('Frq', back_populates='parts')
     topic: Mapped["QuestionTopic"] = relationship('QuestionTopic')
@@ -281,7 +286,7 @@ class FrqPart(db.Model):
 
 class FrqPartAttempt(db.Model):
     """A student's answer to one FRQ part and whether it earned the point.
-    scored_by is 'self' (student ticked the rubric) or 'ai'."""
+    scored_by is 'self' (student ticked the rubric), 'ai', or 'auto' (graph part scored by rules)."""
     __tablename__ = 'frq_part_attempt'
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
     user_id: Mapped[int] = mapped_column(ForeignKey('user.id', name='frq_attempt_user_id'), nullable=False, index=True)

@@ -176,3 +176,37 @@ details.plain > summary::marker { content: ''; }
 .tint-info { background: color-mix(in srgb, var(--u4) 18%, transparent); color: var(--u4-text); }
 .tint-warn { background: color-mix(in srgb, var(--u5) 18%, transparent); color: var(--u5-text); }
 .tint-fun  { background: color-mix(in srgb, var(--u6) 18%, transparent); color: var(--u6-text); }
+
+/* ---------- Graph builder (Components/graphEngine.js) ---------- */
+.gb { display: grid; gap: 10px; }
+.gb-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.gb-tool, .gb-btn {
+  font: inherit; font-weight: 600; font-size: .9rem; border-radius: 9999px; padding: 6px 14px; cursor: pointer;
+  border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); display: inline-flex; align-items: center; gap: 7px;
+}
+.gb-tool:hover, .gb-btn:hover { border-color: var(--muted); }
+.gb-tool[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.gb-tool:focus-visible, .gb-btn:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.gb-swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.gb-hint { margin: 0; color: var(--muted); font-size: .88rem; min-height: 1.5em; }
+.gb-graph { position: relative; width: 100%; max-width: 100%; aspect-ratio: 650 / 540; user-select: none; -webkit-user-select: none; }
+.gb-graph canvas, .gb-graph svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gb-graph svg { touch-action: manipulation; }
+.gb-graph svg.gb-drag { touch-action: none; }
+.gb-chip { cursor: pointer; }
+.gb-chip:focus { outline: none; }
+.gb-chip:focus-visible rect { stroke: var(--link); stroke-width: 3; }
+.gb-chip rect { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; }
+.gb-chip.empty rect { stroke: var(--muted); stroke-dasharray: 4 3; }
+.gb-chip.filled rect { stroke: var(--ink); }
+.gb-chip text { fill: var(--ink); font-weight: 600; }
+.gb-chip.empty text { fill: var(--muted); }
+.gb-chip:hover rect { stroke: var(--link); }
+.gb-menu { position: absolute; z-index: 5; background: var(--surface); border-radius: 12px; box-shadow: 0 0 0 1px var(--line), 0 10px 30px rgba(0,0,0,.18); padding: 6px; display: grid; gap: 2px; min-width: 150px; }
+.gb-menu button { font: inherit; text-align: left; background: none; border: 0; color: var(--ink); padding: 8px 12px; border-radius: 8px; cursor: pointer; }
+.gb-menu button:hover, .gb-menu button:focus-visible { background: var(--hover); outline: none; }
+.gb-menu-title { font-size: .75rem; color: var(--muted); padding: 4px 12px 2px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.gb-menu-clear, .gb-menu-help { color: var(--muted); }
+.gb-menu-help { font-size: .85em; }
+.gb-readonly .gb-toolbar, .gb-readonly .gb-hint { display: none; }
+.gb-readonly .gb-chip { cursor: default; }
