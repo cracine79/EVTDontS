@@ -1,0 +1,204 @@
+{
+ "chapter": "3.5 Income Elasticity of Demand",
+ "source": "Made-up answers scored by the site owner on 2026-12-04 (3.5 FRQ Grading Test Answers doc). Owner then changed 3a-2 to Not earned to keep the work-shown rule, so the doc differs from this key there.",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Music lessons",
+   "part": "a",
+   "answer": "%ΔIncome = 400/2,000 = 20%. %ΔQ = 2/4 = 50%. YED = 50/20 = 2.5",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Music lessons",
+   "part": "a",
+   "answer": "YED = 20% ÷ 50% = 0.4",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-1",
+   "frq": "Music lessons",
+   "part": "b",
+   "answer": "Normal good because YED is positive.",
+   "earlier_answers": {
+    "a": "YED = 2.5"
+   },
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Music lessons",
+   "part": "b",
+   "answer": "Normal, because people with more money can afford more lessons.",
+   "earlier_answers": {
+    "a": "YED = 2.5"
+   },
+   "earned": false
+  },
+  {
+   "id": "1c-1",
+   "frq": "Music lessons",
+   "part": "c",
+   "answer": "Luxury. Her lessons went up 50% but her income only went up 20%.",
+   "earlier_answers": {
+    "a": "YED = 2.5"
+   },
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Music lessons",
+   "part": "c",
+   "answer": "Luxury because music lessons are a want, not a need.",
+   "earlier_answers": {
+    "a": "YED = 2.5"
+   },
+   "earned": false
+  },
+  {
+   "id": "1c-3",
+   "frq": "Music lessons",
+   "part": "c",
+   "answer": "Necessity, since 0.4 is less than 1.",
+   "earlier_answers": {
+    "a": "YED = 20% ÷ 50% = 0.4"
+   },
+   "earned": true
+  },
+  {
+   "id": "2a-1",
+   "frq": "Three goods when incomes rise",
+   "part": "a",
+   "answer": "−8 / 20 = −0.4",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Three goods when incomes rise",
+   "part": "a",
+   "answer": "YED = 0.4",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Three goods when incomes rise",
+   "part": "b",
+   "answer": "Inferior. Income went up and people bought less of it.",
+   "earlier_answers": {
+    "a": "YED = −0.4"
+   },
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Three goods when incomes rise",
+   "part": "b",
+   "answer": "Inferior because when people have more money they switch to name-brand cereal.",
+   "earlier_answers": {
+    "a": "YED = −0.4"
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Three goods when incomes rise",
+   "part": "c",
+   "answer": "Bread, because its YED is 0.3, which is less than 1.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Three goods when incomes rise",
+   "part": "c",
+   "answer": "Store-brand cereal, because its YED is less than 1.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Three goods when incomes rise",
+   "part": "c",
+   "answer": "Bread, because everyone needs to buy bread.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Three goods when incomes rise",
+   "part": "d",
+   "answer": "Luxury. YED = 40/20 = 2, which is more than 1.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Three goods when incomes rise",
+   "part": "d",
+   "answer": "Luxury, because YED is positive.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-1",
+   "frq": "A recession",
+   "part": "a",
+   "answer": "−0.6 × −10% = 6%. Pasta quantity demanded rises 6%.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "A recession",
+   "part": "a",
+   "answer": "Pasta is an inferior good, so when incomes fall people buy more of it: up 6%.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "A recession",
+   "part": "b",
+   "answer": "%ΔQd = 3 × (−10%) = −30%",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "A recession",
+   "part": "b",
+   "answer": "3.0 × 10% = 30%, so cruises go up 30%.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "A recession",
+   "part": "c",
+   "answer": "Luxury, because YED is 3, which is greater than 1, no matter how often they go.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "A recession",
+   "part": "c",
+   "answer": "Lena is right. Her family goes every year, so for them it is a necessity.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-3",
+   "frq": "A recession",
+   "part": "c",
+   "answer": "A luxury, because cruises are expensive.",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}
