@@ -1,0 +1,321 @@
+{
+ "chapter": "4.2 Subsidies",
+ "source": "Owner scored in the \"4.2 Subsidies — FRQ grading test\" doc (2026-12-04); 3e-2/3e-3 dropdowns were swapped, confirmed with the owner.",
+ "items": [
+  {
+   "id": "1g-1",
+   "frq": "Apples",
+   "part": "g",
+   "answer": "$3 × 50 = $150",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Supply − Subsidy: drawn down $3 from Supply.\nOriginal equilibrium, where Demand crosses Supply: quantity 40, price $6.\nAfter-subsidy equilibrium, where Demand crosses the student's Supply − Subsidy (price consumers pay and quantity after the subsidy): quantity 50, price $4.\nOriginal Supply at the after-subsidy quantity (price producers receive): quantity 50, price $7.\nMarked point at quantity 40, price $6 (labeled PE, QE).\nMarked point at quantity 50, price $4 (labeled Pconsumer, Qsub).\nMarked point at quantity 50, price $7 (labeled Pproducer, Qsub)."
+  },
+  {
+   "id": "1g-2",
+   "frq": "Apples",
+   "part": "g",
+   "answer": "$150",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Supply − Subsidy: drawn down $3 from Supply.\nOriginal equilibrium, where Demand crosses Supply: quantity 40, price $6.\nAfter-subsidy equilibrium, where Demand crosses the student's Supply − Subsidy (price consumers pay and quantity after the subsidy): quantity 50, price $4.\nOriginal Supply at the after-subsidy quantity (price producers receive): quantity 50, price $7.\nMarked point at quantity 40, price $6 (labeled PE, QE).\nMarked point at quantity 50, price $4 (labeled Pconsumer, Qsub).\nMarked point at quantity 50, price $7 (labeled Pproducer, Qsub)."
+  },
+  {
+   "id": "1g-3",
+   "frq": "Apples",
+   "part": "g",
+   "answer": "$3 × 40 = $120",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Supply − Subsidy: drawn down $3 from Supply.\nOriginal equilibrium, where Demand crosses Supply: quantity 40, price $6.\nAfter-subsidy equilibrium, where Demand crosses the student's Supply − Subsidy (price consumers pay and quantity after the subsidy): quantity 50, price $4.\nOriginal Supply at the after-subsidy quantity (price producers receive): quantity 50, price $7.\nMarked point at quantity 40, price $6 (labeled PE, QE).\nMarked point at quantity 50, price $4 (labeled Pconsumer, Qsub).\nMarked point at quantity 50, price $7 (labeled Pproducer, Qsub)."
+  },
+  {
+   "id": "1g-4",
+   "frq": "Apples",
+   "part": "g",
+   "answer": "2 × 46.67 = $93.33",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Supply − Subsidy: drawn down $2 from Supply.\nOriginal equilibrium, where Demand crosses Supply: quantity 40, price $6.\nAfter-subsidy equilibrium, where Demand crosses the student's Supply − Subsidy (price consumers pay and quantity after the subsidy): quantity 46.67, price $4.67.\nOriginal Supply at the after-subsidy quantity (price producers receive): quantity 46.67, price $6.67.\nMarked point at quantity 40, price $6 (labeled PE, QE).\nMarked point at quantity 46.67, price $4.67 (labeled Pconsumer, Qsub).\nMarked point at quantity 46.67, price $6.67 (labeled Pproducer, Qsub)."
+  },
+  {
+   "id": "1g-5",
+   "frq": "Apples",
+   "part": "g",
+   "answer": "(7 − 4) × 50 = 150",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Supply − Subsidy: drawn down $3 from Supply.\nOriginal equilibrium, where Demand crosses Supply: quantity 40, price $6.\nAfter-subsidy equilibrium, where Demand crosses the student's Supply − Subsidy (price consumers pay and quantity after the subsidy): quantity 50, price $4.\nOriginal Supply at the after-subsidy quantity (price producers receive): quantity 50, price $7.\nMarked point at quantity 40, price $6 (labeled PE, QE).\nMarked point at quantity 50, price $4 (labeled Pconsumer, Qsub).\nMarked point at quantity 50, price $7 (labeled Pproducer, Qsub)."
+  },
+  {
+   "id": "2a-1",
+   "frq": "Cotton",
+   "part": "a",
+   "answer": "Consumers pay $16 and producers get $22.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Cotton",
+   "part": "a",
+   "answer": "Consumers pay $16 and producers receive $16.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Cotton",
+   "part": "a",
+   "answer": "The price consumers pay is $16.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Cotton",
+   "part": "b",
+   "answer": "22 × 1,200 = 26,400",
+   "earlier_answers": {
+    "a": "Consumers pay $16 and producers receive $22."
+   },
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Cotton",
+   "part": "b",
+   "answer": "$16 × 1200 = $19,200",
+   "earlier_answers": {
+    "a": "Consumers pay $16 and producers receive $22."
+   },
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Cotton",
+   "part": "b",
+   "answer": "20 × 1200 = 24,000",
+   "earlier_answers": {
+    "a": "Consumers pay $16 and producers receive $20."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-1",
+   "frq": "Cotton",
+   "part": "c",
+   "answer": "6 × 1200 = $7,200",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Cotton",
+   "part": "c",
+   "answer": "6 × 1000 = 6000",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Cotton",
+   "part": "c",
+   "answer": "(22 − 16) × 1,200 = 7,200",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-1",
+   "frq": "Cotton",
+   "part": "d",
+   "answer": "Before: ½ × 20 × 1000 = 10,000. After: ½ × 24 × 1200 = 14,400. Consumer surplus increases by $4,400.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Cotton",
+   "part": "d",
+   "answer": "½ × 24 × 1200 = 14,400",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Cotton",
+   "part": "d",
+   "answer": "14,400 − 10,000 = 4,400",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-1",
+   "frq": "Cotton",
+   "part": "e",
+   "answer": "½ × 6 × 200 = $600",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Cotton",
+   "part": "e",
+   "answer": "6 × 200 = 1,200",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-3",
+   "frq": "Cotton",
+   "part": "e",
+   "answer": "7,200 − 4,400 − 2,200 = 600",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2f-1",
+   "frq": "Cotton",
+   "part": "f",
+   "answer": "Before 20 × 1000 = 20,000. After 16 × 1200 = 19,200. Spending falls by $800.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2f-2",
+   "frq": "Cotton",
+   "part": "f",
+   "answer": "20,000 − 19,200 = 800",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2f-3",
+   "frq": "Cotton",
+   "part": "f",
+   "answer": "19,200 − 20,000 = −$800",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-1",
+   "frq": "Peanuts",
+   "part": "a",
+   "answer": "Supply shifts down by $0.40 at every quantity.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Peanuts",
+   "part": "a",
+   "answer": "Supply increases and shifts to the right.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-3",
+   "frq": "Peanuts",
+   "part": "a",
+   "answer": "The supply curve shifts down by the amount of the subsidy.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-1",
+   "frq": "Peanuts",
+   "part": "b",
+   "answer": "Price falls, quantity rises.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Peanuts",
+   "part": "b",
+   "answer": "The price goes down.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-3",
+   "frq": "Peanuts",
+   "part": "b",
+   "answer": "Equilibrium price decreases and equilibrium quantity increases because supply increased.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-1",
+   "frq": "Peanuts",
+   "part": "c",
+   "answer": "Higher, because farmers get the price buyers pay plus $0.40 from the government.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Peanuts",
+   "part": "c",
+   "answer": "Higher.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-3",
+   "frq": "Peanuts",
+   "part": "c",
+   "answer": "Higher. The market price falls by less than $0.40, so the price plus the subsidy ends up above the old price.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-1",
+   "frq": "Peanuts",
+   "part": "d",
+   "answer": "Greater. The cost is more than the gains, and the difference is deadweight loss.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Peanuts",
+   "part": "d",
+   "answer": "Greater, because the government has to pay for every unit sold.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-3",
+   "frq": "Peanuts",
+   "part": "d",
+   "answer": "Greater, so society loses some total surplus.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3e-1",
+   "frq": "Peanuts",
+   "part": "e",
+   "answer": "MC > MB at the new quantity, so it's not allocatively efficient. Overallocation.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3e-2",
+   "frq": "Peanuts",
+   "part": "e",
+   "answer": "Marginal benefit is less than marginal cost, so too much is produced. Not efficient.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3e-3",
+   "frq": "Peanuts",
+   "part": "e",
+   "answer": "MB > MC, so it is not efficient.",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}
