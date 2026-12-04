@@ -1,0 +1,186 @@
+{
+ "chapter": "3.2 Determinants of Price Elasticity of Demand",
+ "source": "Made-up answers scored by the site owner on 2026-12-04 (3.2 FRQ Grading Test Answers doc); 3a-2 changed to Not earned to keep the work-shown rule, and the 2c rubric loosened to match the owner on 2c-2.",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Doctor visits, paper clips and cars",
+   "part": "a",
+   "answer": "Elastic because 2.3 > 1",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Doctor visits, paper clips and cars",
+   "part": "a",
+   "answer": "Elastic. Restaurant meals are a luxury so people can just cook at home if the price goes up.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-1",
+   "frq": "Doctor visits, paper clips and cars",
+   "part": "b",
+   "answer": "Doctor visits are a necessity, so even if the price goes up people still have to go to the doctor. But they can skip eating out if restaurants get more expensive.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Doctor visits, paper clips and cars",
+   "part": "b",
+   "answer": "Because doctor visits are more necessary than restaurant meals.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-1",
+   "frq": "Doctor visits, paper clips and cars",
+   "part": "c",
+   "answer": "Proportion of income. Paper clips cost so little that even if the price doubled it wouldn't really affect people's budgets, so they'd still buy about the same amount.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Doctor visits, paper clips and cars",
+   "part": "c",
+   "answer": "Paper clips take up a small part of your budget.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-1",
+   "frq": "Doctor visits, paper clips and cars",
+   "part": "d",
+   "answer": "The service worker, because the car is half of their income so the price increase hurts them a lot more than the banker.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Doctor visits, paper clips and cars",
+   "part": "d",
+   "answer": "The banker's demand is inelastic because they are rich.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-1",
+   "frq": "Coffee shops on one street",
+   "part": "a",
+   "answer": "Elastic. There are 5 other shops selling the same coffee, so customers would just go to a different one if Bean There raised its price.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Coffee shops on one street",
+   "part": "a",
+   "answer": "Elastic because there are lots of substitutes.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Coffee shops on one street",
+   "part": "b",
+   "answer": "Less than 10% because people are addicted to coffee.",
+   "earlier_answers": {
+    "a": "Elastic"
+   },
+   "earned": false
+  },
+  {
+   "id": "2b-2",
+   "frq": "Coffee shops on one street",
+   "part": "b",
+   "answer": "Less than 10%. Demand is inelastic so the % change in quantity demanded is smaller than the % change in price.",
+   "earlier_answers": {
+    "a": "Inelastic"
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-1",
+   "frq": "Coffee shops on one street",
+   "part": "c",
+   "answer": "Less elastic. There are fewer substitutes now, so people can't switch to another shop as easily when the price goes up.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Coffee shops on one street",
+   "part": "c",
+   "answer": "More inelastic because Bean There is now closer to being a monopoly.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-1",
+   "frq": "Gasoline in the short and long run",
+   "part": "a",
+   "answer": "0.2 × 30 = 6% decrease",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Gasoline in the short and long run",
+   "part": "a",
+   "answer": "6%",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "Gasoline in the short and long run",
+   "part": "b",
+   "answer": "0.7 × 30% = 21%, so quantity demanded goes down 21%",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Gasoline in the short and long run",
+   "part": "b",
+   "answer": "30 / 0.7 = 42.9% decrease",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Gasoline in the short and long run",
+   "part": "c",
+   "answer": "Inelastic, since 0.7 < 1",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Gasoline in the short and long run",
+   "part": "c",
+   "answer": "Inelastic because people need gas to get to work.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-1",
+   "frq": "Gasoline in the short and long run",
+   "part": "d",
+   "answer": "If gas stays expensive, people have time to find other ways to get around, like biking or taking the bus, so they buy less gas.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Gasoline in the short and long run",
+   "part": "d",
+   "answer": "Demand is more flexible in the long run.",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}

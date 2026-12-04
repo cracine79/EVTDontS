@@ -88,6 +88,13 @@ def client():
 def build_prompt(frq, answers, grade_labels):
     """frq: an Frq row (stem, parts). answers: {label: text}. grade_labels: labels to score."""
     lines = [f'FRQ setup: {frq.stem}', '']
+    fig = frq.figure or {}
+    if fig.get('type') == 'table':
+        if fig.get('caption'):
+            lines.append(f"Table: {fig['caption']}")
+        lines.append(' | '.join(str(c) for c in fig.get('columns', [])))
+        lines.extend(' | '.join(str(c) for c in row) for row in fig.get('rows', []))
+        lines.append('')
     for p in frq.parts:
         lines.append(f'Part ({p.label}): {p.prompt}')
         if p.label in grade_labels:
