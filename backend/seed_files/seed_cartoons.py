@@ -15,6 +15,10 @@ def seed_cartoons():
     chapter5.quiz_blurb_img_url='https://evtds-seeds.s3.us-east-2.amazonaws.com/Comparativeadvantagecartoon1.png'
     chapter5a = db.session.get(Chapter, 7)
     chapter5a.quiz_blurb_img_url='https://evtds-seeds.s3.us-east-2.amazonaws.com/Castaway+Opportunity+Costs.png'
+    chapter2_1 = db.session.get(Chapter, 8)
+    chapter2_1.quiz_blurb_img_url='https://evtds-seeds.s3.us-east-2.amazonaws.com/Demand+cartoon.jpeg'
+    chapter2_1a = db.session.get(Chapter, 9)
+    chapter2_1a.quiz_blurb_img_url='https://evtds-seeds.s3.us-east-2.amazonaws.com/Shifts+to+demand.jpeg'
 
     db.session.commit()
 
