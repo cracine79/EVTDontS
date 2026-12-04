@@ -1,0 +1,194 @@
+{
+ "chapter": "3.3 PED and Total Revenue",
+ "source": "Made-up answers scored by the site owner on 2026-12-04 (3.3 FRQ Grading Test Answers doc). Owner then chose to flip 2c-2, 3b-2 and 3c-2 to Earned and loosened the 1(c), 1(d), 2(c) and 3(c) rubric lines to match, so the doc's dropdowns differ from this key on those three.",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Movie theater ticket prices",
+   "part": "a",
+   "answer": "TR = P × Q = 10 × 400 = $4,000",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Movie theater ticket prices",
+   "part": "a",
+   "answer": "4000",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-1",
+   "frq": "Movie theater ticket prices",
+   "part": "b",
+   "answer": "%ΔP = (12 − 10)/10 = 20%. %ΔQ = (360 − 400)/400 = −10%. PED = −10/20 = −0.5",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Movie theater ticket prices",
+   "part": "b",
+   "answer": "PED = 20% / 10% = 2, so demand is elastic",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-1",
+   "frq": "Movie theater ticket prices",
+   "part": "c",
+   "answer": "12 × 360 = 4,320. Total revenue went up.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Movie theater ticket prices",
+   "part": "c",
+   "answer": "$4,320 − $4,000 = $320 increase",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-1",
+   "frq": "Movie theater ticket prices",
+   "part": "d",
+   "answer": "Because demand is inelastic. The price went up by more (20%) than the number of tickets went down (10%).",
+   "earlier_answers": {
+    "c": "12 × 360 = 4,320. Total revenue went up."
+   },
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Movie theater ticket prices",
+   "part": "d",
+   "answer": "Demand is inelastic so total revenue goes up when price goes up.",
+   "earlier_answers": {
+    "c": "12 × 360 = 4,320. Total revenue went up."
+   },
+   "earned": true
+  },
+  {
+   "id": "2a-1",
+   "frq": "Taco truck price cut",
+   "part": "a",
+   "answer": "Elastic. Price dropped 20% and quantity went up 50%. 50/20 = 2.5, which is more than 1.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Taco truck price cut",
+   "part": "a",
+   "answer": "Elastic because when the price goes down people buy way more tacos.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Taco truck price cut",
+   "part": "b",
+   "answer": "5 × 300 = 1500, 4 × 450 = 1800, 1800 − 1500 = +$300",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Taco truck price cut",
+   "part": "b",
+   "answer": "They sell 150 more tacos at $4, so 150 × 4 = $600 increase",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Taco truck price cut",
+   "part": "c",
+   "answer": "Demand is elastic, so the % increase in tacos sold (50%) is bigger than the % decrease in price (20%), so total revenue rises.",
+   "earlier_answers": {
+    "a": "Elastic"
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Taco truck price cut",
+   "part": "c",
+   "answer": "Because demand is elastic, lowering the price raises total revenue.",
+   "earlier_answers": {
+    "a": "Elastic"
+   },
+   "earned": true
+  },
+  {
+   "id": "3a-1",
+   "frq": "Bus fares and ski lift tickets",
+   "part": "a",
+   "answer": "Increase, demand for bus rides is inelastic since 0.3 < 1.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Bus fares and ski lift tickets",
+   "part": "a",
+   "answer": "Decrease because people will ride the bus less.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "Bus fares and ski lift tickets",
+   "part": "b",
+   "answer": "Decrease. 1.8 is more than 1 so demand is elastic, and skiers will cut back by a bigger % than the price went up.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Bus fares and ski lift tickets",
+   "part": "b",
+   "answer": "Decrease because demand is elastic.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-1",
+   "frq": "Bus fares and ski lift tickets",
+   "part": "c",
+   "answer": "Lower the price. Demand is elastic, so the increase in tickets sold will outweigh the lower price.",
+   "earlier_answers": {
+    "b": "Decrease"
+   },
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Bus fares and ski lift tickets",
+   "part": "c",
+   "answer": "Raise the price, since I said total revenue goes up when the price rises.",
+   "earlier_answers": {
+    "b": "Increase"
+   },
+   "earned": true
+  },
+  {
+   "id": "3d-1",
+   "frq": "Bus fares and ski lift tickets",
+   "part": "d",
+   "answer": "Elastic. Total revenue fell, so quantity must have dropped by more than 10%.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Bus fares and ski lift tickets",
+   "part": "d",
+   "answer": "Inelastic, because people still bought it but they paid more.",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}
