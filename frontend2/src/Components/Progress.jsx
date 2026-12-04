@@ -1,7 +1,7 @@
 import { useSelector } from "react-redux"
 import { useNavigate } from "react-router-dom"
 import { masteryPercent, isReviewDue } from "./masteryUtils"
-import { MASTERY, gradeColor, masteryJoke, splitChapterName, thumbUrl, unitStyle, videoPageUrl } from "./ui"
+import { MASTERY, gradeColor, gradeText, masteryJoke, splitChapterName, thumbUrl, unitStyle, videoPageUrl } from "./ui"
 
 // Topics with the student's progress merged in: {topicId: {topic_id, topic_name, chapter_id, mastery_*...}}
 export const useTopicsWithProgress = () => {
@@ -60,7 +60,7 @@ const TopicRow = ({ topic }) => {
         return (
             <li className="flex items-center gap-3">
                 <span className="flex-1">{topic.topic_name}</span>
-                <span className="text-xs text-gray-400">Not tried yet</span>
+                <span className="text-xs text-muted">Not tried yet</span>
             </li>
         )
     }
@@ -68,12 +68,12 @@ const TopicRow = ({ topic }) => {
         <li className="grid grid-cols-[minmax(0,1fr)_5rem_auto] sm:grid-cols-[minmax(0,1fr)_8rem_8.5rem] gap-3 items-center">
             <span>
                 {topic.topic_name}
-                {isReviewDue(topic) && <i className="fa-solid fa-rotate text-[#4CC2F5] text-xs ml-1.5" title="Due for a refresher"></i>}
+                {isReviewDue(topic) && <i className="fa-solid fa-rotate text-info-text text-xs ml-1.5" title="Due for a refresher"></i>}
             </span>
-            <span className="h-2 rounded-full bg-[#344A53] overflow-hidden">
+            <span className="h-2 rounded-full bg-track overflow-hidden">
                 <span className="block h-full rounded-full" style={{ width: `${pct}%`, background: status.color }}></span>
             </span>
-            <span className="text-xs font-bold text-right" style={{ color: status.color }}>{pct}% · {status.label}</span>
+            <span className="text-xs font-bold text-right" style={{ color: status.text }}>{pct}% · {status.label}</span>
         </li>
     )
 }
@@ -103,34 +103,34 @@ const ChapterRow = ({ chapter, isNext }) => {
     return (
         <li>
             <details className="plain group" open={isNext}>
-                <summary className="cursor-pointer py-2.5 grid grid-cols-[1rem_minmax(0,1fr)_auto_4rem] gap-3 items-center hover:bg-white/5 rounded-lg -mx-2 px-2">
-                    <i className="chev fa-solid fa-chevron-right text-xs text-gray-400"></i>
-                    <span className={isNext ? 'font-bold text-[#FFC93C]' : ''}>
+                <summary className="cursor-pointer py-2.5 grid grid-cols-[1rem_minmax(0,1fr)_auto_4rem] gap-3 items-center hover:bg-hover rounded-lg -mx-2 px-2">
+                    <i className="chev fa-solid fa-chevron-right text-xs text-muted"></i>
+                    <span className={isNext ? 'font-bold text-accent-text' : ''}>
                         {num} {title}
-                        {isNext && <span className="ml-2 text-[10px] font-extrabold bg-[#FFC93C] text-[#111] rounded px-1.5 py-0.5 align-middle">UP NEXT</span>}
+                        {isNext && <span className="ml-2 text-[10px] font-extrabold bg-accent text-accent-ink rounded px-1.5 py-0.5 align-middle">UP NEXT</span>}
                     </span>
                     {chapter.video_completed
-                        ? <i className="fa-solid fa-circle-check text-[#C6E83A]" title="Video watched"></i>
-                        : <i className="fa-regular fa-circle text-gray-500" title="Not watched yet"></i>}
+                        ? <i className="fa-solid fa-circle-check text-good-text" title="Video watched"></i>
+                        : <i className="fa-regular fa-circle text-muted" title="Not watched yet"></i>}
                     {hasGrade
-                        ? <span className="text-center font-bold rounded-full text-[#111]" style={{ background: gradeColor(chapter.quiz_grade) }}>{chapter.quiz_grade}%</span>
-                        : <span className="text-center text-xs text-gray-400">No quiz</span>}
+                        ? <span className="text-center font-bold rounded-full text-[var(--on-unit)]" style={{ background: gradeColor(chapter.quiz_grade) }}>{chapter.quiz_grade}%</span>
+                        : <span className="text-center text-xs text-muted">No quiz</span>}
                 </summary>
-                <div className="mt-1 mb-4 sm:ml-7 rounded-xl bg-[#344A53]/60 p-4 grid sm:grid-cols-[13rem_minmax(0,1fr)] gap-5">
+                <div className="mt-1 mb-4 sm:ml-7 rounded-xl bg-page p-4 grid sm:grid-cols-[13rem_minmax(0,1fr)] gap-5">
                     <a href={videoPageUrl(chapter)} className="relative block rounded-lg overflow-hidden self-start group/thumb bg-black/30 aspect-video">
                         {thumb && <img src={thumb} alt="" loading="lazy" className="w-full aspect-video object-cover" />}
                         <span className="absolute inset-0 flex items-center justify-center group-hover/thumb:bg-black/40 transition">
-                            <i className="fa-solid fa-circle-play text-4xl opacity-0 group-hover/thumb:opacity-100"></i>
+                            <i className="fa-solid fa-circle-play text-4xl text-white opacity-0 group-hover/thumb:opacity-100"></i>
                         </span>
-                        {chapter.duration && <span className="absolute bottom-1.5 right-1.5 bg-black/80 text-xs px-1.5 rounded">{chapter.duration}</span>}
+                        {chapter.duration && <span className="absolute bottom-1.5 right-1.5 bg-black/80 text-white text-xs px-1.5 rounded">{chapter.duration}</span>}
                     </a>
                     <div className="min-w-0">
                         <div className="flex flex-wrap gap-x-6 gap-y-1 text-sm">
-                            <span>Video: <b className={chapter.video_completed ? 'text-[#C6E83A]' : 'text-gray-300'}>{chapter.video_completed ? 'Watched' : 'Not watched yet'}</b></span>
-                            <span>Chapter quiz: <b style={{ color: hasGrade ? gradeColor(chapter.quiz_grade) : '#d1d5db' }}>{hasGrade ? `${chapter.quiz_grade}%` : 'Not taken yet'}</b></span>
+                            <span>Video: <b className={chapter.video_completed ? 'text-good-text' : 'text-muted'}>{chapter.video_completed ? 'Watched' : 'Not watched yet'}</b></span>
+                            <span>Chapter quiz: <b style={{ color: hasGrade ? gradeText(chapter.quiz_grade) : 'var(--muted)' }}>{hasGrade ? `${chapter.quiz_grade}%` : 'Not taken yet'}</b></span>
                         </div>
                         {chapter.topics.length > 0 && <>
-                            <p className="mt-3 text-xs uppercase tracking-widest font-bold text-gray-400">Topic mastery</p>
+                            <p className="mt-3 text-xs uppercase tracking-widest font-bold text-muted">Topic mastery</p>
                             <ul className="mt-2 space-y-2 text-sm">
                                 {chapter.topics.map((t) => <TopicRow key={t.topic_id} topic={t} />)}
                             </ul>
@@ -138,7 +138,7 @@ const ChapterRow = ({ chapter, isNext }) => {
                         <div className="mt-4 flex flex-wrap items-center gap-3">
                             {chapter.video_completed ? <>{quizButton}{videoButton}</> : <>{videoButton}{quizButton}</>}
                             {tried.length > 0 && (
-                                <button type="button" className="text-sm font-bold text-[#7fd3e6] hover:underline"
+                                <button type="button" className="text-sm font-bold text-link hover:underline"
                                     onClick={() => navigate('/quiz', { state: { chapter: 1, type: 'topicQuiz', topics: tried } })}>
                                     Practice these topics →
                                 </button>
@@ -161,7 +161,7 @@ export const Progress = () => {
         <section>
             <div className="flex items-end justify-between gap-4">
                 <h2 className="text-2xl sm:text-3xl font-bold">Your study plan</h2>
-                <button type="button" className="text-[#7fd3e6] font-bold hover:underline text-sm whitespace-nowrap" onClick={() => navigate('/updateunits')}>
+                <button type="button" className="text-link font-bold hover:underline text-sm whitespace-nowrap" onClick={() => navigate('/updateunits')}>
                     Update study plan →
                 </button>
             </div>
@@ -174,15 +174,15 @@ export const Progress = () => {
                             <summary className="cursor-pointer p-5 flex flex-wrap items-center gap-x-4 gap-y-2">
                                 <span className="text-xs font-extrabold px-2 py-0.5 rounded unit-bg whitespace-nowrap">UNIT {unit.number ?? unit.id}</span>
                                 <span className="font-bold text-lg flex-1 min-w-[12rem]">{unit.title || unit.name}</span>
-                                <span className="text-sm text-gray-300">Level: <b className="text-white">{unitLevel(unit)}</b></span>
+                                <span className="text-sm text-muted">Level: <b className="text-ink">{unitLevel(unit)}</b></span>
                                 <div className="w-full flex items-center gap-3">
-                                    <div className="flex-1 h-3 rounded-full bg-[#344A53] overflow-hidden">
+                                    <div className="flex-1 h-3 rounded-full bg-track overflow-hidden">
                                         <div className="h-full rounded-full unit-bg" style={{ width: `${done}%` }}></div>
                                     </div>
                                     <span className="text-sm font-bold w-24 text-right">{done}% done</span>
                                 </div>
                             </summary>
-                            <ul className="px-5 pb-4 divide-y divide-white/10 text-sm">
+                            <ul className="px-5 pb-4 divide-y divide-line text-sm">
                                 {unit.chapters.map((ch) => (
                                     <ChapterRow key={ch.id} chapter={ch} isNext={String(ch.id) === String(currentChapterId)} />
                                 ))}
@@ -191,11 +191,11 @@ export const Progress = () => {
                     )
                 })}
             </div>
-            <p className="mt-3 text-xs text-gray-400 flex flex-wrap gap-x-4 gap-y-1">
-                <span><span className="inline-block w-2.5 h-2.5 rounded-full bg-[#C6E83A] mr-1"></span>Mastered</span>
-                <span><span className="inline-block w-2.5 h-2.5 rounded-full bg-[#FFC93C] mr-1"></span>Getting there</span>
-                <span><span className="inline-block w-2.5 h-2.5 rounded-full bg-[#FF8A3D] mr-1"></span>Needs work</span>
-                <span><i className="fa-solid fa-rotate text-[#4CC2F5] mr-1"></i>Due for a refresher</span>
+            <p className="mt-3 text-xs text-muted flex flex-wrap gap-x-4 gap-y-1">
+                <span><span className="inline-block w-2.5 h-2.5 rounded-full bg-good mr-1"></span>Mastered</span>
+                <span><span className="inline-block w-2.5 h-2.5 rounded-full bg-[var(--u1)] mr-1"></span>Getting there</span>
+                <span><span className="inline-block w-2.5 h-2.5 rounded-full bg-warn mr-1"></span>Needs work</span>
+                <span><i className="fa-solid fa-rotate text-info-text mr-1"></i>Due for a refresher</span>
             </p>
         </section>
     )

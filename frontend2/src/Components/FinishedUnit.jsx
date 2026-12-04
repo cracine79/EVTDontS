@@ -17,7 +17,7 @@ export const FinishUnit = () => {
         return (
             <div className="pt-28 pb-16 px-5 max-w-3xl mx-auto text-center">
                 <h1 className="text-3xl font-extrabold">Unit wrap-up party</h1>
-                <p className="mt-3 text-gray-300">We lost track of which unit you just finished. Your dashboard has everything.</p>
+                <p className="mt-3 text-muted">We lost track of which unit you just finished. Your dashboard has everything.</p>
                 <button type="button" className="btn-primary px-6 py-2.5 mt-6" onClick={() => navigate('/userhome')}>Back to my dashboard</button>
             </div>
         )
@@ -31,21 +31,21 @@ export const FinishUnit = () => {
                 <section className="panel rounded-3xl p-6 sm:p-10 border-t-8 unit-border" style={unitStyle(unit)}>
                     <p className="uppercase tracking-widest text-sm font-bold unit-text">Unit {unit.number} complete 🎉</p>
                     <h1 className="mt-2 text-3xl sm:text-4xl font-extrabold">Congratulations on finishing {unit.title || unit.name}! You're a beast.</h1>
-                    <ul className="mt-6 divide-y divide-white/10">
+                    <ul className="mt-6 divide-y divide-line">
                         {unit.chapters.map((ch) => {
                             const [num, title] = splitChapterName(ch.name)
                             const hasGrade = ch.quiz_grade !== null && ch.quiz_grade !== undefined
                             return (
                                 <li key={ch.id} className="py-2.5 flex items-center gap-4">
-                                    <span className="flex-1"><span className="text-gray-400 mr-1">{num}</span>{title}</span>
+                                    <span className="flex-1"><span className="text-muted mr-1">{num}</span>{title}</span>
                                     {hasGrade
-                                        ? <span className="w-16 text-center font-bold rounded-full text-[#111]" style={{ background: gradeColor(ch.quiz_grade) }}>{ch.quiz_grade}%</span>
-                                        : <span className="w-16 text-center text-xs text-gray-400">No quiz</span>}
+                                        ? <span className="w-16 text-center font-bold rounded-full text-[var(--on-unit)]" style={{ background: gradeColor(ch.quiz_grade) }}>{ch.quiz_grade}%</span>
+                                        : <span className="w-16 text-center text-xs text-muted">No quiz</span>}
                                 </li>
                             )
                         })}
                     </ul>
-                    <p className="mt-6 text-lg text-gray-200">
+                    <p className="mt-6 text-lg text-ink">
                         Ready for the unit quiz? Buckle up, bucko: it's a 20-question marathon without the heavy breathing. Well . . . actually . . . I guess that depends upon how much you are into econ exams. Okay, that got weird. You can take it now or later. Umm, I'm just going to let myself out while you decide.
                     </p>
                     <div className="mt-6 flex flex-wrap gap-3">

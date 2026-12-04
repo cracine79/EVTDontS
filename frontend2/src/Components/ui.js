@@ -1,22 +1,29 @@
 // Shared look-and-feel helpers for the app, matching the public (server-rendered) pages.
 
-// Unit colors come from the API (backend/public.py UNIT_THEME); this is the fallback.
-const FALLBACK_UNIT = { color: '#7fd3e6', text: '#111', light: '#7fd3e6' }
+// Unit colors come from the theme in src/index.css (--uN fill, --uN-ink text on the fill,
+// --uN-text text on the page), with the API's colors (backend/public.py UNIT_THEME) as fallbacks.
+// No unit: the blue of unit 4.
+const FALLBACK_UNIT = { number: 4, color: '#4CC2F5', text: '#111', light: '#4CC2F5' }
 
 // Inline CSS variables used by .unit-bg / .unit-text / .unit-border / .unit-ring
 export const unitStyle = (unit) => {
     const u = unit || FALLBACK_UNIT
-    return { '--unit': u.color || FALLBACK_UNIT.color, '--unit-text': u.text || '#111', '--unit-light': u.light || u.color || FALLBACK_UNIT.light }
+    const color = u.color || FALLBACK_UNIT.color, text = u.text || '#111', light = u.light || color
+    const n = u.number
+    if (!n) return { '--unit': color, '--unit-text': text, '--unit-light': light }
+    return { '--unit': `var(--u${n}, ${color})`, '--unit-text': `var(--u${n}-ink, ${text})`, '--unit-light': `var(--u${n}-text, ${light})` }
 }
 
-// Chapter quiz grade colors: green / yellow / pink
-export const gradeColor = (grade) => grade >= 85 ? '#C6E83A' : grade >= 60 ? '#FFC93C' : '#FF6FAE'
+// Chapter quiz grades: green 85%+ / yellow 60%+ / pink. gradeColor fills shapes; gradeText colors words on the page.
+const gradeUnit = (grade) => grade >= 85 ? 2 : grade >= 60 ? 1 : 3
+export const gradeColor = (grade) => `var(--u${gradeUnit(grade)})`
+export const gradeText = (grade) => `var(--u${gradeUnit(grade)}-text)`
 
-// Topic mastery status colors and labels (backend/mastery.py statuses)
+// Topic mastery status colors and labels (backend/mastery.py statuses): color fills bars, text colors words
 export const MASTERY = {
-    mastered: { color: '#C6E83A', label: 'Mastered' },
-    getting_there: { color: '#FFC93C', label: 'Getting there' },
-    needs_work: { color: '#FF8A3D', label: 'Needs work' },
+    mastered: { color: 'var(--u2)', text: 'var(--u2-text)', label: 'Mastered' },
+    getting_there: { color: 'var(--u1)', text: 'var(--u1-text)', label: 'Getting there' },
+    needs_work: { color: 'var(--u5)', text: 'var(--u5-text)', label: 'Needs work' },
 }
 
 // The joke levels used across the app

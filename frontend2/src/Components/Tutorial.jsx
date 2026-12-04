@@ -92,13 +92,13 @@ export const Tutorial = ({ showModal }) => {
     return (
         <div className="fixed inset-0 z-[70]" role="dialog" aria-modal="true" aria-label={current.title}>
             {rect
-                ? <div className="fixed rounded-2xl ring-4 ring-[#FFC93C] pointer-events-none transition-all"
+                ? <div className="fixed rounded-2xl ring-4 ring-accent pointer-events-none transition-all"
                     style={{ left: rect.left - PAD, top: rect.top - PAD, width: rect.width + PAD * 2, height: rect.height + PAD * 2, boxShadow: '0 0 0 9999px rgba(0,0,0,.65)' }}></div>
                 : <div className="fixed inset-0 bg-black/65"></div>}
-            <div className="fixed w-[min(24rem,calc(100vw-2rem))] panel border border-white/15 rounded-2xl shadow-2xl p-5" style={bubbleStyle}>
-                <p className="text-xs uppercase tracking-widest font-bold text-[#7fd3e6]">Tour · {step + 1} of {STEPS.length}</p>
+            <div className="fixed w-[min(24rem,calc(100vw-2rem))] panel border border-line rounded-2xl shadow-2xl p-5" style={bubbleStyle}>
+                <p className="text-xs uppercase tracking-widest font-bold text-link">Tour · {step + 1} of {STEPS.length}</p>
                 <h2 className="mt-1 text-xl font-extrabold">{current.title}</h2>
-                <div className="mt-2 space-y-2 text-sm text-gray-200">{current.body}</div>
+                <div className="mt-2 space-y-2 text-sm text-ink">{current.body}</div>
                 <div className="mt-4 flex flex-wrap gap-2">
                     <button type="button" className="btn-primary px-4 py-2 text-sm" onClick={() => (isLast ? close() : setStep(step + 1))}>{current.next}</button>
                     {current.skip && <button type="button" className="btn-secondary px-4 py-1.5 text-sm" onClick={close}>{current.skip}</button>}

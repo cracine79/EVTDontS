@@ -30,6 +30,13 @@ export default {
         well: 'var(--well)',
         'well-hover': 'var(--well-hover)',
         'switch-off': 'var(--switch-off)',
+        // Status colors (themed pages only): fills, and -text versions readable on the page
+        good: 'var(--u2)', 'good-text': 'var(--u2-text)',      // green: mastered, right answers, 85%+
+        bad: 'var(--u3)', 'bad-text': 'var(--u3-text)',        // pink: wrong answers, errors, under 60%
+        warn: 'var(--u5)', 'warn-text': 'var(--u5-text)',      // orange: needs work, the Gauntlet
+        info: 'var(--u4)', 'info-text': 'var(--u4-text)',      // blue: refreshers due
+        fun: 'var(--u6)', 'fun-text': 'var(--u6-text)',        // purple: choose-your-own quizzes
+        'accent-text': 'var(--u1-text)',                       // yellow as text on the page
       },
       margin: {
         '5p': '5%',

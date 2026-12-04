@@ -27,7 +27,7 @@ export const PlanPicker = ({ initial = {}, onSubmit, submitLabel, secondary }) =
     const initialKey = Object.keys(initial).sort().join(',')
     useEffect(() => { setSelected(initial) }, [initialKey]) // eslint-disable-line react-hooks/exhaustive-deps
 
-    if (!data) return <p className="text-gray-300">Loading units…</p>
+    if (!data) return <p className="text-muted">Loading units…</p>
 
     const chapters = Object.entries(data.chapters).map(([id, ch]) => ({ id, ...ch }))
     const units = Object.entries(data.units).map(([id, u]) => ({ id, ...u }))
@@ -55,14 +55,14 @@ export const PlanPicker = ({ initial = {}, onSubmit, submitLabel, secondary }) =
                 if (!subjectUnits.length) return null
                 return (
                     <section key={subject.id} className="mb-8">
-                        <h2 className="text-sm uppercase tracking-widest font-bold text-gray-300">{subject.name}</h2>
+                        <h2 className="text-sm uppercase tracking-widest font-bold text-muted">{subject.name}</h2>
                         <div className="mt-3 space-y-3">
                             {subjectUnits.map((unit) => {
                                 const list = unitChapters(unit.id)
                                 const picked = list.filter((ch) => selected[ch.id]).length
                                 if (!list.length) {
                                     return (
-                                        <div key={unit.id} className="flex items-center gap-3 rounded-2xl bg-[#2B3D45]/50 px-5 py-3 opacity-60" style={unitStyle(unit)}>
+                                        <div key={unit.id} className="flex items-center gap-3 rounded-2xl bg-band px-5 py-3 opacity-60" style={unitStyle(unit)}>
                                             <span className="text-xs font-extrabold px-2 py-0.5 rounded unit-bg whitespace-nowrap">UNIT {unit.number}</span>
                                             <span className="font-semibold flex-1">{unit.title || unit.name}</span>
                                             <span className="text-xs">coming soon</span>
@@ -72,11 +72,11 @@ export const PlanPicker = ({ initial = {}, onSubmit, submitLabel, secondary }) =
                                 return (
                                     <details key={unit.id} className="plain panel rounded-2xl border-l-8 unit-border" style={unitStyle(unit)} open={picked > 0}>
                                         <summary className="cursor-pointer px-5 py-4 flex flex-wrap items-center gap-3">
-                                            <i className="chev fa-solid fa-chevron-right text-xs text-gray-400"></i>
+                                            <i className="chev fa-solid fa-chevron-right text-xs text-muted"></i>
                                             <span className="text-xs font-extrabold px-2 py-0.5 rounded unit-bg whitespace-nowrap">UNIT {unit.number}</span>
                                             <span className="font-bold text-lg flex-1 min-w-[10rem]">{unit.title || unit.name}</span>
-                                            <span className="text-sm text-gray-300">{picked} of {list.length}</span>
-                                            <button type="button" className="text-sm font-bold text-[#7fd3e6] hover:underline"
+                                            <span className="text-sm text-muted">{picked} of {list.length}</span>
+                                            <button type="button" className="text-sm font-bold text-link hover:underline"
                                                 onClick={(e) => { e.preventDefault(); toggleUnit(unit.id) }}>
                                                 {picked === list.length ? 'Remove unit' : 'Add whole unit'}
                                             </button>
@@ -88,11 +88,11 @@ export const PlanPicker = ({ initial = {}, onSubmit, submitLabel, secondary }) =
                                                 return (
                                                     <label key={ch.id} className="cursor-pointer">
                                                         <input type="checkbox" className="sr-only" checked={on} onChange={() => toggleChapter(ch.id)} />
-                                                        <span className={`flex items-center gap-3 rounded-xl border-2 px-3 py-2 h-full text-sm transition ${on ? 'border-[#FFC93C] bg-[#FFC93C]/10' : 'border-white/10 hover:border-white/30'}`}>
-                                                            <span className={`w-5 h-5 shrink-0 rounded-md border-2 flex items-center justify-center text-[11px] ${on ? 'bg-[#FFC93C] border-[#FFC93C] text-[#111]' : 'border-white/50'}`}>
+                                                        <span className={`flex items-center gap-3 rounded-xl border-2 px-3 py-2 h-full text-sm transition ${on ? 'border-accent tint-accent' : 'border-line hover:border-muted'}`}>
+                                                            <span className={`w-5 h-5 shrink-0 rounded-md border-2 flex items-center justify-center text-[11px] ${on ? 'bg-accent border-accent text-accent-ink' : 'border-muted'}`}>
                                                                 {on && <i className="fa-solid fa-check"></i>}
                                                             </span>
-                                                            <span><span className="text-gray-400 mr-1">{num}</span>{title}</span>
+                                                            <span><span className="text-muted mr-1">{num}</span>{title}</span>
                                                         </span>
                                                     </label>
                                                 )
@@ -106,7 +106,7 @@ export const PlanPicker = ({ initial = {}, onSubmit, submitLabel, secondary }) =
                 )
             })}
 
-            <div className="sticky bottom-4 z-30 bg-[#1f2f36] border border-white/15 rounded-2xl shadow-2xl px-5 py-3 flex flex-wrap items-center gap-4">
+            <div className="sticky bottom-4 z-30 bg-surface border border-line rounded-2xl shadow-2xl px-5 py-3 flex flex-wrap items-center gap-4">
                 <p className="flex-1 font-bold">{count} chapter{count === 1 ? '' : 's'} in your plan</p>
                 {secondary}
                 <button type="button" className="btn-primary px-6 py-2.5" disabled={!count || saving} onClick={submit}>

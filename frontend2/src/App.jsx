@@ -31,7 +31,7 @@ import { AuthGate } from './Components/AuthGate';
 
 const Layout = () => {
   return(
-    <div className="flex flex-col min-h-screen bg-[#344A53] text-white">
+    <div className="flex flex-col min-h-screen bg-page text-ink">
       <NavBar />
       <main className='flex flex-col flex-1'>
         <Outlet />

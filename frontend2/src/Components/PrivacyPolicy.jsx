@@ -66,7 +66,7 @@ export const PrivacyPolicy = () => {
 
 
                 <div className='text-2xl mt-8'>9.  Contact Us</div>
-                <div className='mt-4'>For more information, please <span className='font-bold text-green-800 hover:cursor-pointer' onClick = {()=>navigate('/contactus')}>Contact Us Here</span></div>
+                <div className='mt-4'>For more information, please <span className='font-bold text-link hover:cursor-pointer' onClick = {()=>navigate('/contactus')}>Contact Us Here</span></div>
 
             </div>
        

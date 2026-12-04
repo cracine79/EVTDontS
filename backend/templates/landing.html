@@ -129,7 +129,10 @@
     </div>
 
     <div class="mt-16 grid md:grid-cols-2 gap-10 items-center">
-      <img src="/app/quiz-question.png" class="rounded-xl shadow-xl order-2 md:order-1" alt="A sample AP-style practice quiz question on simultaneous shifts in supply and demand" loading="lazy" width="1632" height="1464">
+      <picture class="order-2 md:order-1">
+        <source srcset="/app/quiz-question-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="/app/quiz-question-light.png" class="rounded-xl shadow-xl" alt="A sample AP-style practice quiz question on simultaneous shifts in supply and demand" loading="lazy" width="1632" height="1556">
+      </picture>
       <div class="order-1 md:order-2">
         <div class="flex items-center gap-4"><span class="step-num bg-[var(--u2,#C6E83A)]">2</span>
           <h3 class="text-3xl sm:text-4xl font-extrabold leading-tight">Take practice quizzes like a Boss</h3></div>
@@ -143,7 +146,10 @@
           <h3 class="text-3xl sm:text-4xl font-extrabold leading-tight">Turn Goofs into Gold</h3></div>
         <p class="mt-4 text-lg sm:text-xl">Got a question wrong? No worries! Our genius algorithm will make sure it haunts you—in the best way possible. In subsequent review sessions we’ll serve up custom quizzes that focus on your weakest spots until you’re an econ ninja.</p>
       </div>
-      <img src="/app/quiz-feedback.png" class="rounded-xl shadow-xl" alt="Quiz feedback on a missed question: the student’s answer, the correct answer, and a link to rewatch that part of the video" loading="lazy" width="1704" height="1298">
+      <picture>
+        <source srcset="/app/quiz-feedback-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="/app/quiz-feedback-light.png" class="rounded-xl shadow-xl" alt="Quiz feedback on a missed question: the student’s answer, the correct answer, and a link to rewatch that part of the video" loading="lazy" width="1856" height="1280">
+      </picture>
     </div>
 
     <div class="mt-16 grid md:grid-cols-2 gap-10 items-center">

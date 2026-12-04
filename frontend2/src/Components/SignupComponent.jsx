@@ -88,8 +88,8 @@ const SignupComponent = ({ onClose }) => {
             flex
             flex-col
             w-full
-            bg-white
-            text-gray-900
+            bg-surface
+            text-ink
             outline-none
             focus:outline-none
              transition-transform
@@ -121,7 +121,10 @@ const SignupComponent = ({ onClose }) => {
                             p-2
                             w-4/5
                             border-2
-                            border-neutral-300
+                            border-line
+                            bg-surface
+                            text-ink
+                            rounded-lg
                             my-5
                         '
                 type="email"
@@ -134,7 +137,10 @@ const SignupComponent = ({ onClose }) => {
                             p-2
                             w-4/5
                             border-2
-                            border-neutral-300
+                            border-line
+                            bg-surface
+                            text-ink
+                            rounded-lg
                             my-5
                         '
                 type="text"
@@ -155,7 +161,10 @@ const SignupComponent = ({ onClose }) => {
                 p-2
                 w-full
                 border-2
-                border-neutral-300
+                border-line
+                            bg-surface
+                            text-ink
+                            rounded-lg
                 my-5'
                 type={showPassword ? "text" : "password"}
                 id="password"
@@ -171,10 +180,10 @@ const SignupComponent = ({ onClose }) => {
                 aria-describedby="password-rules"
               />
               
-              <button type="button" className="absolute inset-y-0 right-3  flex items-center" onClick = {()=>setShowPassword((prev)=>!prev)}> {showPassword ? <BsFillEyeSlashFill className="text-gray-400"  size={24}/> : <BsFillEyeFill className="text-gray-400" size={24} />} </button>
+              <button type="button" className="absolute inset-y-0 right-3  flex items-center" onClick = {()=>setShowPassword((prev)=>!prev)}> {showPassword ? <BsFillEyeSlashFill className="text-muted"  size={24}/> : <BsFillEyeFill className="text-muted" size={24} />} </button>
             </div>
               <PasswordChecklist password={password} className="w-4/5 -mt-3" />
-              {errorMessage && <p className='mt-3 mx-8 text-sm text-red-600 text-center' role='alert'>{errorMessage}</p>}
+              {errorMessage && <p className='mt-3 mx-8 text-sm text-bad-text text-center' role='alert'>{errorMessage}</p>}
               <button type="submit" className='mt-4 mb-4 btn-primary px-8 py-2.5' disabled={submitting}>{submitting ? 'Signing up…' : 'Sign Up'}</button>
             </form>
           </div>

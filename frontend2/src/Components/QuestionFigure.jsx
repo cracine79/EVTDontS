@@ -197,10 +197,10 @@ export const QuestionFigure = ({ question, className = '' }) => {
     if (Figure) {
         // Side-by-side graphs need more room than a single one
         const cls = fig.type === 'panels' ? className.replace(/max-w-\S+/, 'max-w-2xl') : className
-        return <figure className={`bg-white rounded-xl p-3 ${cls}`}><Figure fig={fig} /></figure>
+        return <figure className={`bg-white rounded-xl p-3 ring-1 ring-line ${cls}`}><Figure fig={fig} /></figure>
     }
     if (question?.image_url) {
-        return <figure className={`bg-white rounded-xl p-3 ${className}`}><img src={question.image_url} alt="" className="w-full" /></figure>
+        return <figure className={`bg-white rounded-xl p-3 ring-1 ring-line ${className}`}><img src={question.image_url} alt="" className="w-full" /></figure>
     }
     return null
 }

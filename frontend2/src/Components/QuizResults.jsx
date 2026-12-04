@@ -79,7 +79,7 @@ export const QuizResults = () => {
             <div className="max-w-4xl mx-auto">
                 <ScoreCard unit={unit} eyebrow={`${unit ? `Unit ${unit.number} · ` : ''}Chapter quiz results`} title={<>{num} {title}</>} score={score}>
                     <p>{scoreHeader()}</p>
-                    {isCurrent && unitFinished && passed && <p className="font-bold text-[#FFC93C]">That was the last chapter of the unit! You are killing it, my dude!</p>}
+                    {isCurrent && unitFinished && passed && <p className="font-bold text-hl">That was the last chapter of the unit! You are killing it, my dude!</p>}
                 </ScoreCard>
 
                 <div className="mt-6 flex flex-wrap gap-3 justify-center sm:justify-start">

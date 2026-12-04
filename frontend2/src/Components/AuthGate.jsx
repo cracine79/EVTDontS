@@ -32,16 +32,16 @@ export const AuthGate = ({ mode }) => {
     }, [loggedIn, isOpen, navigate])
 
     return (
-        <div className="min-h-screen bg-[#344A53] flex flex-col">
-            <div className="bg-[#0088A8] px-4 sm:px-12 py-3 flex items-center">
+        <div className="min-h-screen bg-page flex flex-col">
+            <div className="bg-nav border-b border-nav-line px-4 sm:px-12 py-3 flex items-center">
                 <a href="/" className="flex items-center gap-2">
                     <img src="/app/evtds_logo_circle.png" alt="Economics Videos That Don't Suck" className="h-12 w-12 sm:h-16 sm:w-16 -my-1" />
                     <span className="text-[10px] sm:text-xs font-extrabold tracking-widest text-white bg-[#0B1F3A] rounded-full px-2 py-0.5">BETA</span>
                 </a>
             </div>
-            <div className="flex-1 flex flex-col items-center justify-center text-center px-6 opacity-40 text-white">
+            <div className="flex-1 flex flex-col items-center justify-center text-center px-6 opacity-40 text-ink">
                 <div className="text-4xl sm:text-6xl font-extrabold">
-                    Economics videos that <span className="text-[#FFC93C]">don&apos;t suck.</span>
+                    Economics videos that <span className="text-hl">don&apos;t suck.</span>
                 </div>
             </div>
             {/* the modals bring their own (dark-text) styling */}

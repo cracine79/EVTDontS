@@ -98,8 +98,8 @@ const LoginComponent = ({ onClose }) => {
             flex
             flex-col
             w-full
-            bg-white
-            text-gray-900
+            bg-surface
+            text-ink
             outline-none
             focus:outline-none
              transition-transform
@@ -129,7 +129,10 @@ const LoginComponent = ({ onClose }) => {
                             p-2
                             w-4/5
                             border-2
-                            border-neutral-300
+                            border-line
+                            bg-surface
+                            text-ink
+                            rounded-lg
                             mt-5
                         '
                 type="username"
@@ -139,7 +142,7 @@ const LoginComponent = ({ onClose }) => {
               />
               <div className='w-4/5'>
                
-                <button onClick={goToForgotUsername} className='text-xs text-blue-400 font-bold' type='button'>Forgot Username?</button>
+                <button onClick={goToForgotUsername} className='text-xs text-link font-bold' type='button'>Forgot Username?</button>
               </div>
               <div className='relative w-4/5'>
               <input
@@ -147,21 +150,24 @@ const LoginComponent = ({ onClose }) => {
                 p-2
                 w-full
                 border-2
-                border-neutral-300
+                border-line
+                            bg-surface
+                            text-ink
+                            rounded-lg
                 mt-5'
                 type={showPassword ? "text" : "password"}
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Password"
               />
-              <button type="button" className="absolute inset-y-0 right-3 bottom-8 flex items-center" onClick = {()=>setShowPassword((prev)=>!prev)}> {showPassword ? <BsFillEyeSlashFill className="text-gray-400"  size={24}/> : <BsFillEyeFill className="text-gray-400" size={24} />} </button>
+              <button type="button" className="absolute inset-y-0 right-3 bottom-8 flex items-center" onClick = {()=>setShowPassword((prev)=>!prev)}> {showPassword ? <BsFillEyeSlashFill className="text-muted"  size={24}/> : <BsFillEyeFill className="text-muted" size={24} />} </button>
                 <div className='w-4/5'>
-              <button onClick={goToForgot} className='text-xs text-blue-400 font-bold' type='button'>Forgot Password?</button>
+              <button onClick={goToForgot} className='text-xs text-link font-bold' type='button'>Forgot Password?</button>
              
               </div>
               <div className='w-full flex items-center justify-center'>
 
-                {errorMessage && <p className='mt-3 mx-8 text-sm text-red-600 text-center' role='alert'>{errorMessage}</p>}
+                {errorMessage && <p className='mt-3 mx-8 text-sm text-bad-text text-center' role='alert'>{errorMessage}</p>}
                 <button type="submit" disabled={submitting} className='mt-2 btn-primary px-8 py-2.5'>{submitting ? 'Logging in…' : 'Login'}</button>
               </div>
 

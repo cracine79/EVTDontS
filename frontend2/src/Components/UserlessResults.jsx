@@ -19,7 +19,7 @@ export const UserlessResults = () => {
         return (
             <div className="pt-28 pb-16 px-5 max-w-3xl mx-auto text-center">
                 <h1 className="text-3xl font-extrabold">No quiz results here</h1>
-                <p className="mt-3 text-gray-300">Pick a video and take its free practice quiz.</p>
+                <p className="mt-3 text-muted">Pick a video and take its free practice quiz.</p>
                 <a href="/videos" className="btn-primary px-6 py-2.5 mt-6">Browse the videos</a>
             </div>
         )
@@ -59,10 +59,10 @@ export const UserlessResults = () => {
                     </button>
                 </div>
 
-                <section className="mt-10 panel rounded-3xl p-6 sm:p-8 border-t-8 border-[#FFC93C] text-center">
+                <section className="mt-10 panel rounded-3xl p-6 sm:p-8 border-t-8 border-accent text-center">
                     <p className="text-xl font-bold">HEY! {encouragement()}</p>
-                    <p className="mt-3 text-lg">Want to keep track of your progress and <b className="text-[#FFC93C]">get access to even more practice questions?</b> Then you gotta sign up!</p>
-                    <p className="mt-2 text-gray-300">It's <b className="text-white">free</b> and <b className="text-white">quick</b>. And we send ZERO emails to you (unless you're like us and you forgot your password). C'mon, take the first step towards becoming an Econo-Jedi!</p>
+                    <p className="mt-3 text-lg">Want to keep track of your progress and <b className="text-hl">get access to even more practice questions?</b> Then you gotta sign up!</p>
+                    <p className="mt-2 text-muted">It's <b className="text-ink">free</b> and <b className="text-ink">quick</b>. And we send ZERO emails to you (unless you're like us and you forgot your password). C'mon, take the first step towards becoming an Econo-Jedi!</p>
                     <button type="button" className="btn-primary px-7 py-3 mt-5" onClick={() => dispatch(openSignupModal({ quizData }))}>
                         <i className="fa-solid fa-chart-line"></i> Sign up to save this score
                     </button>

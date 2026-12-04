@@ -4,7 +4,7 @@ import { useEffect, useMemo } from "react"
 import { Progress, useStudyPlan, useTopicsWithProgress } from "./Progress"
 import { Tutorial } from "./Tutorial"
 import { getAllTopics } from "../Slices/topicsActions"
-import { gradeColor, splitChapterName, thumbUrl, unitStyle, videoPageUrl } from "./ui"
+import { gradeText, splitChapterName, thumbUrl, unitStyle, videoPageUrl } from "./ui"
 
 const MESSAGES = [
     "Glad to see you're back. We were starting to think you'd mastered economics overnight.",
@@ -53,7 +53,7 @@ const UpNext = ({ chapter, unit }) => {
     } else {
         heading = `${hasGrade ? 'Retake' : 'Take'} the quiz: ${num} ${title}`
         blurb = hasGrade
-            ? <>Last score: <span className="font-bold" style={{ color: gradeColor(chapter.quiz_grade) }}>{chapter.quiz_grade}%</span>. {scoreQuip(chapter.quiz_grade)}</>
+            ? <>Last score: <span className="font-bold" style={{ color: gradeText(chapter.quiz_grade) }}>{chapter.quiz_grade}%</span>. {scoreQuip(chapter.quiz_grade)}</>
             : "You've watched the video. Time to show what you know."
         buttons = <>
             <button type="button" onClick={takeQuiz} className="btn-primary px-6 py-2.5">
@@ -67,16 +67,16 @@ const UpNext = ({ chapter, unit }) => {
         <section className="panel rounded-3xl overflow-hidden border-t-8 unit-border grid sm:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]" style={unitStyle(unit)}>
             <a href={videoPageUrl(chapter)} className="relative block bg-black">
                 {thumb && <img src={thumb} alt="" className="w-full h-full object-cover aspect-video sm:aspect-auto" />}
-                {chapter.duration && <span className="absolute bottom-2 right-2 bg-black/80 text-xs px-1.5 rounded">{chapter.duration}</span>}
+                {chapter.duration && <span className="absolute bottom-2 right-2 bg-black/80 text-white text-xs px-1.5 rounded">{chapter.duration}</span>}
             </a>
             <div className="p-6 flex flex-col justify-center">
                 <p className="uppercase tracking-widest text-sm font-bold unit-text">Up next</p>
                 <div className="mt-2 flex items-center gap-2">
                     <span className="text-xs font-extrabold px-2 py-0.5 rounded unit-bg whitespace-nowrap">UNIT {unit?.number ?? ''}</span>
-                    <span className="text-sm text-gray-300">{unit?.title}</span>
+                    <span className="text-sm text-muted">{unit?.title}</span>
                 </div>
                 <h2 className="mt-2 text-2xl font-extrabold">{heading}</h2>
-                <p className="mt-2 text-gray-300">{blurb}</p>
+                <p className="mt-2 text-muted">{blurb}</p>
                 <div className="mt-5 flex flex-wrap gap-3">{buttons}</div>
             </div>
         </section>
@@ -87,10 +87,10 @@ const UpNext = ({ chapter, unit }) => {
 const NoUpNext = ({ hasPlan }) => {
     const navigate = useNavigate()
     return (
-        <section className="panel rounded-3xl p-6 sm:p-8 border-t-8 border-[#FFC93C]">
-            <p className="uppercase tracking-widest text-sm font-bold text-[#FFC93C]">Up next</p>
+        <section className="panel rounded-3xl p-6 sm:p-8 border-t-8 border-accent">
+            <p className="uppercase tracking-widest text-sm font-bold text-accent-text">Up next</p>
             <h2 className="mt-2 text-2xl font-extrabold">{hasPlan ? 'You finished your study plan!' : "Let's build your study plan"}</h2>
-            <p className="mt-2 text-gray-300">{hasPlan
+            <p className="mt-2 text-muted">{hasPlan
                 ? 'Keynes would be proud. Add more units, or keep your skills sharp with a review quiz.'
                 : 'Pick the units you want to study and we’ll line up the videos and quizzes.'}</p>
             <div className="mt-5 flex flex-wrap gap-3">
@@ -139,14 +139,14 @@ export const UserHome = () => {
                 <div className="max-w-7xl mx-auto">
                     <section>
                         <h1 className="text-3xl sm:text-5xl font-extrabold">
-                            Welcome back, <span className="text-[#FFC93C]">{userName ? userName[0].toUpperCase() + userName.slice(1) : ''}.</span>
+                            Welcome back, <span className="text-hl">{userName ? userName[0].toUpperCase() + userName.slice(1) : ''}.</span>
                         </h1>
-                        <p className="mt-2 text-lg text-gray-200">{message}</p>
+                        <p className="mt-2 text-lg text-ink">{message}</p>
                         <ul className="mt-5 flex flex-wrap gap-3 text-sm font-semibold">
-                            <li className="panel rounded-full px-4 py-2"><i className="fa-solid fa-video mr-2 text-[#FFC93C]"></i>{watched} video{watched === 1 ? '' : 's'} watched</li>
-                            <li className="panel rounded-full px-4 py-2"><i className="fa-solid fa-circle-check mr-2 text-[#C6E83A]"></i>{quizzes} chapter quiz{quizzes === 1 ? '' : 'zes'} taken</li>
-                            {needWork > 0 && <li className="panel rounded-full px-4 py-2"><i className="fa-solid fa-triangle-exclamation mr-2 text-[#FF8A3D]"></i>{needWork} topic{needWork === 1 ? '' : 's'} need{needWork === 1 ? 's' : ''} work</li>}
-                            {refreshers > 0 && <li className="panel rounded-full px-4 py-2"><i className="fa-solid fa-rotate mr-2 text-[#4CC2F5]"></i>{refreshers} refresher{refreshers === 1 ? '' : 's'} due</li>}
+                            <li className="panel rounded-full px-4 py-2"><i className="fa-solid fa-video mr-2 text-accent-text"></i>{watched} video{watched === 1 ? '' : 's'} watched</li>
+                            <li className="panel rounded-full px-4 py-2"><i className="fa-solid fa-circle-check mr-2 text-good-text"></i>{quizzes} chapter quiz{quizzes === 1 ? '' : 'zes'} taken</li>
+                            {needWork > 0 && <li className="panel rounded-full px-4 py-2"><i className="fa-solid fa-triangle-exclamation mr-2 text-warn-text"></i>{needWork} topic{needWork === 1 ? '' : 's'} need{needWork === 1 ? 's' : ''} work</li>}
+                            {refreshers > 0 && <li className="panel rounded-full px-4 py-2"><i className="fa-solid fa-rotate mr-2 text-info-text"></i>{refreshers} refresher{refreshers === 1 ? '' : 's'} due</li>}
                         </ul>
                     </section>
 
@@ -158,28 +158,28 @@ export const UserHome = () => {
 
                         <aside className="space-y-5 lg:sticky lg:top-28" data-tour="practice">
                             <h2 className="text-2xl font-bold">Practice</h2>
-                            <div className="panel rounded-2xl p-5 border-t-4 border-[#FF8A3D]">
-                                <h3 className="text-xl font-bold"><i className="fa-solid fa-crosshairs mr-2 text-[#FF8A3D]"></i>Focus on your weaknesses</h3>
-                                <p className="mt-2 text-sm text-gray-200">This quiz knows your weak spots better than your Netflix recommendations.</p>
+                            <div className="panel rounded-2xl p-5 border-t-4 border-warn">
+                                <h3 className="text-xl font-bold"><i className="fa-solid fa-crosshairs mr-2 text-warn-text"></i>Focus on your weaknesses</h3>
+                                <p className="mt-2 text-sm text-ink">This quiz knows your weak spots better than your Netflix recommendations.</p>
                                 {(needWork > 0 || refreshers > 0) && (
                                     <ul className="mt-3 text-sm space-y-1">
-                                        {needWork > 0 && <li><span className="font-bold text-[#FF8A3D]">{needWork} topic{needWork === 1 ? '' : 's'}</span> need{needWork === 1 ? 's' : ''} work</li>}
-                                        {refreshers > 0 && <li><span className="font-bold text-[#4CC2F5]">{refreshers} mastered topic{refreshers === 1 ? '' : 's'}</span> {refreshers === 1 ? 'is' : 'are'} due for a refresher</li>}
+                                        {needWork > 0 && <li><span className="font-bold text-warn-text">{needWork} topic{needWork === 1 ? '' : 's'}</span> need{needWork === 1 ? 's' : ''} work</li>}
+                                        {refreshers > 0 && <li><span className="font-bold text-info-text">{refreshers} mastered topic{refreshers === 1 ? '' : 's'}</span> {refreshers === 1 ? 'is' : 'are'} due for a refresher</li>}
                                     </ul>
                                 )}
                                 <button type="button" className="btn-primary w-full mt-4 py-2.5" onClick={goToWeakspotQuiz}>
                                     <i className="fa-solid fa-bolt"></i> Find my Achilles' heel
                                 </button>
                             </div>
-                            <div className="panel rounded-2xl p-5 border-t-4 border-[#9B6BFF]">
-                                <h3 className="text-xl font-bold"><i className="fa-solid fa-dice mr-2 text-[#B89AFF]"></i>Choose your own quiz adventure</h3>
-                                <p className="mt-2 text-sm text-gray-200">Feeling daring? Pick any topics, whether you rocked them or flopped them, and we'll build a quiz as wild as your choices.</p>
+                            <div className="panel rounded-2xl p-5 border-t-4 border-fun">
+                                <h3 className="text-xl font-bold"><i className="fa-solid fa-dice mr-2 text-fun-text"></i>Choose your own quiz adventure</h3>
+                                <p className="mt-2 text-sm text-ink">Feeling daring? Pick any topics, whether you rocked them or flopped them, and we'll build a quiz as wild as your choices.</p>
                                 <button type="button" className="btn-secondary w-full mt-4 py-2" onClick={() => navigate('/quizgenerator')}>Create my quiz</button>
                             </div>
-                            <div className="bg-[#2B3D45]/60 rounded-2xl p-5">
-                                <h3 className="font-bold"><i className="fa-solid fa-sliders mr-2 text-[#7fd3e6]"></i>Update your study plan</h3>
-                                <p className="mt-1 text-sm text-gray-300">Not everyone gets it right on the first try. You should see our last haircut.</p>
-                                <button type="button" className="mt-3 text-sm font-bold text-[#7fd3e6] hover:underline" onClick={() => navigate('/updateunits')}>Fix life choices →</button>
+                            <div className="bg-band rounded-2xl p-5">
+                                <h3 className="font-bold"><i className="fa-solid fa-sliders mr-2 text-link"></i>Update your study plan</h3>
+                                <p className="mt-1 text-sm text-muted">Not everyone gets it right on the first try. You should see our last haircut.</p>
+                                <button type="button" className="mt-3 text-sm font-bold text-link hover:underline" onClick={() => navigate('/updateunits')}>Fix life choices →</button>
                             </div>
                         </aside>
                     </div>

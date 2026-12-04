@@ -156,16 +156,23 @@ body { background: var(--page); color: var(--ink); }
 html:not(.logged-in) .li-only { display: none !important; }
 html.logged-in .lo-only { display: none !important; }
 
-/* App panels and status colors */
-.panel { background: #2B3D45; border-radius: 1rem; }
+/* App (React) cards and form fields; only the app uses these, and the whole app is themed */
+.panel { background: var(--surface); border-radius: 1rem; box-shadow: var(--card-shadow); }
 .chev { transition: transform .15s ease; }
 details[open] > summary .chev { transform: rotate(90deg); }
 details.plain > summary::marker { content: ''; }
 
-/* Form fields on the dark background */
 .field {
-  width: 100%; background: #2B3D45; color: #fff; border: 2px solid rgba(255,255,255,.15);
+  width: 100%; background: var(--surface); color: var(--ink); border: 2px solid var(--line);
   border-radius: .75rem; padding: .75rem 1rem; outline: none; transition: border-color .15s ease;
 }
-.field::placeholder { color: #9ca3af; }
-.field:focus { border-color: #FFC93C; }
+.field::placeholder { color: var(--muted); }
+.field:focus { border-color: var(--link); }
+
+/* Soft tinted boxes and chips (Tailwind's /15 opacity doesn't work on CSS-variable colors) */
+.tint-accent { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.tint-good { background: color-mix(in srgb, var(--u2) 15%, transparent); border-color: color-mix(in srgb, var(--u2) 55%, transparent); }
+.tint-bad  { background: color-mix(in srgb, var(--u3) 13%, transparent); border-color: color-mix(in srgb, var(--u3) 55%, transparent); }
+.tint-info { background: color-mix(in srgb, var(--u4) 18%, transparent); color: var(--u4-text); }
+.tint-warn { background: color-mix(in srgb, var(--u5) 18%, transparent); color: var(--u5-text); }
+.tint-fun  { background: color-mix(in srgb, var(--u6) 18%, transparent); color: var(--u6-text); }

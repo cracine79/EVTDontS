@@ -39,9 +39,9 @@ export const ContactUs = () => {
     return (
         <div className="pt-24 sm:pt-28 pb-16 px-5 sm:px-10">
             <div className="max-w-2xl mx-auto">
-                <p className="uppercase tracking-widest text-sm font-bold text-[#7fd3e6]">Contact us</p>
+                <p className="uppercase tracking-widest text-sm font-bold text-link">Contact us</p>
                 <h1 className="mt-2 text-3xl sm:text-5xl font-extrabold">Send us a note!</h1>
-                <p className="mt-4 text-lg text-gray-200">Whether you've got a question about a quiz problem you can't crack, there's an irritating bug that you'd love us to get rid of, or you (dare we say it!?) just want to give us a pat on the back (eep!), go ahead and send us a note. And by us I mean me. I'd love to hear your thoughts.</p>
+                <p className="mt-4 text-lg text-ink">Whether you've got a question about a quiz problem you can't crack, there's an irritating bug that you'd love us to get rid of, or you (dare we say it!?) just want to give us a pat on the back (eep!), go ahead and send us a note. And by us I mean me. I'd love to hear your thoughts.</p>
                 <form className="mt-8 panel rounded-3xl p-6 sm:p-8 space-y-4" onSubmit={async (e) => {
                     e.preventDefault()
                     setSending(true)
@@ -49,18 +49,18 @@ export const ContactUs = () => {
                     setSending(false)
                 }}>
                     <label className="block">
-                        <span className="text-sm font-bold text-gray-300">Subject</span>
+                        <span className="text-sm font-bold text-muted">Subject</span>
                         <input className="field mt-1" placeholder="What's this about?" onChange={(e) => setSubject(e.target.value)} />
                     </label>
                     <label className="block">
-                        <span className="text-sm font-bold text-gray-300">Your email</span>
+                        <span className="text-sm font-bold text-muted">Your email</span>
                         <input className="field mt-1" type="email" placeholder="So we can write back" onChange={(e) => setEmail(e.target.value)} />
                     </label>
                     <label className="block">
-                        <span className="text-sm font-bold text-gray-300">Message</span>
+                        <span className="text-sm font-bold text-muted">Message</span>
                         <textarea className="field mt-1 h-56 resize-y" placeholder="Penny for your thoughts? Too much?" onChange={(e) => setBody(e.target.value)}></textarea>
                     </label>
-                    {errorMessage && <p className="font-bold text-[#FF6FAE]" role="alert">{errorMessage}</p>}
+                    {errorMessage && <p className="font-bold text-bad-text" role="alert">{errorMessage}</p>}
                     <button type="submit" className="btn-primary px-7 py-3" disabled={sending}>
                         <i className="fa-solid fa-paper-plane"></i> {sending ? 'Sending…' : 'Send it'}
                     </button>

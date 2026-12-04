@@ -113,8 +113,8 @@ export const QuestionComponent = ({chapter, type, topics}) => {
                   onChange={() => { setSelectAnswerPrompt(false); handleAnswerSelect(answerId) }}
                   checked={selected}
                   value={answerId} />
-                <span className={`flex items-center gap-4 rounded-2xl border-2 px-4 py-3 transition ${selected ? 'border-[#FFC93C] bg-[#FFC93C]/15' : 'border-white/15 hover:border-white/40'}`}>
-                  <span className={`w-9 h-9 shrink-0 rounded-full border-2 flex items-center justify-center font-extrabold ${selected ? 'bg-[#FFC93C] border-[#FFC93C] text-[#111]' : 'border-white/40'}`}>{LETTERS[i]}</span>
+                <span className={`flex items-center gap-4 rounded-2xl border-2 px-4 py-3 transition ${selected ? 'border-accent tint-accent' : 'border-line hover:border-muted'}`}>
+                  <span className={`w-9 h-9 shrink-0 rounded-full border-2 flex items-center justify-center font-extrabold ${selected ? 'bg-accent border-accent text-accent-ink' : 'border-muted'}`}>{LETTERS[i]}</span>
                   <span>{answer.text}</span>
                 </span>
               </label>
@@ -219,14 +219,14 @@ export const QuestionComponent = ({chapter, type, topics}) => {
 
     // Full-screen "focus mode": covers the nav and footer while the student answers
     return (
-      <div ref={modalContentRef} className="fixed inset-0 z-[60] overflow-y-auto bg-[#344A53] text-white" style={unitStyle(quizUnit)}>
+      <div ref={modalContentRef} className="fixed inset-0 z-[60] overflow-y-auto bg-page text-ink" style={unitStyle(quizUnit)}>
         <div className="max-w-3xl mx-auto px-5 sm:px-8 pt-8 sm:pt-12 pb-16">
           <div className="flex items-center justify-between gap-4">
             <div className="flex items-center gap-2 min-w-0">
               {quizUnit && <span className="text-xs font-extrabold px-2 py-0.5 rounded unit-bg shrink-0">UNIT {quizUnit.number}</span>}
               <span className="font-bold truncate">{quizTitle()}</span>
             </div>
-            <button type="button" onClick={handleClose} className="text-sm text-gray-300 hover:text-white whitespace-nowrap">
+            <button type="button" onClick={handleClose} className="text-sm text-muted hover:text-ink whitespace-nowrap">
               <i className="fa-solid fa-xmark mr-1"></i>Quit
             </button>
           </div>
@@ -234,15 +234,16 @@ export const QuestionComponent = ({chapter, type, topics}) => {
           {question ? (
             <>
               <div className="mt-4" aria-hidden="true">
-                <div className="flex gap-1.5">
+                {/* Current question: a taller yellow bar; answered: yellow; still to do: gray */}
+                <div className="flex items-center gap-1.5 h-3.5">
                   {questionsObj.map((q, i) => (
-                    <span key={q.id} className={`h-2 flex-1 rounded-full ${
-                      i === questionNumber ? 'bg-white ring-2 ring-[#FFC93C]'
-                      : submittedAnswers[q.id] ? 'bg-[#FFC93C]' : 'bg-[#2B3D45]'}`}></span>
+                    <span key={q.id} className={`flex-1 rounded-full transition-all ${
+                      i === questionNumber ? 'h-3.5 bg-accent'
+                      : submittedAnswers[q.id] ? 'h-2 bg-accent' : 'h-2 bg-track'}`}></span>
                   ))}
                 </div>
               </div>
-              <p className="mt-2 text-sm text-gray-300">Question <b className="text-white">{questionNumber + 1}</b> of {numberOfQuestions}</p>
+              <p className="mt-2 text-sm text-muted">Question <b className="text-ink">{questionNumber + 1}</b> of {numberOfQuestions}</p>
 
               <section className="mt-6 panel rounded-3xl p-6 sm:p-8">
                 <QuestionFigure question={question} className="mx-auto max-w-md mb-6" />
@@ -252,7 +253,7 @@ export const QuestionComponent = ({chapter, type, topics}) => {
                 <div className="mt-6"><Answers /></div>
               </section>
 
-              {selectAnswerPrompt && <p className="mt-4 font-bold text-[#FF6FAE]" role="alert">Pick an answer first.</p>}
+              {selectAnswerPrompt && <p className="mt-4 font-bold text-bad-text" role="alert">Pick an answer first.</p>}
 
               <div className="mt-6 flex items-center justify-between gap-3">
                 {questionNumber >= 1
@@ -269,13 +270,13 @@ export const QuestionComponent = ({chapter, type, topics}) => {
           ) : type == 'shortWeakspotQuiz' ? (
             <section className="mt-8 panel rounded-3xl p-6 sm:p-8 text-center">
               <h1 className="text-2xl font-extrabold">Dude, you're too green!</h1>
-              <p className="mt-3 text-gray-200">Looks like you need to take some quizzes before we have enough data to judge your weak spots. Go take some quizzes, flail around in the dark a bit like Schrödinger's cat, and come back when you're battle tested.</p>
+              <p className="mt-3 text-ink">Looks like you need to take some quizzes before we have enough data to judge your weak spots. Go take some quizzes, flail around in the dark a bit like Schrödinger's cat, and come back when you're battle tested.</p>
               <button type="button" className="btn-primary px-6 py-2.5 mt-6" onClick={handleClose}>Got it</button>
             </section>
           ) : (
             <section className="mt-8 panel rounded-3xl p-6 sm:p-8 text-center">
               <h1 className="text-2xl font-extrabold">Loading questions…</h1>
-              <p className="mt-3 text-gray-300">If this takes more than a few seconds, quit and try again.</p>
+              <p className="mt-3 text-muted">If this takes more than a few seconds, quit and try again.</p>
             </section>
           )}
         </div>

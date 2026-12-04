@@ -67,7 +67,7 @@ export const ReviewQuizResults = () => {
     const topicIds = topics.length
         ? topics.map((t) => t.topic_id)
         : Object.values(results).map((r) => questions[r.questionId]?.topic_id).filter(Boolean)
-    const theme = isGauntlet ? { color: '#FF8A3D', light: '#FF8A3D' } : { color: '#9B6BFF', light: '#B89AFF', text: '#fff' }
+    const theme = isGauntlet ? { number: 5, color: '#FF8A3D', light: '#FF8A3D' } : { number: 6, color: '#9B6BFF', light: '#B89AFF', text: '#fff' }
 
     return (
         <div className="pt-24 sm:pt-28 pb-16 px-5 sm:px-10">

@@ -70,7 +70,7 @@ export const FreeQuiz = () => {
         <div className="pt-24 sm:pt-28 pb-16 px-5 sm:px-10">
             <div className="max-w-6xl mx-auto">
                 <IntroCard style={unitStyle(null)} eyebrow="Free practice quiz"
-                    title={<>Are you ready to rock?<span className="block mt-2 text-2xl sm:text-3xl text-gray-200">{num} {title}</span></>}
+                    title={<>Are you ready to rock?<span className="block mt-2 text-2xl sm:text-3xl text-ink">{num} {title}</span></>}
                     image={quizBlurbImgUrl}>
                     <div className="whitespace-pre-line" dangerouslySetInnerHTML={{ __html: quizBlurb }}></div>
                 </IntroCard>
