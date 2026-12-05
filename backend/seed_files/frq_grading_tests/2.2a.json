@@ -1,0 +1,382 @@
+{
+ "chapter": "2.2a Non-Price Determinants of Supply",
+ "source": "Made-up answers scored by the rubric on 2026-12-05. The owner chose to skip blind scoring for 2.2a and accept the rubric calls as the key.",
+ "items": [
+  {
+   "id": "1d-1",
+   "frq": "Sourdough bread",
+   "part": "d",
+   "answer": "Cost of inputs, flour is more expensive",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Sourdough bread",
+   "part": "d",
+   "answer": "The price of flour",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-3",
+   "frq": "Sourdough bread",
+   "part": "d",
+   "answer": "It costs more to make bread now because flour went up",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-4",
+   "frq": "Sourdough bread",
+   "part": "d",
+   "answer": "Price of related goods",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-5",
+   "frq": "Sourdough bread",
+   "part": "d",
+   "answer": "Cost of production",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-1",
+   "frq": "Corn",
+   "part": "a",
+   "answer": "Supply of corn decreases because corn and wheat are competitive supply goods",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Corn",
+   "part": "a",
+   "answer": "Decreases, farmers use their land to grow wheat instead since it sells for more",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-3",
+   "frq": "Corn",
+   "part": "a",
+   "answer": "Quantity supplied of corn decreases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-4",
+   "frq": "Corn",
+   "part": "a",
+   "answer": "Increases, because wheat is a substitute so people buy corn instead",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-5",
+   "frq": "Corn",
+   "part": "a",
+   "answer": "Decreases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Corn",
+   "part": "b",
+   "answer": "Supply increases because the government gives farmers money for each bushel",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Corn",
+   "part": "b",
+   "answer": "Increases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Corn",
+   "part": "b",
+   "answer": "Supply decreases because the subsidy is a cost to farmers",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Corn",
+   "part": "b",
+   "answer": "Quantity supplied increases because farmers get paid more",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Corn",
+   "part": "c",
+   "answer": "Supply increases because of better technology",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Corn",
+   "part": "c",
+   "answer": "Supply increases, farmers are more productive so each bushel costs less",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-3",
+   "frq": "Corn",
+   "part": "c",
+   "answer": "Quantity supplied increases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Corn",
+   "part": "c",
+   "answer": "Increases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Corn",
+   "part": "d",
+   "answer": "Supply decreases this year because farmers store their corn to sell next year at the higher price",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Corn",
+   "part": "d",
+   "answer": "Increases, because farmers want the higher price",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Corn",
+   "part": "d",
+   "answer": "Decreases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-4",
+   "frq": "Corn",
+   "part": "d",
+   "answer": "Quantity supplied decreases because farmers wait to sell",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-1",
+   "frq": "Corn",
+   "part": "e",
+   "answer": "Supply decreases because there are fewer firms in the market",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Corn",
+   "part": "e",
+   "answer": "Decreases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-3",
+   "frq": "Corn",
+   "part": "e",
+   "answer": "The supply curve shifts left since fewer farms are producing corn",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-4",
+   "frq": "Corn",
+   "part": "e",
+   "answer": "Quantity supplied decreases because there are fewer farmers",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-1",
+   "frq": "Chicken wings",
+   "part": "a",
+   "answer": "Supply increased. At $4 it went from 600 to 800",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Chicken wings",
+   "part": "a",
+   "answer": "Increased because farmers make more wings",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-3",
+   "frq": "Chicken wings",
+   "part": "a",
+   "answer": "Increased, quantity supplied is 200 higher at every price",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-4",
+   "frq": "Chicken wings",
+   "part": "a",
+   "answer": "Decreased, because at $3 sellers only supplied 400 before",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "Chicken wings",
+   "part": "b",
+   "answer": "800 - 400 = 400, increases by 400",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Chicken wings",
+   "part": "b",
+   "answer": "400",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-3",
+   "frq": "Chicken wings",
+   "part": "b",
+   "answer": "1,000 - 600 = 400, increases by 400",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-4",
+   "frq": "Chicken wings",
+   "part": "b",
+   "answer": "It rises from 400 to 800",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Chicken wings",
+   "part": "c",
+   "answer": "Change in quantity supplied because the price of chicken wings changed, so it's a movement along the supply curve",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Chicken wings",
+   "part": "c",
+   "answer": "Change in supply because sellers make more when the price is higher",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-3",
+   "frq": "Chicken wings",
+   "part": "c",
+   "answer": "Quantity supplied",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-1",
+   "frq": "Chicken wings",
+   "part": "d",
+   "answer": "Rose, wings and breasts are joint supply goods so raising more chickens for breasts means more wings",
+   "earlier_answers": {
+    "a": "Supply increased. At $4 it went from 600 to 800"
+   },
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Chicken wings",
+   "part": "d",
+   "answer": "Fell, because farmers would make wings instead of breasts",
+   "earlier_answers": {
+    "a": "Supply increased. At $4 it went from 600 to 800"
+   },
+   "earned": false
+  },
+  {
+   "id": "3d-3",
+   "frq": "Chicken wings",
+   "part": "d",
+   "answer": "Rose",
+   "earlier_answers": {
+    "a": "Supply increased. At $4 it went from 600 to 800"
+   },
+   "earned": false
+  },
+  {
+   "id": "3d-4",
+   "frq": "Chicken wings",
+   "part": "d",
+   "answer": "Fell, because they come from the same chickens, so fewer chickens for breasts means fewer wings",
+   "earlier_answers": {
+    "a": "Decreased, because at $3 sellers only supplied 400 before"
+   },
+   "earned": true
+  },
+  {
+   "id": "3e-1",
+   "frq": "Chicken wings",
+   "part": "e",
+   "answer": "The tax was cut, so producers are more willing to sell and supply increases",
+   "earlier_answers": {
+    "a": "Supply increased. At $4 it went from 600 to 800"
+   },
+   "earned": true
+  },
+  {
+   "id": "3e-2",
+   "frq": "Chicken wings",
+   "part": "e",
+   "answer": "Raised",
+   "earlier_answers": {
+    "a": "Supply increased. At $4 it went from 600 to 800"
+   },
+   "earned": false
+  },
+  {
+   "id": "3e-3",
+   "frq": "Chicken wings",
+   "part": "e",
+   "answer": "Cut",
+   "earlier_answers": {
+    "a": "Supply increased. At $4 it went from 600 to 800"
+   },
+   "earned": false
+  },
+  {
+   "id": "3e-4",
+   "frq": "Chicken wings",
+   "part": "e",
+   "answer": "Raised, a higher tax makes producers less willing to sell so supply falls",
+   "earlier_answers": {
+    "a": "Decreased, because at $3 sellers only supplied 400 before"
+   },
+   "earned": true
+  }
+ ]
+}

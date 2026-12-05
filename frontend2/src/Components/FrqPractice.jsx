@@ -13,7 +13,7 @@ import { goToVideoPage, splitChapterName, unitStyle } from "./ui"
 const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
 const stripTags = (html) => (html || '').replace(/<[^>]+>/g, '')
 // "P_consumer" (or W_min) in FRQ text -> P with a subscript
-const Sub = ({ text }) => String(text ?? '').split(/\b([PQWD])_([A-Za-z0-9]+)\b/).map((piece, i, arr) =>
+const Sub = ({ text }) => String(text ?? '').split(/\b([PQWDS])_([A-Za-z0-9]+)\b/).map((piece, i, arr) =>
     i % 3 === 1 ? <span key={i}>{piece}<sub>{arr[i + 1]}</sub></span> : i % 3 === 2 ? null : piece)
 
 // One part after checking: the student's answer, the rubric, examples, and either the AI's score and
