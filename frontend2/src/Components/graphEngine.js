@@ -354,7 +354,8 @@ export function mountBuilder(root, setup, { initial, onChange } = {}) {
         s += `<line x1="${X0}" y1="${Y0}" x2="${X1 + 8}" y2="${Y0}" stroke="${ink}" stroke-width="2.5"/>`
         for (const pt of state.points) s += `<circle cx="${g.qx(pt.q)}" cy="${g.py(pt.p)}" r="6" fill="${ink}"/>`
         s += chip(X0 - 24, Y1 - 20, state.axes.y, 'axisY', 'y', 'start', 'bottom')
-        s += chip(X1 + 18, Y0, state.axes.x, 'axisX', 'x', 'start', 'middle')
+        // below the tick numbers: a long label ("Quantity of labor") is pushed left and would cover them
+        s += chip(X1 + 18, Y0 + TS + 12, state.axes.x, 'axisX', 'x', 'start', 'top')
         for (const c of state.curves) {
             const sg = g.segment(c); if (!sg) continue
             const q = sg[0] + 0.84 * (sg[1] - sg[0]), x = g.qx(q) + 10, y = g.py(g.pAt(c, q))
