@@ -1,0 +1,346 @@
+{
+ "chapter": "2.2 Supply Introduced",
+ "source": "Made-up answers scored by the rubric on 2026-12-05 (2.2 FRQ Grading Test Answers doc). The owner chose to skip blind scoring for 2.2 and accept the rubric calls as the key.",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Dog walking",
+   "part": "a",
+   "answer": "6 + 5 = 11 walks",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Dog walking",
+   "part": "a",
+   "answer": "11",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-3",
+   "frq": "Dog walking",
+   "part": "a",
+   "answer": "(6 + 5) / 2 = 5.5 walks",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-4",
+   "frq": "Dog walking",
+   "part": "a",
+   "answer": "Maya does 6 and Theo does 5 so the market supplies 11 walks",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-5",
+   "frq": "Dog walking",
+   "part": "a",
+   "answer": "6 + 5 = 12 walks",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-1",
+   "frq": "Dog walking",
+   "part": "b",
+   "answer": "At $10 it's 4 + 3 = 7. 11 - 7 = 4, so it falls by 4 walks",
+   "earlier_answers": {
+    "a": "6 + 5 = 11 walks"
+   },
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Dog walking",
+   "part": "b",
+   "answer": "It falls from 11 to 7",
+   "earlier_answers": {
+    "a": "6 + 5 = 11 walks"
+   },
+   "earned": true
+  },
+  {
+   "id": "1b-3",
+   "frq": "Dog walking",
+   "part": "b",
+   "answer": "6 - 4 = 2, it falls by 2 walks",
+   "earlier_answers": {
+    "a": "6 + 5 = 11 walks"
+   },
+   "earned": false
+  },
+  {
+   "id": "1b-4",
+   "frq": "Dog walking",
+   "part": "b",
+   "answer": "(4 + 3) / 2 = 3.5. 5.5 - 3.5 = 2, so it falls by 2",
+   "earlier_answers": {
+    "a": "(6 + 5) / 2 = 5.5 walks"
+   },
+   "earned": true
+  },
+  {
+   "id": "1b-5",
+   "frq": "Dog walking",
+   "part": "b",
+   "answer": "4 + 3 = 7, 11 - 7 = 4 walks",
+   "earlier_answers": {
+    "a": "6 + 5 = 11 walks"
+   },
+   "earned": false
+  },
+  {
+   "id": "1c-1",
+   "frq": "Dog walking",
+   "part": "c",
+   "answer": "Yes. When the price rises from $10 to $15 he goes from 3 walks to 5",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Dog walking",
+   "part": "c",
+   "answer": "Yes, because he wants to make more money",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-3",
+   "frq": "Dog walking",
+   "part": "c",
+   "answer": "Yes because he does more walks as the price goes up",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-4",
+   "frq": "Dog walking",
+   "part": "c",
+   "answer": "No, because at $5 he doesn't walk any dogs",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-5",
+   "frq": "Dog walking",
+   "part": "c",
+   "answer": "Yes, price and quantity supplied move in the same direction: at $5 he supplies 0 and at $20 he supplies 7",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-1",
+   "frq": "Dog walking",
+   "part": "d",
+   "answer": "Supply didn't change, the whole schedule is still the same. Quantity supplied is what rose, from 11 to 15",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Dog walking",
+   "part": "d",
+   "answer": "Supply didn't increase, the price did",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-3",
+   "frq": "Dog walking",
+   "part": "d",
+   "answer": "It was an increase in quantity supplied, not an increase in supply",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-4",
+   "frq": "Dog walking",
+   "part": "d",
+   "answer": "Quantity supplied is the whole table and supply is the amount at one price, so supply did increase",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-5",
+   "frq": "Dog walking",
+   "part": "d",
+   "answer": "The quantity supplied went up because the price went up",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-1",
+   "frq": "Ana's cakes",
+   "part": "a",
+   "answer": "Other bakers sell cakes for $20, so customers would just buy from them",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Ana's cakes",
+   "part": "a",
+   "answer": "Because the price is set by the market",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Ana's cakes",
+   "part": "a",
+   "answer": "There are hundreds of bakers selling the same cake, so if she charges more nobody will buy hers",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-4",
+   "frq": "Ana's cakes",
+   "part": "a",
+   "answer": "Because her cakes cost $15 to make",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-5",
+   "frq": "Ana's cakes",
+   "part": "a",
+   "answer": "People won't pay more than $20 for a cake",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Ana's cakes",
+   "part": "b",
+   "answer": "No. Every extra cake costs $25 but only sells for $20, so she'd lose $5 on each",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Ana's cakes",
+   "part": "b",
+   "answer": "No, because her oven only fits 10 cakes",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Ana's cakes",
+   "part": "b",
+   "answer": "No, she would lose money",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Ana's cakes",
+   "part": "b",
+   "answer": "No, an extra cake costs more to make than she can sell it for",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-5",
+   "frq": "Ana's cakes",
+   "part": "b",
+   "answer": "Yes, because $20 is more than the $15 it costs her",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Ana's cakes",
+   "part": "c",
+   "answer": "She bakes more than 10, because now she earns $5 on each extra cake ($30 vs $25)",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Ana's cakes",
+   "part": "c",
+   "answer": "She bakes more because the price went up",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Ana's cakes",
+   "part": "c",
+   "answer": "Her quantity supplied increases since $30 is more than the $25 cost of a cake in the rented kitchen",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-4",
+   "frq": "Ana's cakes",
+   "part": "c",
+   "answer": "She still bakes 10 because her oven only fits 10",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-5",
+   "frq": "Ana's cakes",
+   "part": "c",
+   "answer": "Her supply increases because $30 covers the $25 cost",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-1",
+   "frq": "Ana's cakes",
+   "part": "d",
+   "answer": "The law of supply. The supply curve slopes upward",
+   "earlier_answers": {
+    "c": "She bakes more than 10, because now she earns $5 on each extra cake ($30 vs $25)"
+   },
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Ana's cakes",
+   "part": "d",
+   "answer": "The law of demand, so the curve slopes down",
+   "earlier_answers": {
+    "c": "She bakes more than 10, because now she earns $5 on each extra cake ($30 vs $25)"
+   },
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Ana's cakes",
+   "part": "d",
+   "answer": "Law of supply",
+   "earlier_answers": {
+    "c": "She bakes more than 10, because now she earns $5 on each extra cake ($30 vs $25)"
+   },
+   "earned": false
+  },
+  {
+   "id": "2d-4",
+   "frq": "Ana's cakes",
+   "part": "d",
+   "answer": "Law of supply, the curve is upward sloping because higher prices mean more quantity supplied",
+   "earlier_answers": {
+    "c": "She bakes more than 10, because now she earns $5 on each extra cake ($30 vs $25)"
+   },
+   "earned": true
+  },
+  {
+   "id": "2d-5",
+   "frq": "Ana's cakes",
+   "part": "d",
+   "answer": "The law of supply, so the supply curve is downward sloping",
+   "earlier_answers": {
+    "c": "She bakes more than 10, because now she earns $5 on each extra cake ($30 vs $25)"
+   },
+   "earned": false
+  }
+ ]
+}
