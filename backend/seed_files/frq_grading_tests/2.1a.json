@@ -1,0 +1,382 @@
+{
+ "chapter": "2.1a Non-Price Determinants of Demand",
+ "source": "Made-up answers scored blind by the site owner on 2026-12-05 (2.1a FRQ Grading Test Answers doc). Owner confirmed four misclicks after scoring: 2a-4 and 3b-3 Not earned, 3d-4 and 3e-4 Earned (consistency from (a) applies), so the doc differs from this key there. Rubrics for 2(a) (must name substitutes), 2(c) (must name a normal good), 3(a) and 3(b) were updated to match.",
+ "items": [
+  {
+   "id": "1d-1",
+   "frq": "Smoothies",
+   "part": "d",
+   "answer": "Consumer preferences, people like smoothies more now",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Smoothies",
+   "part": "d",
+   "answer": "Advertising",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-3",
+   "frq": "Smoothies",
+   "part": "d",
+   "answer": "Tastes changed because the app made smoothies popular",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-4",
+   "frq": "Smoothies",
+   "part": "d",
+   "answer": "Income, because people who work out have more money",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-1",
+   "frq": "Lattes",
+   "part": "a",
+   "answer": "Demand increases because tea and lattes are substitutes, so people switch from tea to lattes",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Lattes",
+   "part": "a",
+   "answer": "Quantity demanded of lattes increases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Lattes",
+   "part": "a",
+   "answer": "Increases, people buy less tea and more lattes",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-4",
+   "frq": "Lattes",
+   "part": "a",
+   "answer": "Demand for lattes decreases because tea is more expensive",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Lattes",
+   "part": "b",
+   "answer": "Demand increases. Muffins and lattes are complements so people buy more of both",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Lattes",
+   "part": "b",
+   "answer": "Decreases because people will buy muffins instead of lattes",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Lattes",
+   "part": "b",
+   "answer": "It increases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Lattes",
+   "part": "c",
+   "answer": "Demand decreases because lattes are a normal good",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Lattes",
+   "part": "c",
+   "answer": "Decreases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Lattes",
+   "part": "c",
+   "answer": "Demand increases because lattes become cheaper for them",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Lattes",
+   "part": "c",
+   "answer": "Decreases because students have less money to spend on lattes",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Lattes",
+   "part": "d",
+   "answer": "Inferior good",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Lattes",
+   "part": "d",
+   "answer": "Normal good",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Lattes",
+   "part": "d",
+   "answer": "Substitute good",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-1",
+   "frq": "Lattes",
+   "part": "e",
+   "answer": "Demand increases now because students want to buy before the price goes up",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Lattes",
+   "part": "e",
+   "answer": "Demand decreases because lattes will cost more",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-3",
+   "frq": "Lattes",
+   "part": "e",
+   "answer": "Quantity demanded increases this month",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2f-1",
+   "frq": "Lattes",
+   "part": "f",
+   "answer": "Demand increases because there are more buyers",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2f-2",
+   "frq": "Lattes",
+   "part": "f",
+   "answer": "Increases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2f-3",
+   "frq": "Lattes",
+   "part": "f",
+   "answer": "The demand curve shifts right because the population increased",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2f-4",
+   "frq": "Lattes",
+   "part": "f",
+   "answer": "Quantity demanded increases because there are more students",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-1",
+   "frq": "E-bikes",
+   "part": "a",
+   "answer": "Demand increased. At $1,000 it went from 800 to 1,100",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "E-bikes",
+   "part": "a",
+   "answer": "Increased because people want more e-bikes",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-3",
+   "frq": "E-bikes",
+   "part": "a",
+   "answer": "Increased, quantity demanded is 300 higher at every price",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-4",
+   "frq": "E-bikes",
+   "part": "a",
+   "answer": "Decreased, because at $500 people only bought 1,200 before",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "E-bikes",
+   "part": "b",
+   "answer": "1,200 - 800 = 400, increases by 400",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "E-bikes",
+   "part": "b",
+   "answer": "400",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-3",
+   "frq": "E-bikes",
+   "part": "b",
+   "answer": "1,500 - 1,100 = 400, increases by 400",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-4",
+   "frq": "E-bikes",
+   "part": "b",
+   "answer": "It rises from 800 to 1,200",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "E-bikes",
+   "part": "c",
+   "answer": "Change in quantity demanded because the price of e-bikes changed, so it's a movement along the demand curve",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "E-bikes",
+   "part": "c",
+   "answer": "Change in demand because people buy more when it is cheaper",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-3",
+   "frq": "E-bikes",
+   "part": "c",
+   "answer": "Quantity demanded",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-4",
+   "frq": "E-bikes",
+   "part": "c",
+   "answer": "Change in quantity demanded. Demand only shifts when something other than the price changes",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-1",
+   "frq": "E-bikes",
+   "part": "d",
+   "answer": "Fell, because helmets and e-bikes are complements so cheaper helmets increase demand for e-bikes",
+   "earlier_answers": {
+    "a": "Demand increased. At $1,000 it went from 800 to 1,100"
+   },
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "E-bikes",
+   "part": "d",
+   "answer": "Rose, people buy e-bikes instead of helmets",
+   "earlier_answers": {
+    "a": "Demand increased. At $1,000 it went from 800 to 1,100"
+   },
+   "earned": false
+  },
+  {
+   "id": "3d-3",
+   "frq": "E-bikes",
+   "part": "d",
+   "answer": "Fell",
+   "earlier_answers": {
+    "a": "Demand increased. At $1,000 it went from 800 to 1,100"
+   },
+   "earned": false
+  },
+  {
+   "id": "3d-4",
+   "frq": "E-bikes",
+   "part": "d",
+   "answer": "Rose, since they are complements, pricier helmets mean less demand for e-bikes",
+   "earlier_answers": {
+    "a": "Decreased, because at $500 people only bought 1,200 before"
+   },
+   "earned": true
+  },
+  {
+   "id": "3e-1",
+   "frq": "E-bikes",
+   "part": "e",
+   "answer": "Normal good, because demand rose when income rose",
+   "earlier_answers": {
+    "a": "Demand increased. At $1,000 it went from 800 to 1,100"
+   },
+   "earned": true
+  },
+  {
+   "id": "3e-2",
+   "frq": "E-bikes",
+   "part": "e",
+   "answer": "Inferior good",
+   "earlier_answers": {
+    "a": "Demand increased. At $1,000 it went from 800 to 1,100"
+   },
+   "earned": false
+  },
+  {
+   "id": "3e-3",
+   "frq": "E-bikes",
+   "part": "e",
+   "answer": "Normal good",
+   "earlier_answers": {
+    "a": "Demand increased. At $1,000 it went from 800 to 1,100"
+   },
+   "earned": false
+  },
+  {
+   "id": "3e-4",
+   "frq": "E-bikes",
+   "part": "e",
+   "answer": "Inferior good, because demand fell when incomes rose",
+   "earlier_answers": {
+    "a": "Decreased, because at $500 people only bought 1,200 before"
+   },
+   "earned": true
+  }
+ ]
+}

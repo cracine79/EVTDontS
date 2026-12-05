@@ -24,7 +24,8 @@
 // A graph part's check (frq_part.check), one of:
 //   {"type": "labels", "axes": {"x": "Quantity", "y": "Price"}, "curves": {"D": "Demand", "S": "Supply"},
 //    "point": "E0", "price": "P_E", "qty": "Q_E"}
-//   {"type": "shift", "curve": "T", "by": 3, "label": "Supply + Tax", "msgs": {...}}
+//   {"type": "shift", "curve": "T", "by": 3, "label": "Supply + Tax", "msgs": {...}}   // no "by": any amount
+//   (labels: "where" names a point that isn't an equilibrium, e.g. "on D_1 at the $6 price")
 //   {"type": "point", "point": "E1", "price": "P_consumer", "qty": "Q_T", "where": "..."}
 //   {"type": "shade", "shade": "rev", "polygon": [["0", "PP.p"], ["E1.q", "PP.p"], ...], "where": "..."}
 
@@ -174,7 +175,7 @@ export function gradeGraphPart(setup, st, check) {
         if (d[name]) return null
         // name the shifted curve the student still has to draw, when that's what's missing
         const missing = Object.entries(setup.derived || {}).find(([n, spec]) => spec.shiftOf && !d[n])
-        if (missing) return `Draw ${esc(missing[1].label)} first. This part is scored from the curve you draw.`
+        if (missing) return `Draw ${subHtml(missing[1].label)} first. This part is scored from the curve you draw.`
         return 'Finish the earlier parts of the graph first. This part is scored from your own graph.'
     }
     if (check.type === 'labels') {
@@ -185,37 +186,38 @@ export function gradeGraphPart(setup, st, check) {
             const c = st.curves.find((x) => x.base === id)
             const other = Object.entries(check.curves).find(([oid, w]) => oid !== id && w === c?.label)
             const slope = setup.curves.find((x) => x.id === id).b < 0 ? 'downward-sloping' : 'upward-sloping'
-            if (c?.label !== want) miss.push(other ? `the ${slope} curve is ${esc(want)}, not ${esc(c.label)}` : `label the ${slope} curve ${esc(want)}`)
+            if (c?.label !== want) miss.push(other ? `the ${slope} curve is ${subHtml(want)}, not ${subHtml(c.label)}` : `label the ${slope} curve ${subHtml(want)}`)
         }
         if (check.point) {
             const pt = d[check.point]
-            if (!pt || !has(st, pt)) miss.push('mark the point where the curves cross')
+            const what = check.where ? 'that' : 'the equilibrium'
+            if (!pt || !has(st, pt)) miss.push(check.where ? `mark the point ${esc(check.where)}` : 'mark the point where the curves cross')
             else {
-                if (check.price && st.priceLabels[key(pt.p)] !== check.price) miss.push(`label the equilibrium price ${subHtml(check.price)}`)
-                if (check.qty && st.qtyLabels[key(pt.q)] !== check.qty) miss.push(`label the equilibrium quantity ${subHtml(check.qty)}`)
+                if (check.price && st.priceLabels[key(pt.p)] !== check.price) miss.push(`label ${what} price ${subHtml(check.price)}`)
+                if (check.qty && st.qtyLabels[key(pt.q)] !== check.qty) miss.push(`label ${what} quantity ${subHtml(check.qty)}`)
             }
         }
-        return { earned: !miss.length, feedback: miss.length ? `To earn this point: ${miss.join('; ')}.` : 'Axes, curves, and equilibrium are all labeled correctly.' }
+        return { earned: !miss.length, feedback: miss.length ? `To earn this point: ${miss.join('; ')}.` : `Axes, curves, and ${check.where ? 'the point' : 'equilibrium'} are all labeled correctly.` }
     }
     if (check.type === 'shift') {
         const spec = setup.derived[check.curve], base = spec.shiftOf
         const baseCurve = st.curves.find((c) => c.base === base)
-        const baseName = check.baseName || base
+        const baseName = subHtml(check.baseName || base)
         const copies = st.curves.filter((c) => c.of === base)
         const t = d[check.curve]
         const msgs = check.msgs || {}
         if (!copies.length) {
             const wrongCurve = st.curves.some((c) => c.of && c.of !== base)
-            return { earned: false, feedback: wrongCurve ? (msgs.wrongCurve || `You shifted the wrong curve. Shift ${esc(baseName)}.`) : `Use "Shift a curve" and drag ${esc(baseName)} to draw the new curve.` }
+            return { earned: false, feedback: wrongCurve ? (msgs.wrongCurve || `You shifted the wrong curve. Shift ${baseName}.`) : `Use "Shift a curve" and drag ${baseName} to draw the new curve.` }
         }
-        if (!t) return { earned: false, feedback: msgs.wrongDir || `You shifted ${esc(baseName)} the wrong way.` }
-        if (!near(Math.abs(t.shift), check.by)) {
+        if (!t) return { earned: false, feedback: msgs.wrongDir || `You shifted ${baseName} the wrong way.` }
+        if (check.by != null && !near(Math.abs(t.shift), check.by)) {
             const amt = (n) => `${setup.y.prefix ?? '$'}${fmt(n)}`
             return { earned: false, feedback: `Your new curve is ${amt(Math.abs(t.shift))} ${spec.dir === 'down' ? 'below' : 'above'} ${esc(baseName)}. It should be exactly ${amt(check.by)} ${spec.dir === 'down' ? 'below' : 'above'} at every quantity. Later parts are still scored from your curve.` }
         }
-        if (check.label && t.curve.label !== check.label) return { earned: false, feedback: `The shift is right. Label the new curve ${esc(check.label)}.` }
+        if (check.label && t.curve.label !== check.label) return { earned: false, feedback: `The shift is right. Label the new curve ${subHtml(check.label)}.` }
         void baseCurve
-        return { earned: true, feedback: msgs.ok || `Shifted by exactly the right amount and labeled ${esc(check.label)}.` }
+        return { earned: true, feedback: msgs.ok || `${check.by != null ? 'Shifted by exactly the right amount' : 'Shifted the right way'} and labeled ${subHtml(check.label)}.` }
     }
     if (check.type === 'point') {
         const n = needs(check.point); if (n) return { earned: false, feedback: n }
