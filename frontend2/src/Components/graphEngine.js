@@ -261,10 +261,10 @@ export function describeGraph(setup, st) {
         const k = r2(c.a - base.a)
         lines.push(`${name(c)}: drawn ${k > 0 ? 'up' : 'down'} $${fmt(Math.abs(k))} from ${name(base)}.`)
     }
-    for (const [n, spec] of Object.entries(setup.derived || {})) {
-        if (spec.shiftOf || !d[n] || !spec.desc) continue
-        lines.push(`${spec.desc}: quantity ${fmt(d[n].q)}, price $${fmt(d[n].p)}.`)
-    }
+    const ref = Object.entries(setup.derived || {}).filter(([n, spec]) => !spec.shiftOf && d[n] && spec.desc)
+    if (ref.length) lines.push('Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):')
+    for (const [n, spec] of ref) lines.push(`${spec.desc}: quantity ${fmt(d[n].q)}, price $${fmt(d[n].p)}.`)
+    if (st.points.length) lines.push('Points the student marked, with the axis labels the student placed at those values:')
     for (const pt of st.points) {
         const lp = st.priceLabels[key(pt.p)], lq = st.qtyLabels[key(pt.q)]
         lines.push(`Marked point at quantity ${fmt(pt.q)}, price $${fmt(pt.p)}${lp || lq ? ` (labeled ${[lp, lq].filter(Boolean).map(labelText).join(', ')})` : ''}.`)

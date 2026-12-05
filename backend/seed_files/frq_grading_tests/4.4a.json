@@ -1,0 +1,419 @@
+{
+ "chapter": "4.4a Price Floors - Minimum Wage",
+ "source": "Owner scored in the \"4.4a FRQ Grading Test — Price Floors / Minimum Wage\" doc (2026-12-04), blind. Owner confirmed 2d-1/2d-2 Earned and 2d-3 Not earned (misclick), and kept the rubric on 2e (2e-2, 2e-5 Not earned).",
+ "items": [
+  {
+   "id": "1d-1",
+   "frq": "Lifeguards",
+   "part": "d",
+   "answer": "60 − 20 = 40",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 40, price $14.\nDemand at the $18 minimum wage (quantity of labor demanded): quantity 20, price $18.\nSupply at the $18 minimum wage (quantity of labor supplied): quantity 60, price $18.\nSupply at the quantity demanded (lowest wage the last worker hired would accept): quantity 20, price $10.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 40, price $14 (labeled WE, QE).\nMarked point at quantity 20, price $18 (labeled Wmin, QD).\nMarked point at quantity 60, price $18 (labeled Wmin, QS).\nMarked point at quantity 20, price $10 (labeled QD)."
+  },
+  {
+   "id": "1d-2",
+   "frq": "Lifeguards",
+   "part": "d",
+   "answer": "40 lifeguards",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 40, price $14.\nDemand at the $18 minimum wage (quantity of labor demanded): quantity 20, price $18.\nSupply at the $18 minimum wage (quantity of labor supplied): quantity 60, price $18.\nSupply at the quantity demanded (lowest wage the last worker hired would accept): quantity 20, price $10.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 40, price $14 (labeled WE, QE).\nMarked point at quantity 20, price $18 (labeled Wmin, QD).\nMarked point at quantity 60, price $18 (labeled Wmin, QS).\nMarked point at quantity 20, price $10 (labeled QD)."
+  },
+  {
+   "id": "1d-3",
+   "frq": "Lifeguards",
+   "part": "d",
+   "answer": "60 − 40 = 20",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 40, price $14.\nDemand at the $18 minimum wage (quantity of labor demanded): quantity 20, price $18.\nSupply at the $18 minimum wage (quantity of labor supplied): quantity 60, price $18.\nSupply at the quantity demanded (lowest wage the last worker hired would accept): quantity 20, price $10.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 40, price $14 (labeled WE, QE).\nMarked point at quantity 20, price $18 (labeled Wmin, QD).\nMarked point at quantity 60, price $18 (labeled Wmin, QS).\nMarked point at quantity 20, price $10 (labeled QD)."
+  },
+  {
+   "id": "1d-4",
+   "frq": "Lifeguards",
+   "part": "d",
+   "answer": "Qs − Qd = 60 − 20 = 40 lifeguards unemployed",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 40, price $14.\nDemand at the $18 minimum wage (quantity of labor demanded): quantity 20, price $18.\nSupply at the $18 minimum wage (quantity of labor supplied): quantity 60, price $18.\nSupply at the quantity demanded (lowest wage the last worker hired would accept): quantity 20, price $10.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 40, price $14 (labeled WE, QE).\nMarked point at quantity 20, price $18 (labeled Wmin, QD).\nMarked point at quantity 60, price $18 (labeled Wmin, QS).\nMarked point at quantity 20, price $10 (labeled QD)."
+  },
+  {
+   "id": "1d-5",
+   "frq": "Lifeguards",
+   "part": "d",
+   "answer": "Q_S − Q_D = 60 − 40 = 20",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 40, price $14.\nDemand at the $18 minimum wage (quantity of labor demanded): quantity 20, price $18.\nSupply at the $18 minimum wage (quantity of labor supplied): quantity 60, price $18.\nSupply at the quantity demanded (lowest wage the last worker hired would accept): quantity 20, price $10.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 40, price $14 (labeled WE, QD).\nMarked point at quantity 20, price $18 (labeled Wmin).\nMarked point at quantity 60, price $18 (labeled Wmin, QS).\nMarked point at quantity 20, price $10."
+  },
+  {
+   "id": "2a-1",
+   "frq": "Warehouse workers",
+   "part": "a",
+   "answer": "1,300 − 400 = 900",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Warehouse workers",
+   "part": "a",
+   "answer": "900 workers",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Warehouse workers",
+   "part": "a",
+   "answer": "1,300 − 1,000 = 300",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-4",
+   "frq": "Warehouse workers",
+   "part": "a",
+   "answer": "Qs − Qd = 1300 − 400 = 900 unemployed",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-1",
+   "frq": "Warehouse workers",
+   "part": "b",
+   "answer": "½ × 2 × 400 = $400",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Warehouse workers",
+   "part": "b",
+   "answer": ".5(16 − 14)(400) = 400",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-3",
+   "frq": "Warehouse workers",
+   "part": "b",
+   "answer": "½ × 2 × 1,300 = $1,300",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Warehouse workers",
+   "part": "b",
+   "answer": "½ × 5 × 1,000 = $2,500",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Warehouse workers",
+   "part": "c",
+   "answer": "Before: ½ × 10 × 1,000 = 5,000. After: 9 × 400 + ½ × 4 × 400 = 4,400. 4,400 − 5,000 = −600",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Warehouse workers",
+   "part": "c",
+   "answer": "PS before = 5,000 and PS after = 3,600 + 800 = 4,400, so PS decreases by $600",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-3",
+   "frq": "Warehouse workers",
+   "part": "c",
+   "answer": "½ × 13 × 1,300 = 8,450, so PS rises by 3,450",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Warehouse workers",
+   "part": "c",
+   "answer": "9 × 400 + ½ × 4 × 400 = $4,400",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-5",
+   "frq": "Warehouse workers",
+   "part": "c",
+   "answer": "5,000 − 4,400 = 600",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-6",
+   "frq": "Warehouse workers",
+   "part": "c",
+   "answer": "Workers who keep jobs gain 3 × 400 = 1,200. Workers who lose jobs lose ½ × 6 × 600 = 1,800. 1,200 − 1,800 = −600, so PS falls by $600",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-1",
+   "frq": "Warehouse workers",
+   "part": "d",
+   "answer": "½ × 9 × 600 = $2,700",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Warehouse workers",
+   "part": "d",
+   "answer": "Social surplus before 2,500 + 5,000 = 7,500, after 400 + 4,400 = 4,800. 7,500 − 4,800 = 2,700",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-3",
+   "frq": "Warehouse workers",
+   "part": "d",
+   "answer": "½ × 3 × 600 = $900",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-4",
+   "frq": "Warehouse workers",
+   "part": "d",
+   "answer": "9 × 600 = 5,400",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-1",
+   "frq": "Warehouse workers",
+   "part": "e",
+   "answer": "$11 and 1,000 workers. The $10 minimum wage is below the equilibrium wage, so it isn't binding.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Warehouse workers",
+   "part": "e",
+   "answer": "$11 and 1,000 workers",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-3",
+   "frq": "Warehouse workers",
+   "part": "e",
+   "answer": "$10 per hour, and firms hire more workers.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-4",
+   "frq": "Warehouse workers",
+   "part": "e",
+   "answer": "The wage stays $11 and 1,000 are hired, because a minimum wage below equilibrium has no effect.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-5",
+   "frq": "Warehouse workers",
+   "part": "e",
+   "answer": "$11, because $10 is below equilibrium so it has no effect.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-1",
+   "frq": "Grocery cashiers",
+   "part": "a",
+   "answer": "Surplus. At the higher wage more people want to work but stores hire fewer, so QS > QD.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Grocery cashiers",
+   "part": "a",
+   "answer": "Surplus, because the wage is higher.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-3",
+   "frq": "Grocery cashiers",
+   "part": "a",
+   "answer": "Surplus of labor: quantity supplied is greater than quantity demanded.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-4",
+   "frq": "Grocery cashiers",
+   "part": "a",
+   "answer": "Shortage, because stores can't afford to hire as many cashiers.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "Grocery cashiers",
+   "part": "b",
+   "answer": "Cashiers who keep their jobs earn more. Cashiers who can't find a job are worse off.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Grocery cashiers",
+   "part": "b",
+   "answer": "Cashiers are better off because they earn more.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-3",
+   "frq": "Grocery cashiers",
+   "part": "b",
+   "answer": "Better off: cashiers with jobs. Worse off: cashiers who lose their jobs.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-4",
+   "frq": "Grocery cashiers",
+   "part": "b",
+   "answer": "Better off: cashiers. Worse off: grocery stores.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Grocery cashiers",
+   "part": "c",
+   "answer": "Worse off, because they have to pay a higher wage.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Grocery cashiers",
+   "part": "c",
+   "answer": "Worse off.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-3",
+   "frq": "Grocery cashiers",
+   "part": "c",
+   "answer": "Better off, because more people want to work for them.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-4",
+   "frq": "Grocery cashiers",
+   "part": "c",
+   "answer": "Worse off. They hire fewer cashiers.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-1",
+   "frq": "Grocery cashiers",
+   "part": "d",
+   "answer": "No. Cashiers with jobs gain from the higher wage, but some lose their jobs, so it depends on which is bigger.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Grocery cashiers",
+   "part": "d",
+   "answer": "Yes, because cashiers are paid a higher wage.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-3",
+   "frq": "Grocery cashiers",
+   "part": "d",
+   "answer": "No, because some cashiers become unemployed.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3e-1",
+   "frq": "Grocery cashiers",
+   "part": "e",
+   "answer": "MB > MC at the quantity hired, so it is not allocatively efficient.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3e-2",
+   "frq": "Grocery cashiers",
+   "part": "e",
+   "answer": "It is not efficient because there is unemployment.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3e-3",
+   "frq": "Grocery cashiers",
+   "part": "e",
+   "answer": "Not efficient. There is an underallocation of resources because too few cashiers are hired.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3e-4",
+   "frq": "Grocery cashiers",
+   "part": "e",
+   "answer": "MC > MB, so too many workers are hired and it is not efficient.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3f-1",
+   "frq": "Grocery cashiers",
+   "part": "f",
+   "answer": "Unemployed cashiers would take less than the minimum wage, so stores pay them in cash under the table.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3f-2",
+   "frq": "Grocery cashiers",
+   "part": "f",
+   "answer": "Because the minimum wage is a law.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3f-3",
+   "frq": "Grocery cashiers",
+   "part": "f",
+   "answer": "Stores want to pay less than the minimum wage, so they hire workers off the books.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3f-4",
+   "frq": "Grocery cashiers",
+   "part": "f",
+   "answer": "Because there is a surplus of workers.",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}
