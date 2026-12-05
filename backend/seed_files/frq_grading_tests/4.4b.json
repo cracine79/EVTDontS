@@ -1,0 +1,503 @@
+{
+ "chapter": "4.4b Agricultural Price Floors",
+ "source": "Owner scored in the \"4.4b FRQ Grading Test — Agricultural Price Floors\" doc (2026-12-04), blind. Owner confirmed 3e-3 and 3f-4 Earned (misclicks), and chose no consistency point for government spending: a wrong surplus carried forward (1e-5, 2b-4) does not earn.",
+ "items": [
+  {
+   "id": "1d-1",
+   "frq": "Peanuts",
+   "part": "d",
+   "answer": "100 − 40 = 60 tons",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled PF, QD).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "1d-2",
+   "frq": "Peanuts",
+   "part": "d",
+   "answer": "60",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled PF, QD).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "1d-3",
+   "frq": "Peanuts",
+   "part": "d",
+   "answer": "100 − 70 = 30",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled PF, QD).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "1d-4",
+   "frq": "Peanuts",
+   "part": "d",
+   "answer": "Q_S − Q_D = 100 − 70 = 30 tons",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QD).\nMarked point at quantity 40, price $12 (labeled PF).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "1d-5",
+   "frq": "Peanuts",
+   "part": "d",
+   "answer": "Surplus = Qs − Qd = 100 − 40 = 60, so there is a surplus of 60 tons of peanuts",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled PF, QD).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "1e-1",
+   "frq": "Peanuts",
+   "part": "e",
+   "answer": "60 × 12 = $720",
+   "earlier_answers": {
+    "d": "100 − 40 = 60"
+   },
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled PF, QD).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "1e-2",
+   "frq": "Peanuts",
+   "part": "e",
+   "answer": "$720",
+   "earlier_answers": {
+    "d": "100 − 40 = 60"
+   },
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled PF, QD).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "1e-3",
+   "frq": "Peanuts",
+   "part": "e",
+   "answer": "60 × (12 − 9) = $180",
+   "earlier_answers": {
+    "d": "100 − 40 = 60"
+   },
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled PF, QD).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "1e-4",
+   "frq": "Peanuts",
+   "part": "e",
+   "answer": "100 × 12 = $1,200",
+   "earlier_answers": {
+    "d": "100 − 40 = 60"
+   },
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled PF, QD).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "1e-5",
+   "frq": "Peanuts",
+   "part": "e",
+   "answer": "30 × $12 = $360",
+   "earlier_answers": {
+    "d": "100 − 70 = 30"
+   },
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled PF, QD).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "1e-6",
+   "frq": "Peanuts",
+   "part": "e",
+   "answer": "60 x 12 = 620",
+   "earlier_answers": {
+    "d": "100 − 40 = 60"
+   },
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 70, price $9.\nDemand at the $12 price floor: quantity 40, price $12.\nSupply at the $12 price floor: quantity 100, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 70, price $9 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled PF, QD).\nMarked point at quantity 100, price $12 (labeled PF, QS)."
+  },
+  {
+   "id": "2a-1",
+   "frq": "Rice",
+   "part": "a",
+   "answer": "1,000 − 400 = 600 tons",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Rice",
+   "part": "a",
+   "answer": "1000 − 800 = 200",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Rice",
+   "part": "a",
+   "answer": "600 tons",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-4",
+   "frq": "Rice",
+   "part": "a",
+   "answer": "QS − QD = 1000 − 400 = 600 tons of rice",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-1",
+   "frq": "Rice",
+   "part": "b",
+   "answer": "600 × $26 = $15,600",
+   "earlier_answers": {
+    "a": "1,000 − 400 = 600"
+   },
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Rice",
+   "part": "b",
+   "answer": "1,000 × 26 = 26,000",
+   "earlier_answers": {
+    "a": "1,000 − 400 = 600"
+   },
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Rice",
+   "part": "b",
+   "answer": "600 × (26 − 22) = $2,400",
+   "earlier_answers": {
+    "a": "1,000 − 400 = 600"
+   },
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Rice",
+   "part": "b",
+   "answer": "200 × 26 = $5,200",
+   "earlier_answers": {
+    "a": "1000 − 800 = 200"
+   },
+   "earned": false
+  },
+  {
+   "id": "2b-5",
+   "frq": "Rice",
+   "part": "b",
+   "answer": "15600",
+   "earlier_answers": {
+    "a": "1,000 − 400 = 600"
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Rice",
+   "part": "c",
+   "answer": "½ × 4 × 400 = $800",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Rice",
+   "part": "c",
+   "answer": "½ × 8 × 800 = $3,200",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Rice",
+   "part": "c",
+   "answer": "(30 − 26) × 400 = 1,600",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Rice",
+   "part": "c",
+   "answer": "0.5(30−26)(400) = 800",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-1",
+   "frq": "Rice",
+   "part": "d",
+   "answer": "Before: ½ × 16 × 800 = 6,400. After: ½ × 20 × 1,000 = 10,000. It increases by $3,600.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Rice",
+   "part": "d",
+   "answer": "10,000 − 6,400 = 3,600",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Rice",
+   "part": "d",
+   "answer": "PS after = ½ × 20 × 1000 = $10,000",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-4",
+   "frq": "Rice",
+   "part": "d",
+   "answer": "After = (26 − 14) × 400 + ½ × (14 − 6) × 400 = 4,800 + 1,600 = 6,400. 6,400 − 6,400 = 0, so producer surplus stays the same.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-5",
+   "frq": "Rice",
+   "part": "d",
+   "answer": "It increases by $3,600 because farmers get a higher price and sell more.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-1",
+   "frq": "Rice",
+   "part": "e",
+   "answer": "MB = $20, MC = $26. MC > MB so too much rice is produced. Not allocatively efficient.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Rice",
+   "part": "e",
+   "answer": "MB = MC = $26, so it is efficient.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-3",
+   "frq": "Rice",
+   "part": "e",
+   "answer": "MB is $26 and MC is $20. MB > MC so it is not efficient.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-4",
+   "frq": "Rice",
+   "part": "e",
+   "answer": "Not efficient because there's a surplus.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-5",
+   "frq": "Rice",
+   "part": "e",
+   "answer": "MB $20, MC $26, not allocatively efficient, overallocation of resources",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-1",
+   "frq": "Milk",
+   "part": "a",
+   "answer": "Surplus. Qs > Qd because farmers produce more at the higher price and consumers buy less.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Milk",
+   "part": "a",
+   "answer": "Surplus, because the price is above equilibrium.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-3",
+   "frq": "Milk",
+   "part": "a",
+   "answer": "Shortage because consumers want more milk than farmers make.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-4",
+   "frq": "Milk",
+   "part": "a",
+   "answer": "There will be a surplus since quantity supplied is greater than quantity demanded.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-1",
+   "frq": "Milk",
+   "part": "b",
+   "answer": "If they sold it here it would increase supply in the market again and push the price below the floor.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Milk",
+   "part": "b",
+   "answer": "Because they store it, export it, or destroy it.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-3",
+   "frq": "Milk",
+   "part": "b",
+   "answer": "That would bring back the surplus they're trying to get rid of.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-4",
+   "frq": "Milk",
+   "part": "b",
+   "answer": "Because consumers don't want to buy it.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Milk",
+   "part": "c",
+   "answer": "Worse off, they have to pay a higher price.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Milk",
+   "part": "c",
+   "answer": "Worse off.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-3",
+   "frq": "Milk",
+   "part": "c",
+   "answer": "Worse off because consumer surplus decreases.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-4",
+   "frq": "Milk",
+   "part": "c",
+   "answer": "Better off because the government buys the extra milk.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-1",
+   "frq": "Milk",
+   "part": "d",
+   "answer": "Better off, they get a higher price and the government buys what doesn't sell.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Milk",
+   "part": "d",
+   "answer": "Worse off because there's a surplus and they can't sell their milk.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-3",
+   "frq": "Milk",
+   "part": "d",
+   "answer": "Better off because producer surplus increases.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-4",
+   "frq": "Milk",
+   "part": "d",
+   "answer": "Better off.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3e-1",
+   "frq": "Milk",
+   "part": "e",
+   "answer": "Because the government has to pay to buy the surplus, and that cost is bigger than the gain in CS and PS.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3e-2",
+   "frq": "Milk",
+   "part": "e",
+   "answer": "Because consumers are worse off and buy less.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3e-3",
+   "frq": "Milk",
+   "part": "e",
+   "answer": "The government spending is a cost to society that has to be subtracted.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3e-4",
+   "frq": "Milk",
+   "part": "e",
+   "answer": "Because there is a surplus that goes to waste.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3f-1",
+   "frq": "Milk",
+   "part": "f",
+   "answer": "MC > MB so too much milk is produced.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3f-2",
+   "frq": "Milk",
+   "part": "f",
+   "answer": "Too much milk is produced.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3f-3",
+   "frq": "Milk",
+   "part": "f",
+   "answer": "Too little because consumers buy less.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3f-4",
+   "frq": "Milk",
+   "part": "f",
+   "answer": "Overallocation of resources since marginal cost is greater than marginal benefit.",
+   "earlier_answers": {},
+   "earned": true
+  }
+ ]
+}
