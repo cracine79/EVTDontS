@@ -1,0 +1,344 @@
+{
+ "chapter": "2.1 Demand Introduced",
+ "source": "Made-up answers scored blind by the site owner on 2026-12-05 (2.1 FRQ Grading Test Answers doc). Owner then changed 1b-4 to Earned (consistency point for carrying forward the averaging method from (a)), 1b-2 to Earned (\"falls from 9 to 5\" is enough) and 2e-4 to Not earned (work needed for both values), so the doc differs from this key there. Rubrics for 1(b), 2(a), 2(c) and 2(e) were updated to match.",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Bubble tea",
+   "part": "a",
+   "answer": "4 + 5 = 9 cups",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Bubble tea",
+   "part": "a",
+   "answer": "9",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-3",
+   "frq": "Bubble tea",
+   "part": "a",
+   "answer": "(4 + 5) / 2 = 4.5 cups",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-4",
+   "frq": "Bubble tea",
+   "part": "a",
+   "answer": "Jun buys 4 and Lia buys 5 so the market buys 9 cups",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-1",
+   "frq": "Bubble tea",
+   "part": "b",
+   "answer": "At $6 it's 2 + 3 = 5. 9 - 5 = 4 so it decreases by 4 cups",
+   "earlier_answers": {
+    "a": "4 + 5 = 9 cups"
+   },
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Bubble tea",
+   "part": "b",
+   "answer": "It falls from 9 to 5",
+   "earlier_answers": {
+    "a": "4 + 5 = 9 cups"
+   },
+   "earned": true
+  },
+  {
+   "id": "1b-3",
+   "frq": "Bubble tea",
+   "part": "b",
+   "answer": "4 - 2 = 2, it falls by 2 cups",
+   "earlier_answers": {
+    "a": "4 + 5 = 9 cups"
+   },
+   "earned": false
+  },
+  {
+   "id": "1b-4",
+   "frq": "Bubble tea",
+   "part": "b",
+   "answer": "(2 + 3) / 2 = 2.5. 4.5 - 2.5 = 2, so it falls by 2",
+   "earlier_answers": {
+    "a": "(4 + 5) / 2 = 4.5 cups"
+   },
+   "earned": true
+  },
+  {
+   "id": "1b-5",
+   "frq": "Bubble tea",
+   "part": "b",
+   "answer": "4",
+   "earlier_answers": {
+    "a": "4 + 5 = 9 cups"
+   },
+   "earned": false
+  },
+  {
+   "id": "1c-1",
+   "frq": "Bubble tea",
+   "part": "c",
+   "answer": "Yes. When the price goes from $2 to $8 she goes from 8 cups to 1 cup",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Bubble tea",
+   "part": "c",
+   "answer": "Yes because she buys less as the price goes up",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-3",
+   "frq": "Bubble tea",
+   "part": "c",
+   "answer": "No, because she still buys 1 cup even at $8",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-4",
+   "frq": "Bubble tea",
+   "part": "c",
+   "answer": "Yes, price and quantity demanded are inversely related. At $4 she buys 5 and at $6 she buys 3",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-1",
+   "frq": "Bubble tea",
+   "part": "d",
+   "answer": "Demand didn't change, the whole schedule is still the same. Quantity demanded is what fell, from 9 to 5",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Bubble tea",
+   "part": "d",
+   "answer": "Demand didn't fall, the price rose",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-3",
+   "frq": "Bubble tea",
+   "part": "d",
+   "answer": "It was a decrease in quantity demanded, not a decrease in demand",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-4",
+   "frq": "Bubble tea",
+   "part": "d",
+   "answer": "Quantity demanded is the whole table and demand is the amount at one price, so it was demand that fell",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-1",
+   "frq": "Bananas and apples",
+   "part": "a",
+   "answer": "He buys more bananas",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Bananas and apples",
+   "part": "a",
+   "answer": "Quantity demanded of bananas increases",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-3",
+   "frq": "Bananas and apples",
+   "part": "a",
+   "answer": "Demand for bananas increases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-4",
+   "frq": "Bananas and apples",
+   "part": "a",
+   "answer": "He buys fewer apples",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Bananas and apples",
+   "part": "b",
+   "answer": "30/2 = 15 before, 30/1 = 30 after",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Bananas and apples",
+   "part": "b",
+   "answer": "15 pounds before and 30 pounds after",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Bananas and apples",
+   "part": "b",
+   "answer": "30 / 2 = 15 pounds",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Bananas and apples",
+   "part": "b",
+   "answer": "$30 ÷ $2 = 15 lbs and $30 ÷ $1 = 30 lbs, so he can buy 15 more",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-1",
+   "frq": "Bananas and apples",
+   "part": "c",
+   "answer": "His real income went up because his $30 can buy more now",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Bananas and apples",
+   "part": "c",
+   "answer": "It stayed the same, he still makes $30",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Bananas and apples",
+   "part": "c",
+   "answer": "His purchasing power increased",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-4",
+   "frq": "Bananas and apples",
+   "part": "c",
+   "answer": "Real income increased because he is earning more money",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Bananas and apples",
+   "part": "d",
+   "answer": "Income effect",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Bananas and apples",
+   "part": "d",
+   "answer": "The substitution effect",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Bananas and apples",
+   "part": "d",
+   "answer": "The law of demand",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-1",
+   "frq": "Bananas and apples",
+   "part": "e",
+   "answer": "Before: 2/2 = 1 lb of apples. After: 1/2 = 0.5 lb of apples",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Bananas and apples",
+   "part": "e",
+   "answer": "Before 1 lb of apples, after 2 lb of apples",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-3",
+   "frq": "Bananas and apples",
+   "part": "e",
+   "answer": "1 and 0.5",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-4",
+   "frq": "Bananas and apples",
+   "part": "e",
+   "answer": "Before it's 1 pound of apples, after it's 1/2 = 0.5 pound of apples",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2f-1",
+   "frq": "Bananas and apples",
+   "part": "f",
+   "answer": "Substitution effect. A pound of bananas now only costs half a pound of apples, so he buys more bananas instead of apples",
+   "earlier_answers": {
+    "e": "Before: 2/2 = 1 lb of apples. After: 1/2 = 0.5 lb of apples"
+   },
+   "earned": true
+  },
+  {
+   "id": "2f-2",
+   "frq": "Bananas and apples",
+   "part": "f",
+   "answer": "Substitution effect because bananas are cheaper",
+   "earlier_answers": {
+    "e": "Before: 2/2 = 1 lb of apples. After: 1/2 = 0.5 lb of apples"
+   },
+   "earned": false
+  },
+  {
+   "id": "2f-3",
+   "frq": "Bananas and apples",
+   "part": "f",
+   "answer": "Income effect, bananas are cheaper than apples now so he switches to bananas",
+   "earlier_answers": {
+    "e": "Before: 2/2 = 1 lb of apples. After: 1/2 = 0.5 lb of apples"
+   },
+   "earned": false
+  },
+  {
+   "id": "2f-4",
+   "frq": "Bananas and apples",
+   "part": "f",
+   "answer": "Substitution effect: bananas are now cheaper relative to apples, so he substitutes bananas for some apples",
+   "earlier_answers": {
+    "e": "Before: 2/2 = 1 lb of apples. After: 1/2 = 0.5 lb of apples"
+   },
+   "earned": true
+  }
+ ]
+}
