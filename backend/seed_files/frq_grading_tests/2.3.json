@@ -1,0 +1,513 @@
+{
+ "chapter": "2.3 Supply and Demand in Equilibrium",
+ "source": "Owner scored blind in the \"2.3 FRQ Grading Test Answers\" doc (2026-12-05); the four scores that differed from the rubric (1d-4, 1e-4, 2e-1, 3c-4) were confirmed as misclicks, so the key matches the rubric.",
+ "items": [
+  {
+   "id": "1d-1",
+   "frq": "Pumpkins",
+   "part": "d",
+   "answer": "Shortage. 90 − 30 = 60",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1d-2",
+   "frq": "Pumpkins",
+   "part": "d",
+   "answer": "Surplus of 60, 90 − 30 = 60",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1d-3",
+   "frq": "Pumpkins",
+   "part": "d",
+   "answer": "Shortage of 60 pumpkins",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1d-4",
+   "frq": "Pumpkins",
+   "part": "d",
+   "answer": "Shortage, 90 − 60 = 30",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1d-5",
+   "frq": "Pumpkins",
+   "part": "d",
+   "answer": "Surplus, QS − QD = 90 − 30 = 60",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QD).\nMarked point at quantity 90, price $5 (labeled P1, QS)."
+  },
+  {
+   "id": "1e-1",
+   "frq": "Pumpkins",
+   "part": "e",
+   "answer": "Price will rise because there is a shortage, people want 90 but only 30 are for sale",
+   "earlier_answers": {
+    "d": "Shortage. 90 − 30 = 60"
+   },
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1e-2",
+   "frq": "Pumpkins",
+   "part": "e",
+   "answer": "It goes up",
+   "earlier_answers": {
+    "d": "Shortage. 90 − 30 = 60"
+   },
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1e-3",
+   "frq": "Pumpkins",
+   "part": "e",
+   "answer": "It falls because sellers have too many pumpkins",
+   "earlier_answers": {
+    "d": "Shortage. 90 − 30 = 60"
+   },
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1e-4",
+   "frq": "Pumpkins",
+   "part": "e",
+   "answer": "Falls, because there's a surplus and sellers have to cut prices to sell them",
+   "earlier_answers": {
+    "d": "Surplus of 60, 90 − 30 = 60"
+   },
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1f-1",
+   "frq": "Pumpkins",
+   "part": "f",
+   "answer": "Quantity demanded falls and quantity supplied rises until they are equal at 60",
+   "earlier_answers": {
+    "d": "Shortage. 90 − 30 = 60",
+    "e": "It rises because there is a shortage"
+   },
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1f-2",
+   "frq": "Pumpkins",
+   "part": "f",
+   "answer": "Demand decreases and supply increases until they meet",
+   "earlier_answers": {
+    "d": "Shortage. 90 − 30 = 60",
+    "e": "It rises because there is a shortage"
+   },
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1f-3",
+   "frq": "Pumpkins",
+   "part": "f",
+   "answer": "QD goes down, QS goes up",
+   "earlier_answers": {
+    "d": "Shortage. 90 − 30 = 60",
+    "e": "It rises because there is a shortage"
+   },
+   "earned": false,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1f-4",
+   "frq": "Pumpkins",
+   "part": "f",
+   "answer": "As the price goes up people buy fewer pumpkins and farmers grow more, until the amount people want matches the amount grown",
+   "earlier_answers": {
+    "d": "Shortage. 90 − 30 = 60",
+    "e": "It rises because there is a shortage"
+   },
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "1f-5",
+   "frq": "Pumpkins",
+   "part": "f",
+   "answer": "QD rises and QS falls until they are equal",
+   "earlier_answers": {
+    "d": "Surplus of 60, 90 − 30 = 60",
+    "e": "Falls, because there's a surplus and sellers have to cut prices to sell them"
+   },
+   "earned": true,
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $8.\nSupply at the $5 price: quantity 30, price $5.\nDemand at the $5 price: quantity 90, price $5.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $8 (labeled PE, QE).\nMarked point at quantity 30, price $5 (labeled P1, QS).\nMarked point at quantity 90, price $5 (labeled P1, QD)."
+  },
+  {
+   "id": "2a-1",
+   "frq": "Strawberries",
+   "part": "a",
+   "answer": "$3 and 500, because QD = QS",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Strawberries",
+   "part": "a",
+   "answer": "$3 and 500",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Strawberries",
+   "part": "a",
+   "answer": "Price $3, quantity 1,000 because 500 + 500",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-4",
+   "frq": "Strawberries",
+   "part": "a",
+   "answer": "Equilibrium is at $3 where quantity demanded and quantity supplied are both 500 pints",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-1",
+   "frq": "Strawberries",
+   "part": "b",
+   "answer": "Shortage, 600 − 300 = 300",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Strawberries",
+   "part": "b",
+   "answer": "Surplus of 300, 600 − 300 = 300",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Strawberries",
+   "part": "b",
+   "answer": "Shortage of 300",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Strawberries",
+   "part": "b",
+   "answer": "Shortage: 600 − 500 = 100",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Strawberries",
+   "part": "c",
+   "answer": "Rises because there is a shortage",
+   "earlier_answers": {
+    "b": "Shortage, 600 − 300 = 300"
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Strawberries",
+   "part": "c",
+   "answer": "Rises",
+   "earlier_answers": {
+    "b": "Shortage, 600 − 300 = 300"
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Strawberries",
+   "part": "c",
+   "answer": "Falls, because $2 is too cheap for sellers",
+   "earlier_answers": {
+    "b": "Shortage, 600 − 300 = 300"
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Strawberries",
+   "part": "c",
+   "answer": "Falls because there is a surplus so sellers lower prices",
+   "earlier_answers": {
+    "b": "Surplus of 300, 600 − 300 = 300"
+   },
+   "earned": true
+  },
+  {
+   "id": "2d-1",
+   "frq": "Strawberries",
+   "part": "d",
+   "answer": "Surplus, 900 − 300 = 600",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Strawberries",
+   "part": "d",
+   "answer": "Shortage, 900 − 300 = 600",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Strawberries",
+   "part": "d",
+   "answer": "Surplus of 600",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-1",
+   "frq": "Strawberries",
+   "part": "e",
+   "answer": "300 pints, buyers only want 300 so the other 600 don't sell",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Strawberries",
+   "part": "e",
+   "answer": "900",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-3",
+   "frq": "Strawberries",
+   "part": "e",
+   "answer": "300",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-4",
+   "frq": "Strawberries",
+   "part": "e",
+   "answer": "600, because that's the surplus",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2f-1",
+   "frq": "Strawberries",
+   "part": "f",
+   "answer": "At $3 QD = QS so there's no surplus anymore",
+   "earlier_answers": {
+    "a": "$3 and 500, because QD = QS"
+   },
+   "earned": true
+  },
+  {
+   "id": "2f-2",
+   "frq": "Strawberries",
+   "part": "f",
+   "answer": "Because $3 is the equilibrium",
+   "earlier_answers": {
+    "a": "$3 and 500, because QD = QS"
+   },
+   "earned": false
+  },
+  {
+   "id": "2f-3",
+   "frq": "Strawberries",
+   "part": "f",
+   "answer": "Once it hits $3 there are no extra strawberries left over, buyers want 500 and sellers sell 500",
+   "earlier_answers": {
+    "a": "$3 and 500, because QD = QS"
+   },
+   "earned": true
+  },
+  {
+   "id": "2f-4",
+   "frq": "Strawberries",
+   "part": "f",
+   "answer": "Because demand equals supply at $3",
+   "earlier_answers": {
+    "a": "$3 and 500, because QD = QS"
+   },
+   "earned": false
+  },
+  {
+   "id": "2f-5",
+   "frq": "Strawberries",
+   "part": "f",
+   "answer": "Sellers don't want to lose money by going lower",
+   "earlier_answers": {
+    "a": "$3 and 500, because QD = QS"
+   },
+   "earned": false
+  },
+  {
+   "id": "3a-1",
+   "frq": "Winter coats",
+   "part": "a",
+   "answer": "The price where quantity demanded equals quantity supplied",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Winter coats",
+   "part": "a",
+   "answer": "Where supply equals demand",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-3",
+   "frq": "Winter coats",
+   "part": "a",
+   "answer": "When the market is balanced",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-4",
+   "frq": "Winter coats",
+   "part": "a",
+   "answer": "When QS = QD",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-1",
+   "frq": "Winter coats",
+   "part": "b",
+   "answer": "Surplus, above",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Winter coats",
+   "part": "b",
+   "answer": "Surplus, below",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-3",
+   "frq": "Winter coats",
+   "part": "b",
+   "answer": "Shortage, above",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-4",
+   "frq": "Winter coats",
+   "part": "b",
+   "answer": "Surplus",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Winter coats",
+   "part": "c",
+   "answer": "Falls, the surplus puts downward pressure on price because the store needs to sell the extra coats",
+   "earlier_answers": {
+    "b": "Surplus, above"
+   },
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Winter coats",
+   "part": "c",
+   "answer": "Falls",
+   "earlier_answers": {
+    "b": "Surplus, above"
+   },
+   "earned": false
+  },
+  {
+   "id": "3c-3",
+   "frq": "Winter coats",
+   "part": "c",
+   "answer": "Rises because everyone needs coats in winter",
+   "earlier_answers": {
+    "b": "Surplus, above"
+   },
+   "earned": false
+  },
+  {
+   "id": "3c-4",
+   "frq": "Winter coats",
+   "part": "c",
+   "answer": "Rises because there's a shortage",
+   "earlier_answers": {
+    "b": "Shortage, below"
+   },
+   "earned": true
+  },
+  {
+   "id": "3d-1",
+   "frq": "Winter coats",
+   "part": "d",
+   "answer": "QD increases and QS decreases until they're equal",
+   "earlier_answers": {
+    "b": "Surplus, above",
+    "c": "Falls because of the surplus"
+   },
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Winter coats",
+   "part": "d",
+   "answer": "Demand increases and supply decreases until equilibrium",
+   "earlier_answers": {
+    "b": "Surplus, above",
+    "c": "Falls because of the surplus"
+   },
+   "earned": false
+  },
+  {
+   "id": "3d-3",
+   "frq": "Winter coats",
+   "part": "d",
+   "answer": "More people buy coats",
+   "earlier_answers": {
+    "b": "Surplus, above",
+    "c": "Falls because of the surplus"
+   },
+   "earned": false
+  },
+  {
+   "id": "3d-4",
+   "frq": "Winter coats",
+   "part": "d",
+   "answer": "Cheaper coats mean customers buy more and the factory sends fewer, until the number bought equals the number sent",
+   "earlier_answers": {
+    "b": "Surplus, above",
+    "c": "Falls because of the surplus"
+   },
+   "earned": true
+  }
+ ]
+}
