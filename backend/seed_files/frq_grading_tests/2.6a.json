@@ -1,0 +1,336 @@
+{
+ "chapter": "2.6a Marginal Utility, Marginal Benefit, and Demand",
+ "source": "Owner scored the \"2.6a FRQ Grading Test Answers\" doc blind (2026-12-06); 1d-2 and 1d-4 were misclicks (key = rubric), and the owner loosened 2(a) so 2a-5 (money vs happiness) earns.",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Lemonade",
+   "part": "a",
+   "answer": "30 + 24 + 16 = 70 utils",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Lemonade",
+   "part": "a",
+   "answer": "70 utils",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-3",
+   "frq": "Lemonade",
+   "part": "a",
+   "answer": "16 utils, because that is the marginal utility of the third glass.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-4",
+   "frq": "Lemonade",
+   "part": "a",
+   "answer": "30+24+16 = 70",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-5",
+   "frq": "Lemonade",
+   "part": "a",
+   "answer": "He gets 30, 24 and 16 from the first three glasses, so 30 + 24 + 16 = 80 utils.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-1",
+   "frq": "Lemonade",
+   "part": "b",
+   "answer": "Yes. Each glass gives him less extra satisfaction than the one before: 30, then 24, then 16, then 8.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Lemonade",
+   "part": "b",
+   "answer": "Yes, because he gets full after a few glasses.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-3",
+   "frq": "Lemonade",
+   "part": "b",
+   "answer": "Yes, the marginal utility goes down as he drinks more glasses.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-4",
+   "frq": "Lemonade",
+   "part": "b",
+   "answer": "Yes, because his total utility goes down.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-5",
+   "frq": "Lemonade",
+   "part": "b",
+   "answer": "No, because his marginal utility goes negative on the 5th glass.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-1",
+   "frq": "Lemonade",
+   "part": "c",
+   "answer": "4 glasses. The first four all add to his happiness, but the fifth has negative marginal utility.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Lemonade",
+   "part": "c",
+   "answer": "5, because the lemonade is free so he should drink all of it.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-3",
+   "frq": "Lemonade",
+   "part": "c",
+   "answer": "4",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-4",
+   "frq": "Lemonade",
+   "part": "c",
+   "answer": "4, because his total utility is highest at 4 glasses: 30 + 24 + 16 + 8 = 78.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1c-5",
+   "frq": "Lemonade",
+   "part": "c",
+   "answer": "1, because the first glass gives him the most utility.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-1",
+   "frq": "Lemonade",
+   "part": "d",
+   "answer": "It falls to 74 utils: 30 + 24 + 16 + 8 - 4 = 74.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Lemonade",
+   "part": "d",
+   "answer": "It goes down by 4 utils.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-3",
+   "frq": "Lemonade",
+   "part": "d",
+   "answer": "His total utility goes down.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-4",
+   "frq": "Lemonade",
+   "part": "d",
+   "answer": "74",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-5",
+   "frq": "Lemonade",
+   "part": "d",
+   "answer": "It goes up to 82 because 78 + 4 = 82.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-1",
+   "frq": "Smoothies",
+   "part": "a",
+   "answer": "They both measure extra satisfaction, but marginal benefit puts a dollar value on it instead of utils.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Smoothies",
+   "part": "a",
+   "answer": "Marginal benefit is the extra benefit from one more unit.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Smoothies",
+   "part": "a",
+   "answer": "Marginal utility is measured in utils and marginal benefit is measured in dollars.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-4",
+   "frq": "Smoothies",
+   "part": "a",
+   "answer": "Marginal benefit is for buying things and marginal utility is for using them.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-5",
+   "frq": "Smoothies",
+   "part": "a",
+   "answer": "Marginal benefit uses money and marginal utility uses happiness.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-1",
+   "frq": "Smoothies",
+   "part": "b",
+   "answer": "3. The third smoothie is worth $4, the same as the price, but the fourth is only worth $2.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Smoothies",
+   "part": "b",
+   "answer": "3",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Smoothies",
+   "part": "b",
+   "answer": "1, because only the first smoothie is worth more than $4.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Smoothies",
+   "part": "b",
+   "answer": "She buys 3 because the price is less than or equal to the marginal benefit of the first three smoothies.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-5",
+   "frq": "Smoothies",
+   "part": "b",
+   "answer": "3 smoothies because she can afford it.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Smoothies",
+   "part": "c",
+   "answer": "4. The fourth is worth $2, the same as the price, but the fifth is only worth $1.",
+   "earlier_answers": {
+    "b": "3. The third smoothie is worth $4, the same as the price, but the fourth is only worth $2."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Smoothies",
+   "part": "c",
+   "answer": "4",
+   "earlier_answers": {
+    "b": "3. The third smoothie is worth $4, the same as the price, but the fourth is only worth $2."
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Smoothies",
+   "part": "c",
+   "answer": "5, because the price is lower so she buys more.",
+   "earlier_answers": {
+    "b": "3. The third smoothie is worth $4, the same as the price, but the fourth is only worth $2."
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Smoothies",
+   "part": "c",
+   "answer": "3. She only buys when the marginal benefit is more than the price, and the 4th is only worth $2, not more than $2.",
+   "earlier_answers": {
+    "b": "2. She only buys when the marginal benefit is more than the price, and only the first two are worth more than $4."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-5",
+   "frq": "Smoothies",
+   "part": "c",
+   "answer": "4, because the price went down so the quantity demanded goes up.",
+   "earlier_answers": {
+    "b": "3. The third smoothie is worth $4, the same as the price, but the fourth is only worth $2."
+   },
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Smoothies",
+   "part": "d",
+   "answer": "Each extra smoothie is worth less to her ($7, $5, $4...), so she'll only pay for another one if the price drops to what it's worth.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Smoothies",
+   "part": "d",
+   "answer": "Because demand slopes downward.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Smoothies",
+   "part": "d",
+   "answer": "Each smoothie is worth less to her than the one before.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-4",
+   "frq": "Smoothies",
+   "part": "d",
+   "answer": "Because of diminishing marginal benefit, the next smoothie gives her less benefit, so the price has to fall to that marginal benefit before she will buy it.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-5",
+   "frq": "Smoothies",
+   "part": "d",
+   "answer": "When the price falls she has more money left over, so she can buy more smoothies.",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}
