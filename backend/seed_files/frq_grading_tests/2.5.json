@@ -1,0 +1,461 @@
+{
+ "chapter": "2.5 Simultaneous Shifts to Supply and Demand",
+ "source": "Owner chose to go with the rubric for the \"2.5 FRQ Grading Test Answers\" doc (2026-12-06) instead of scoring blind, so the key is the rubric call for each answer.",
+ "items": [
+  {
+   "id": "1e-1",
+   "frq": "Salmon",
+   "part": "e",
+   "answer": "Price rises. The study increases demand, which pushes price up, and the disease decreases supply, which also pushes price up.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "D_2: drawn up $4 from D_1.\nS_2: drawn up $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D1 crosses S1: quantity 60, price $12.\nNew equilibrium, where the student's D2 crosses their S2: quantity 70, price $15.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $12 (labeled P1, Q1).\nMarked point at quantity 70, price $15 (labeled P2, Q2)."
+  },
+  {
+   "id": "1e-2",
+   "frq": "Salmon",
+   "part": "e",
+   "answer": "Price goes up because demand increased.",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "D_2: drawn up $4 from D_1.\nS_2: drawn up $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D1 crosses S1: quantity 60, price $12.\nNew equilibrium, where the student's D2 crosses their S2: quantity 70, price $15.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $12 (labeled P1, Q1).\nMarked point at quantity 70, price $15 (labeled P2, Q2)."
+  },
+  {
+   "id": "1e-3",
+   "frq": "Salmon",
+   "part": "e",
+   "answer": "P2 is higher than P1 since both shifts raise the price.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "D_2: drawn up $4 from D_1.\nS_2: drawn up $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D1 crosses S1: quantity 60, price $12.\nNew equilibrium, where the student's D2 crosses their S2: quantity 70, price $15.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $12 (labeled P1, Q1).\nMarked point at quantity 70, price $15 (labeled P2, Q2)."
+  },
+  {
+   "id": "1e-4",
+   "frq": "Salmon",
+   "part": "e",
+   "answer": "Price rises because there is more demand and less supply.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "D_2: drawn up $4 from D_1.\nS_2: drawn up $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D1 crosses S1: quantity 60, price $12.\nNew equilibrium, where the student's D2 crosses their S2: quantity 70, price $15.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $12 (labeled P1, Q1).\nMarked point at quantity 70, price $15 (labeled P2, Q2)."
+  },
+  {
+   "id": "1e-5",
+   "frq": "Salmon",
+   "part": "e",
+   "answer": "I can't be sure. More demand raises the price but more supply lowers it.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "D_2: drawn up $4 from D_1.\nS_2: drawn down $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D1 crosses S1: quantity 60, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $12 (labeled P1, Q1).\nMarked point at quantity 90, price $13 (labeled P2, Q2)."
+  },
+  {
+   "id": "1f-1",
+   "frq": "Salmon",
+   "part": "f",
+   "answer": "No. The demand increase pushes quantity up and the supply decrease pushes it down, so it depends on which shift is bigger.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "D_2: drawn up $4 from D_1.\nS_2: drawn up $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D1 crosses S1: quantity 60, price $12.\nNew equilibrium, where the student's D2 crosses their S2: quantity 70, price $15.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $12 (labeled P1, Q1).\nMarked point at quantity 70, price $15 (labeled P2, Q2)."
+  },
+  {
+   "id": "1f-2",
+   "frq": "Salmon",
+   "part": "f",
+   "answer": "Quantity increases from 60 to 70.",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "D_2: drawn up $4 from D_1.\nS_2: drawn up $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D1 crosses S1: quantity 60, price $12.\nNew equilibrium, where the student's D2 crosses their S2: quantity 70, price $15.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $12 (labeled P1, Q1).\nMarked point at quantity 70, price $15 (labeled P2, Q2)."
+  },
+  {
+   "id": "1f-3",
+   "frq": "Salmon",
+   "part": "f",
+   "answer": "Not for sure. On my graph it fell, but if demand had shifted more it would have gone up.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "D_2: drawn up $2 from D_1.\nS_2: drawn up $4 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D1 crosses S1: quantity 60, price $12.\nNew equilibrium, where the student's D2 crosses their S2: quantity 50, price $15.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $12 (labeled P1, Q1).\nMarked point at quantity 50, price $15 (labeled P2, Q2)."
+  },
+  {
+   "id": "1f-4",
+   "frq": "Salmon",
+   "part": "f",
+   "answer": "No, it is indeterminate.",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "D_2: drawn up $4 from D_1.\nS_2: drawn up $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D1 crosses S1: quantity 60, price $12.\nNew equilibrium, where the student's D2 crosses their S2: quantity 70, price $15.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $12 (labeled P1, Q1).\nMarked point at quantity 70, price $15 (labeled P2, Q2)."
+  },
+  {
+   "id": "1f-5",
+   "frq": "Salmon",
+   "part": "f",
+   "answer": "Yes, quantity definitely rises because demand and supply both increased.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "D_2: drawn up $4 from D_1.\nS_2: drawn down $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D1 crosses S1: quantity 60, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $12 (labeled P1, Q1).\nMarked point at quantity 90, price $13 (labeled P2, Q2)."
+  },
+  {
+   "id": "2a-1",
+   "frq": "Strawberries",
+   "part": "a",
+   "answer": "Demand increases because people's tastes changed and they want more strawberries.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Strawberries",
+   "part": "a",
+   "answer": "Demand shifts right.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Strawberries",
+   "part": "a",
+   "answer": "Demand goes up since the report makes strawberries more popular.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-4",
+   "frq": "Strawberries",
+   "part": "a",
+   "answer": "Quantity demanded increases because people want to eat more of them.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-5",
+   "frq": "Strawberries",
+   "part": "a",
+   "answer": "Supply increases because more people want them.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Strawberries",
+   "part": "b",
+   "answer": "Supply increases (shifts right) because the weather let farmers grow more.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Strawberries",
+   "part": "b",
+   "answer": "Supply increases.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Strawberries",
+   "part": "b",
+   "answer": "Supply shifts right. The harvest is bigger so there's more to sell at every price.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-4",
+   "frq": "Strawberries",
+   "part": "b",
+   "answer": "Supply shifts left because there are so many strawberries that the price drops.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-5",
+   "frq": "Strawberries",
+   "part": "b",
+   "answer": "The supply curve moves right because of good weather (natural conditions).",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-1",
+   "frq": "Strawberries",
+   "part": "c",
+   "answer": "Quantity increases because the demand increase and the supply increase both raise quantity.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Strawberries",
+   "part": "c",
+   "answer": "Quantity goes up.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Strawberries",
+   "part": "c",
+   "answer": "Quantity rises: more demand means more is bought and more supply means more is sold.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-4",
+   "frq": "Strawberries",
+   "part": "c",
+   "answer": "Can't be sure. More demand raises quantity but less supply lowers it.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply decreases (shifts left)."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-5",
+   "frq": "Strawberries",
+   "part": "c",
+   "answer": "It is indeterminate because it depends on which shift is bigger.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Strawberries",
+   "part": "d",
+   "answer": "No. Demand increasing raises the price but supply increasing lowers it.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Strawberries",
+   "part": "d",
+   "answer": "Price falls because there are so many strawberries.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Strawberries",
+   "part": "d",
+   "answer": "No, it depends on whether demand or supply shifted more.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": true
+  },
+  {
+   "id": "2d-4",
+   "frq": "Strawberries",
+   "part": "d",
+   "answer": "No, the price is indeterminate.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": false
+  },
+  {
+   "id": "2d-5",
+   "frq": "Strawberries",
+   "part": "d",
+   "answer": "Yes, the price definitely rises because both shifts push the price up.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply decreases (shifts left)."
+   },
+   "earned": true
+  },
+  {
+   "id": "2e-1",
+   "frq": "Strawberries",
+   "part": "e",
+   "answer": "Price falls.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Strawberries",
+   "part": "e",
+   "answer": "The price decreases because the supply effect is stronger.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": true
+  },
+  {
+   "id": "2e-3",
+   "frq": "Strawberries",
+   "part": "e",
+   "answer": "Price rises.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": false
+  },
+  {
+   "id": "2e-4",
+   "frq": "Strawberries",
+   "part": "e",
+   "answer": "We still can't tell.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": false
+  },
+  {
+   "id": "2e-5",
+   "frq": "Strawberries",
+   "part": "e",
+   "answer": "Equilibrium price goes down while quantity goes up.",
+   "earlier_answers": {
+    "a": "Demand increases (shifts right).",
+    "b": "Supply increases (shifts right)."
+   },
+   "earned": true
+  },
+  {
+   "id": "3a-1",
+   "frq": "Movie tickets",
+   "part": "a",
+   "answer": "Supply increased. Price fell but quantity rose, and only more supply does that.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Movie tickets",
+   "part": "a",
+   "answer": "Supply increased.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-3",
+   "frq": "Movie tickets",
+   "part": "a",
+   "answer": "Demand decreased because the price fell.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-4",
+   "frq": "Movie tickets",
+   "part": "a",
+   "answer": "Supply shifted right, since a supply increase lowers price and raises quantity, which matches the table.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-5",
+   "frq": "Movie tickets",
+   "part": "a",
+   "answer": "Supply increased and demand increased because quantity went up.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "Movie tickets",
+   "part": "b",
+   "answer": "No. If both decreased, quantity would fall, but it went from 1,000 to 1,200.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Movie tickets",
+   "part": "b",
+   "answer": "No, because the price fell.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-3",
+   "frq": "Movie tickets",
+   "part": "b",
+   "answer": "No, both decreasing would mean fewer tickets sold.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-4",
+   "frq": "Movie tickets",
+   "part": "b",
+   "answer": "Yes, both decreasing could lower the price.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-5",
+   "frq": "Movie tickets",
+   "part": "b",
+   "answer": "No.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Movie tickets",
+   "part": "c",
+   "answer": "Both demand and supply decreased.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Movie tickets",
+   "part": "c",
+   "answer": "Demand decreased.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-3",
+   "frq": "Movie tickets",
+   "part": "c",
+   "answer": "Demand fell and supply fell by about the same amount, so the price stayed the same.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-4",
+   "frq": "Movie tickets",
+   "part": "c",
+   "answer": "Supply decreased.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-5",
+   "frq": "Movie tickets",
+   "part": "c",
+   "answer": "Demand and supply both increased.",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}
