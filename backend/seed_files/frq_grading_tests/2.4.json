@@ -1,0 +1,442 @@
+{
+ "chapter": "2.4 Shifts to Supply and Demand",
+ "source": "Owner scored blind in the \"2.4 FRQ Grading Test Answers\" doc (2026-12-06); 2b-5 was confirmed as a misclick (Earned) and 1d-1 to 1d-3, left blank, were set to the rubric, so the key matches the rubric.",
+ "items": [
+  {
+   "id": "1d-1",
+   "frq": "Avocados",
+   "part": "d",
+   "answer": "Shortage. At P1 people still want 60 avocados but sellers only supply 20.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "S_2: drawn up $4 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nThe student's S2 at the original $10 price: quantity 20, price $10.\nNew equilibrium, where D crosses the student's S2: quantity 40, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 20, price $10 (labeled P1, QS).\nMarked point at quantity 40, price $12 (labeled P2, Q2)."
+  },
+  {
+   "id": "1d-2",
+   "frq": "Avocados",
+   "part": "d",
+   "answer": "Shortage because supply decreased.",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "S_2: drawn up $4 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nThe student's S2 at the original $10 price: quantity 20, price $10.\nNew equilibrium, where D crosses the student's S2: quantity 40, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 20, price $10 (labeled P1, QS).\nMarked point at quantity 40, price $12 (labeled P2, Q2)."
+  },
+  {
+   "id": "1d-3",
+   "frq": "Avocados",
+   "part": "d",
+   "answer": "Surplus, QS is 20 and QD is 60.",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "S_2: drawn up $4 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nThe student's S2 at the original $10 price: quantity 20, price $10.\nNew equilibrium, where D crosses the student's S2: quantity 40, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 20, price $10 (labeled P1, QS).\nMarked point at quantity 40, price $12 (labeled P2, Q2)."
+  },
+  {
+   "id": "1d-4",
+   "frq": "Avocados",
+   "part": "d",
+   "answer": "shortage, QD > QS",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "S_2: drawn up $4 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nThe student's S2 at the original $10 price: quantity 20, price $10.\nNew equilibrium, where D crosses the student's S2: quantity 40, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 20, price $10 (labeled P1, QS).\nMarked point at quantity 40, price $12 (labeled P2, Q2)."
+  },
+  {
+   "id": "1d-5",
+   "frq": "Avocados",
+   "part": "d",
+   "answer": "There is a shortage.",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "S_2: drawn up $4 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nThe student's S2 at the original $10 price: quantity 20, price $10.\nNew equilibrium, where D crosses the student's S2: quantity 40, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 20, price $10 (labeled P1, QS).\nMarked point at quantity 40, price $12 (labeled P2, Q2)."
+  },
+  {
+   "id": "1d-6",
+   "frq": "Avocados",
+   "part": "d",
+   "answer": "Surplus, because at $10 sellers want to sell 80 but buyers only want 60.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "S_2: drawn down $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 80, price $10 (labeled P1, QS).\nMarked point at quantity 70, price $9 (labeled P2, Q2)."
+  },
+  {
+   "id": "1f-1",
+   "frq": "Avocados",
+   "part": "f",
+   "answer": "P2 is higher than P1 and Q2 is lower than Q1.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "S_2: drawn up $4 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nThe student's S2 at the original $10 price: quantity 20, price $10.\nNew equilibrium, where D crosses the student's S2: quantity 40, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 20, price $10 (labeled P1, QS).\nMarked point at quantity 40, price $12 (labeled P2, Q2)."
+  },
+  {
+   "id": "1f-2",
+   "frq": "Avocados",
+   "part": "f",
+   "answer": "Price goes up to $12 and quantity falls to 40",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "S_2: drawn up $4 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nThe student's S2 at the original $10 price: quantity 20, price $10.\nNew equilibrium, where D crosses the student's S2: quantity 40, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 20, price $10 (labeled P1, QS).\nMarked point at quantity 40, price $12 (labeled P2, Q2)."
+  },
+  {
+   "id": "1f-3",
+   "frq": "Avocados",
+   "part": "f",
+   "answer": "Price rises and quantity rises",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "S_2: drawn up $4 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nThe student's S2 at the original $10 price: quantity 20, price $10.\nNew equilibrium, where D crosses the student's S2: quantity 40, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 20, price $10 (labeled P1, QS).\nMarked point at quantity 40, price $12 (labeled P2, Q2)."
+  },
+  {
+   "id": "1f-4",
+   "frq": "Avocados",
+   "part": "f",
+   "answer": "The price increases because of the shortage.",
+   "earlier_answers": {},
+   "earned": false,
+   "graph_summary": "S_2: drawn up $4 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nThe student's S2 at the original $10 price: quantity 20, price $10.\nNew equilibrium, where D crosses the student's S2: quantity 40, price $12.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 20, price $10 (labeled P1, QS).\nMarked point at quantity 40, price $12 (labeled P2, Q2)."
+  },
+  {
+   "id": "1f-5",
+   "frq": "Avocados",
+   "part": "f",
+   "answer": "Price falls and quantity rises.",
+   "earlier_answers": {},
+   "earned": true,
+   "graph_summary": "S_2: drawn down $2 from S_1.\nWhere the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nOriginal equilibrium, where D crosses S1: quantity 60, price $10.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled P1, Q1).\nMarked point at quantity 80, price $10 (labeled P1, QS).\nMarked point at quantity 70, price $9 (labeled P2, Q2)."
+  },
+  {
+   "id": "2a-1",
+   "frq": "Tacos",
+   "part": "a",
+   "answer": "Demand shifts right. Tacos are normal, so with more income people buy more of them.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Tacos",
+   "part": "a",
+   "answer": "Demand increases.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Tacos",
+   "part": "a",
+   "answer": "Demand increases because people have more money and tacos are a normal good",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-4",
+   "frq": "Tacos",
+   "part": "a",
+   "answer": "Supply increases because more people work at the factory.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-5",
+   "frq": "Tacos",
+   "part": "a",
+   "answer": "Quantity demanded increases since people have more income",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-6",
+   "frq": "Tacos",
+   "part": "a",
+   "answer": "Demand shifts left because people with more money buy fancier food",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Tacos",
+   "part": "b",
+   "answer": "Shortage. At the old price people now want more tacos than the trucks are selling.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Tacos",
+   "part": "b",
+   "answer": "Shortage.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Tacos",
+   "part": "b",
+   "answer": "Surplus because demand went up",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Tacos",
+   "part": "b",
+   "answer": "Shortage because QD > QS at the old price",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-5",
+   "frq": "Tacos",
+   "part": "b",
+   "answer": "Surplus since quantity supplied is more than quantity demanded now",
+   "earlier_answers": {
+    "a": "Demand decreases because people have more money."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-1",
+   "frq": "Tacos",
+   "part": "c",
+   "answer": "Price and quantity both go up.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Tacos",
+   "part": "c",
+   "answer": "Price rises, quantity stays the same.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Tacos",
+   "part": "c",
+   "answer": "Equilibrium price increases",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Tacos",
+   "part": "c",
+   "answer": "both fall",
+   "earlier_answers": {
+    "a": "Demand decreases because people have more money.",
+    "b": "Surplus, QS > QD."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-5",
+   "frq": "Tacos",
+   "part": "c",
+   "answer": "P up Q up",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-1",
+   "frq": "Tacos",
+   "part": "d",
+   "answer": "Burritos are cheaper, so people buy them instead and taco demand falls. Price and quantity of tacos both fall.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Tacos",
+   "part": "d",
+   "answer": "Price and quantity fall.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Tacos",
+   "part": "d",
+   "answer": "Demand for tacos rises because burritos are cheaper, so price and quantity go up.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-4",
+   "frq": "Tacos",
+   "part": "d",
+   "answer": "Taco demand decreases, so price falls and quantity falls",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-5",
+   "frq": "Tacos",
+   "part": "d",
+   "answer": "People switch to burritos, so the price of tacos falls.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-1",
+   "frq": "Coffee",
+   "part": "a",
+   "answer": "Supply shifts right because labor is cheaper, so making coffee costs less.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-2",
+   "frq": "Coffee",
+   "part": "a",
+   "answer": "Supply increases.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-3",
+   "frq": "Coffee",
+   "part": "a",
+   "answer": "Demand increases because workers have more money",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3a-4",
+   "frq": "Coffee",
+   "part": "a",
+   "answer": "Supply shifts right because it's cheaper to produce coffee",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3a-5",
+   "frq": "Coffee",
+   "part": "a",
+   "answer": "Supply shifts left because baristas earn less so fewer want to work",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-1",
+   "frq": "Coffee",
+   "part": "b",
+   "answer": "Price goes down, quantity goes up.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3b-2",
+   "frq": "Coffee",
+   "part": "b",
+   "answer": "Both go up",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3b-3",
+   "frq": "Coffee",
+   "part": "b",
+   "answer": "price rises, quantity falls",
+   "earlier_answers": {
+    "a": "Supply shifts left because baristas earn less so fewer want to work."
+   },
+   "earned": true
+  },
+  {
+   "id": "3b-4",
+   "frq": "Coffee",
+   "part": "b",
+   "answer": "Price falls",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-1",
+   "frq": "Coffee",
+   "part": "c",
+   "answer": "Supply shifted left.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-2",
+   "frq": "Coffee",
+   "part": "c",
+   "answer": "Demand decreased.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-3",
+   "frq": "Coffee",
+   "part": "c",
+   "answer": "supply decreased",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3c-4",
+   "frq": "Coffee",
+   "part": "c",
+   "answer": "Supply",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3c-5",
+   "frq": "Coffee",
+   "part": "c",
+   "answer": "Demand increased",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-1",
+   "frq": "Coffee",
+   "part": "d",
+   "answer": "Some coffee shops went out of business.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-2",
+   "frq": "Coffee",
+   "part": "d",
+   "answer": "People stopped liking coffee.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-3",
+   "frq": "Coffee",
+   "part": "d",
+   "answer": "The price of coffee beans went up",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "3d-4",
+   "frq": "Coffee",
+   "part": "d",
+   "answer": "The price of coffee went up",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "3d-5",
+   "frq": "Coffee",
+   "part": "d",
+   "answer": "A study says coffee is bad for you",
+   "earlier_answers": {
+    "c": "Demand decreased."
+   },
+   "earned": true
+  },
+  {
+   "id": "3d-6",
+   "frq": "Coffee",
+   "part": "d",
+   "answer": "Baristas got a raise",
+   "earlier_answers": {},
+   "earned": true
+  }
+ ]
+}
