@@ -1,0 +1,336 @@
+{
+ "chapter": "2.6b Marginal Cost and Supply",
+ "source": "Owner scored the \"2.6b FRQ Grading Test Answers\" doc blind (2026-12-07); 1b-4, 1b-5, 2a-4, 2a-5 and 2d-3 were misclicks (key = rubric).",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Candles",
+   "part": "a",
+   "answer": "24 − 19 = $5",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Candles",
+   "part": "a",
+   "answer": "$5",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-3",
+   "frq": "Candles",
+   "part": "a",
+   "answer": "$24, because that's the total cost of 3 candles.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-4",
+   "frq": "Candles",
+   "part": "a",
+   "answer": "The 3rd candle raises total cost from $19 to $24, so the marginal cost is $5.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-5",
+   "frq": "Candles",
+   "part": "a",
+   "answer": "24 / 3 = $8",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-1",
+   "frq": "Candles",
+   "part": "b",
+   "answer": "No. He pays the $12 even if he makes zero candles, so it isn't an extra cost of making a candle. The 1st candle only adds $3.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Candles",
+   "part": "b",
+   "answer": "Yes, the rent is one of his costs so it counts.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-3",
+   "frq": "Candles",
+   "part": "b",
+   "answer": "No.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-4",
+   "frq": "Candles",
+   "part": "b",
+   "answer": "No, because the rent doesn't change no matter how many candles he makes.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-5",
+   "frq": "Candles",
+   "part": "b",
+   "answer": "No, the marginal cost of the first candle is $15 − $12 = $3.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-1",
+   "frq": "Candles",
+   "part": "c",
+   "answer": "$50 ÷ 10 = $5 per candle",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Candles",
+   "part": "c",
+   "answer": "$50",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-3",
+   "frq": "Candles",
+   "part": "c",
+   "answer": "$5",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-4",
+   "frq": "Candles",
+   "part": "c",
+   "answer": "200 − 150 = 50, and 50 / 10 candles = $5 each.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1c-5",
+   "frq": "Candles",
+   "part": "c",
+   "answer": "200 / 30 = $6.67 per candle",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-1",
+   "frq": "Candles",
+   "part": "d",
+   "answer": "The helpers get in each other's way, so each new one makes fewer candles. Sam pays each helper the same wage for less output, so each extra candle costs more.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Candles",
+   "part": "d",
+   "answer": "Because he has to pay more workers.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-3",
+   "frq": "Candles",
+   "part": "d",
+   "answer": "Because the helpers are less efficient.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-4",
+   "frq": "Candles",
+   "part": "d",
+   "answer": "With only one workspace, each added helper adds fewer candles than the last, so it takes more labor cost to make each additional candle.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-5",
+   "frq": "Candles",
+   "part": "d",
+   "answer": "Because the rent for the workspace goes up when he makes more.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-1",
+   "frq": "Car washes",
+   "part": "a",
+   "answer": "3. The third wash costs $10 more, which the $10 price covers, but the fourth costs $13.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Car washes",
+   "part": "a",
+   "answer": "3.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Car washes",
+   "part": "a",
+   "answer": "1, because only the first wash costs less than $10.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-4",
+   "frq": "Car washes",
+   "part": "a",
+   "answer": "3, because he'll keep washing cars as long as the price is at least as high as the marginal cost.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-5",
+   "frq": "Car washes",
+   "part": "a",
+   "answer": "2. He only does a wash when the price is more than the marginal cost, and only the first two cost less than $10.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Car washes",
+   "part": "b",
+   "answer": "None. The first wash costs him $6 more, and he'd only get $5, so he'd lose money.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Car washes",
+   "part": "b",
+   "answer": "0.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Car washes",
+   "part": "b",
+   "answer": "1, because he has to do at least one wash to stay open.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Car washes",
+   "part": "b",
+   "answer": "Zero, because the price is below the marginal cost of even the first car wash.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-5",
+   "frq": "Car washes",
+   "part": "b",
+   "answer": "0, because the price is too low.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Car washes",
+   "part": "c",
+   "answer": "4. Now the $13 price covers the fourth wash's $13 marginal cost, but not the fifth's $17.",
+   "earlier_answers": {
+    "a": "3. The third wash costs $10 more, which the $10 price covers, but the fourth costs $13."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Car washes",
+   "part": "c",
+   "answer": "4",
+   "earlier_answers": {
+    "a": "3. The third wash costs $10 more, which the $10 price covers, but the fourth costs $13."
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Car washes",
+   "part": "c",
+   "answer": "5, because the price went up so he supplies more.",
+   "earlier_answers": {
+    "a": "3. The third wash costs $10 more, which the $10 price covers, but the fourth costs $13."
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Car washes",
+   "part": "c",
+   "answer": "3. He only does a wash when the price is more than the marginal cost, and the 4th costs $13, not less than $13.",
+   "earlier_answers": {
+    "a": "2. He only does a wash when the price is more than the marginal cost, and only the first two cost less than $10."
+   },
+   "earned": true
+  },
+  {
+   "id": "2c-5",
+   "frq": "Car washes",
+   "part": "c",
+   "answer": "4, because a higher price means a higher quantity supplied (law of supply).",
+   "earlier_answers": {
+    "a": "3. The third wash costs $10 more, which the $10 price covers, but the fourth costs $13."
+   },
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Car washes",
+   "part": "d",
+   "answer": "Each wash's marginal cost is the minimum price he needs to do it. So reading the MC curve at any price tells you how many washes he'll supply.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Car washes",
+   "part": "d",
+   "answer": "Because both of them slope upward.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Car washes",
+   "part": "d",
+   "answer": "The marginal cost shows the price he needs to get to do each car wash.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-4",
+   "frq": "Car washes",
+   "part": "d",
+   "answer": "Because marginal cost goes up as he washes more cars.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-5",
+   "frq": "Car washes",
+   "part": "d",
+   "answer": "He will only do another wash if the price covers what it costs him, so the price has to rise to the marginal cost before he supplies more.",
+   "earlier_answers": {},
+   "earned": true
+  }
+ ]
+}
