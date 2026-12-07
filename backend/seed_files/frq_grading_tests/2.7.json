@@ -1,0 +1,411 @@
+{
+ "chapter": "2.7 Consumer Surplus, Producer Surplus, and Social Surplus",
+ "source": "Owner scored the \"2.7 FRQ Grading Test Answers\" doc blind (2026-12-07); 1e-5, 2a-2 and 2e-3 were misclicks and 2e-5 was left blank (key = rubric). Owner chose: counting Dee's or Hal's negative surplus loses the point in 2(b)/2(c), with no consistency credit in 2(d) (2b-4, 2c-5, 2d-4).",
+ "items": [
+  {
+   "id": "1d-1",
+   "frq": "Skateboards",
+   "part": "d",
+   "answer": "½ × 50 × 10 = $250",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Skateboards",
+   "part": "d",
+   "answer": "$250",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-3",
+   "frq": "Skateboards",
+   "part": "d",
+   "answer": "50 × 10 = $500",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-4",
+   "frq": "Skateboards",
+   "part": "d",
+   "answer": "The triangle has a base of 50 and a height of 18 − 8 = 10, so CS = 0.5(50)(10) = 250.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-5",
+   "frq": "Skateboards",
+   "part": "d",
+   "answer": "½ × 50 × 8 = $200",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1e-1",
+   "frq": "Skateboards",
+   "part": "e",
+   "answer": "PS = ½ × 50 × 5 = 125. 250 + 125 = $375",
+   "earlier_answers": {
+    "d": "½ × 50 × 10 = $250"
+   },
+   "earned": true
+  },
+  {
+   "id": "1e-2",
+   "frq": "Skateboards",
+   "part": "e",
+   "answer": "$250",
+   "earlier_answers": {
+    "d": "½ × 50 × 10 = $250"
+   },
+   "earned": false
+  },
+  {
+   "id": "1e-3",
+   "frq": "Skateboards",
+   "part": "e",
+   "answer": "½ × 50 × 15 = $375",
+   "earlier_answers": {
+    "d": "½ × 50 × 10 = $250"
+   },
+   "earned": true
+  },
+  {
+   "id": "1e-4",
+   "frq": "Skateboards",
+   "part": "e",
+   "answer": "$375",
+   "earlier_answers": {
+    "d": "½ × 50 × 10 = $250"
+   },
+   "earned": false
+  },
+  {
+   "id": "1e-5",
+   "frq": "Skateboards",
+   "part": "e",
+   "answer": "PS = ½ × 50 × 5 = 125, so social surplus = 500 + 125 = $625",
+   "earlier_answers": {
+    "d": "50 × 10 = $500"
+   },
+   "earned": true
+  },
+  {
+   "id": "1f-1",
+   "frq": "Skateboards",
+   "part": "f",
+   "answer": "30. Sellers would like to sell 90, but people only buy 30 at $12.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1f-2",
+   "frq": "Skateboards",
+   "part": "f",
+   "answer": "90, because that's how many skateboards are supplied at $12.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1f-3",
+   "frq": "Skateboards",
+   "part": "f",
+   "answer": "30.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1f-4",
+   "frq": "Skateboards",
+   "part": "f",
+   "answer": "30, because quantity demanded is only 30 and you can't sell what people won't buy.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1f-5",
+   "frq": "Skateboards",
+   "part": "f",
+   "answer": "60, because that's the difference between 90 and 30.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1g-1",
+   "frq": "Skateboards",
+   "part": "g",
+   "answer": "Less. Only 30 get sold instead of 50, so the surplus from those 20 trades is gone.",
+   "earlier_answers": {
+    "f": "30. Sellers would like to sell 90, but people only buy 30 at $12."
+   },
+   "earned": true
+  },
+  {
+   "id": "1g-2",
+   "frq": "Skateboards",
+   "part": "g",
+   "answer": "Less, because the price is higher.",
+   "earlier_answers": {
+    "f": "30. Sellers would like to sell 90, but people only buy 30 at $12."
+   },
+   "earned": false
+  },
+  {
+   "id": "1g-3",
+   "frq": "Skateboards",
+   "part": "g",
+   "answer": "Less, because social surplus is maximized at equilibrium.",
+   "earlier_answers": {
+    "f": "30. Sellers would like to sell 90, but people only buy 30 at $12."
+   },
+   "earned": true
+  },
+  {
+   "id": "1g-4",
+   "frq": "Skateboards",
+   "part": "g",
+   "answer": "Equal, because whatever consumers lose, producers gain.",
+   "earlier_answers": {
+    "f": "30. Sellers would like to sell 90, but people only buy 30 at $12."
+   },
+   "earned": false
+  },
+  {
+   "id": "1g-5",
+   "frq": "Skateboards",
+   "part": "g",
+   "answer": "Less.",
+   "earlier_answers": {
+    "f": "30. Sellers would like to sell 90, but people only buy 30 at $12."
+   },
+   "earned": false
+  },
+  {
+   "id": "1g-6",
+   "frq": "Skateboards",
+   "part": "g",
+   "answer": "Less, because consumer surplus falls when the price goes up to $12.",
+   "earlier_answers": {
+    "f": "30. Sellers would like to sell 90, but people only buy 30 at $12."
+   },
+   "earned": true
+  },
+  {
+   "id": "2a-1",
+   "frq": "Used game consoles",
+   "part": "a",
+   "answer": "$200 and 3. At $200 three people will buy and three will sell.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Used game consoles",
+   "part": "a",
+   "answer": "$200, 3.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Used game consoles",
+   "part": "a",
+   "answer": "$150, because that's in the middle.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-4",
+   "frq": "Used game consoles",
+   "part": "a",
+   "answer": "Price $200, quantity 3, because quantity demanded (Ana, Ben, Cal) equals quantity supplied (Eli, Fay, Gus).",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-5",
+   "frq": "Used game consoles",
+   "part": "a",
+   "answer": "$200 and 4, because all four buyers and all four sellers trade.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Used game consoles",
+   "part": "b",
+   "answer": "120 + 60 + 0 = $180",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Used game consoles",
+   "part": "b",
+   "answer": "$180",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Used game consoles",
+   "part": "b",
+   "answer": "320 − 200 = $120",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Used game consoles",
+   "part": "b",
+   "answer": "120 + 60 + 0 − 60 = $120",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-5",
+   "frq": "Used game consoles",
+   "part": "b",
+   "answer": "(320 + 260 + 200) ÷ 3 − 200 = $60",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Used game consoles",
+   "part": "c",
+   "answer": "120 + 50 + 0 = $170",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Used game consoles",
+   "part": "c",
+   "answer": "$170",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Used game consoles",
+   "part": "c",
+   "answer": "200 − 80 = $120",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Used game consoles",
+   "part": "c",
+   "answer": "(200 − 80) + (200 − 150) = $170",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-5",
+   "frq": "Used game consoles",
+   "part": "c",
+   "answer": "120 + 50 + 0 − 70 = $100",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Used game consoles",
+   "part": "d",
+   "answer": "180 + 170 = $350",
+   "earlier_answers": {
+    "b": "120 + 60 + 0 = $180",
+    "c": "120 + 50 + 0 = $170"
+   },
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Used game consoles",
+   "part": "d",
+   "answer": "$350",
+   "earlier_answers": {
+    "b": "120 + 60 + 0 = $180",
+    "c": "120 + 50 + 0 = $170"
+   },
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Used game consoles",
+   "part": "d",
+   "answer": "180 − 170 = $10",
+   "earlier_answers": {
+    "b": "120 + 60 + 0 = $180",
+    "c": "120 + 50 + 0 = $170"
+   },
+   "earned": false
+  },
+  {
+   "id": "2d-4",
+   "frq": "Used game consoles",
+   "part": "d",
+   "answer": "120 + 170 = $290",
+   "earlier_answers": {
+    "b": "120 + 60 + 0 − 60 = $120",
+    "c": "120 + 50 + 0 = $170"
+   },
+   "earned": false
+  },
+  {
+   "id": "2d-5",
+   "frq": "Used game consoles",
+   "part": "d",
+   "answer": "320 + 260 + 200 = $780",
+   "earlier_answers": {
+    "b": "120 + 60 + 0 = $180",
+    "c": "120 + 50 + 0 = $170"
+   },
+   "earned": false
+  },
+  {
+   "id": "2e-1",
+   "frq": "Used game consoles",
+   "part": "e",
+   "answer": "2. Three buyers want one, but only Eli and Fay will sell for $150.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Used game consoles",
+   "part": "e",
+   "answer": "3, because Ana, Ben and Cal want to buy.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-3",
+   "frq": "Used game consoles",
+   "part": "e",
+   "answer": "2.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-4",
+   "frq": "Used game consoles",
+   "part": "e",
+   "answer": "Only 2, since quantity supplied is 2 and you can only buy what's for sale.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-5",
+   "frq": "Used game consoles",
+   "part": "e",
+   "answer": "4, because more people want to buy at a lower price.",
+   "earlier_answers": {},
+   "earned": false
+  }
+ ]
+}
