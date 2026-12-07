@@ -1,0 +1,416 @@
+{
+ "chapter": "5.1 Introduction to Market Failure",
+ "source": "Made-up answers scored blind by the site owner on 2026-12-07 (5.1 FRQ Grading Test Answers doc). Owner confirmed 1a-3, 1d-2, 2f-3 and 2f-4 were misclicks (Earned, per the rubric). Rubrics made explicit after the test: 1(a) \"MB does not equal MC\" earns (1a-5); 2(e) \"market power\" without naming monopoly does not earn (2e-5).",
+ "items": [
+  {
+   "id": "1a-1",
+   "frq": "Market failure and efficiency",
+   "part": "a",
+   "answer": "When the free market doesn't allocate resources efficiently, so the quantity it makes isn't allocatively efficient.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-2",
+   "frq": "Market failure and efficiency",
+   "part": "a",
+   "answer": "When the market produces too much or too little of something.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-3",
+   "frq": "Market failure and efficiency",
+   "part": "a",
+   "answer": "Market failure is when the market makes more or less than the socially optimal amount.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1a-4",
+   "frq": "Market failure and efficiency",
+   "part": "a",
+   "answer": "When a company goes bankrupt.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1a-5",
+   "frq": "Market failure and efficiency",
+   "part": "a",
+   "answer": "When MB doesn't equal MC at the quantity the market produces.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-1",
+   "frq": "Market failure and efficiency",
+   "part": "b",
+   "answer": "MB = MC",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-2",
+   "frq": "Market failure and efficiency",
+   "part": "b",
+   "answer": "Marginal benefit equals marginal cost for the last unit.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1b-3",
+   "frq": "Market failure and efficiency",
+   "part": "b",
+   "answer": "MB > MC",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-4",
+   "frq": "Market failure and efficiency",
+   "part": "b",
+   "answer": "When supply equals demand.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1b-5",
+   "frq": "Market failure and efficiency",
+   "part": "b",
+   "answer": "When marginal benefit is as high as possible.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-1",
+   "frq": "Market failure and efficiency",
+   "part": "c",
+   "answer": "Too little. MB > MC means another unit adds more benefit than it costs.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1c-2",
+   "frq": "Market failure and efficiency",
+   "part": "c",
+   "answer": "Too little.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-3",
+   "frq": "Market failure and efficiency",
+   "part": "c",
+   "answer": "Too much, because MB is higher than MC.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1c-4",
+   "frq": "Market failure and efficiency",
+   "part": "c",
+   "answer": "Underallocated, since society values the next unit more than it costs to make.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1c-5",
+   "frq": "Market failure and efficiency",
+   "part": "c",
+   "answer": "Too little because the market isn't at equilibrium.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-1",
+   "frq": "Market failure and efficiency",
+   "part": "d",
+   "answer": "Social surplus decreases and there's deadweight loss.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Market failure and efficiency",
+   "part": "d",
+   "answer": "It isn't maximized.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "1d-3",
+   "frq": "Market failure and efficiency",
+   "part": "d",
+   "answer": "Consumer surplus goes up.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-4",
+   "frq": "Market failure and efficiency",
+   "part": "d",
+   "answer": "Social surplus increases because more is produced.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "1d-5",
+   "frq": "Market failure and efficiency",
+   "part": "d",
+   "answer": "There is deadweight loss.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-1",
+   "frq": "Five problems in Maple Falls",
+   "part": "a",
+   "answer": "Positive externality, too little.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Five problems in Maple Falls",
+   "part": "a",
+   "answer": "Positive externality.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Five problems in Maple Falls",
+   "part": "a",
+   "answer": "Negative externality, too little.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-4",
+   "frq": "Five problems in Maple Falls",
+   "part": "a",
+   "answer": "Positive externality, underproduced.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-5",
+   "frq": "Five problems in Maple Falls",
+   "part": "a",
+   "answer": "Public good, too little.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Five problems in Maple Falls",
+   "part": "b",
+   "answer": "Negative externality, too much.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Five problems in Maple Falls",
+   "part": "b",
+   "answer": "Negative externality, too little.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Five problems in Maple Falls",
+   "part": "b",
+   "answer": "Externality, too much.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Five problems in Maple Falls",
+   "part": "b",
+   "answer": "Negative externality of consumption, overallocated.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-5",
+   "frq": "Five problems in Maple Falls",
+   "part": "b",
+   "answer": "Positive externality for the person setting them off, too much.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Five problems in Maple Falls",
+   "part": "c",
+   "answer": "Public good, too little.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Five problems in Maple Falls",
+   "part": "c",
+   "answer": "Public good, too much.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Five problems in Maple Falls",
+   "part": "c",
+   "answer": "Common access resource, too little.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Five problems in Maple Falls",
+   "part": "c",
+   "answer": "It's non-rival and non-excludable, so it's a public good and private firms won't build enough.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-5",
+   "frq": "Five problems in Maple Falls",
+   "part": "c",
+   "answer": "Free rider problem, too little.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Five problems in Maple Falls",
+   "part": "d",
+   "answer": "Common access resource, too much.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Five problems in Maple Falls",
+   "part": "d",
+   "answer": "Tragedy of the commons, the lake gets overfished.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-3",
+   "frq": "Five problems in Maple Falls",
+   "part": "d",
+   "answer": "Public good, too much.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-4",
+   "frq": "Five problems in Maple Falls",
+   "part": "d",
+   "answer": "Common access resource, too little fish.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-5",
+   "frq": "Five problems in Maple Falls",
+   "part": "d",
+   "answer": "Negative externality, too much.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-1",
+   "frq": "Five problems in Maple Falls",
+   "part": "e",
+   "answer": "Monopoly, too little.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-2",
+   "frq": "Five problems in Maple Falls",
+   "part": "e",
+   "answer": "Monopoly, too much.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-3",
+   "frq": "Five problems in Maple Falls",
+   "part": "e",
+   "answer": "Monopoly.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2e-4",
+   "frq": "Five problems in Maple Falls",
+   "part": "e",
+   "answer": "Only one seller, so it's a monopoly. It charges more and sells less than a competitive market would.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2e-5",
+   "frq": "Five problems in Maple Falls",
+   "part": "e",
+   "answer": "Market power, underproduced.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2f-1",
+   "frq": "Five problems in Maple Falls",
+   "part": "f",
+   "answer": "Students only think about their own benefit, not that classmates won't get sick, so fewer get shots than is best for society.",
+   "earlier_answers": {
+    "a": "Positive externality, too little."
+   },
+   "earned": true
+  },
+  {
+   "id": "2f-2",
+   "frq": "Five problems in Maple Falls",
+   "part": "f",
+   "answer": "Because flu shots cost money.",
+   "earlier_answers": {
+    "a": "Positive externality, too little."
+   },
+   "earned": false
+  },
+  {
+   "id": "2f-3",
+   "frq": "Five problems in Maple Falls",
+   "part": "f",
+   "answer": "People don't think about the external benefit when they decide.",
+   "earlier_answers": {
+    "a": "Positive externality, too little."
+   },
+   "earned": true
+  },
+  {
+   "id": "2f-4",
+   "frq": "Five problems in Maple Falls",
+   "part": "f",
+   "answer": "Because the market doesn't count the benefit to the classmates.",
+   "earlier_answers": {
+    "a": "Positive externality, too little."
+   },
+   "earned": true
+  },
+  {
+   "id": "2f-5",
+   "frq": "Five problems in Maple Falls",
+   "part": "f",
+   "answer": "Because it's a positive externality.",
+   "earlier_answers": {
+    "a": "Positive externality, too little."
+   },
+   "earned": false
+  }
+ ]
+}
