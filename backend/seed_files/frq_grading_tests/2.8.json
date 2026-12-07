@@ -1,0 +1,357 @@
+{
+ "chapter": "2.8 Allocative Efficiency",
+ "source": "Owner skipped blind scoring of the \"2.8 FRQ Grading Test Answers\" doc (\"assume all my answers match the rubric\", 2026-12-07): key = rubric calls. Owner then confirmed: 1d-6 Earned, 2a-4 Earned, 2c-5 Not earned (rubrics updated to say so).",
+ "items": [
+  {
+   "id": "1d-1",
+   "frq": "Bagels",
+   "part": "d",
+   "answer": "No. MB is $12 and MC is $7, so MB > MC. It would need MB = MC.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "1d-2",
+   "frq": "Bagels",
+   "part": "d",
+   "answer": "No, because it isn't at the equilibrium quantity of 60.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": false
+  },
+  {
+   "id": "1d-3",
+   "frq": "Bagels",
+   "part": "d",
+   "answer": "No, the marginal benefit of the 40th bagel is bigger than the marginal cost.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "1d-4",
+   "frq": "Bagels",
+   "part": "d",
+   "answer": "Yes, because at 40 bagels both MB and MC are shown on the graph.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": false
+  },
+  {
+   "id": "1d-5",
+   "frq": "Bagels",
+   "part": "d",
+   "answer": "No. MC is less than MB, so it's not efficient.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "1d-6",
+   "frq": "Bagels",
+   "part": "d",
+   "answer": "No, MB and MC aren't equal there.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "1e-1",
+   "frq": "Bagels",
+   "part": "e",
+   "answer": "Underallocated. MB > MC, so society would gain from making more bagels.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "1e-2",
+   "frq": "Bagels",
+   "part": "e",
+   "answer": "Overallocated, because MB is greater than MC.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": false
+  },
+  {
+   "id": "1e-3",
+   "frq": "Bagels",
+   "part": "e",
+   "answer": "Underallocated.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": false
+  },
+  {
+   "id": "1e-4",
+   "frq": "Bagels",
+   "part": "e",
+   "answer": "Too few bagels are being made, since the benefit of the 40th bagel ($12) is more than it costs to make ($7).",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "1e-5",
+   "frq": "Bagels",
+   "part": "e",
+   "answer": "Underallocated, because 40 is less than the equilibrium quantity of 60.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": false
+  },
+  {
+   "id": "1f-1",
+   "frq": "Bagels",
+   "part": "f",
+   "answer": "MB = $8, MC = $13. Overallocated.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "1f-2",
+   "frq": "Bagels",
+   "part": "f",
+   "answer": "MB is $13 and MC is $8, so it's overallocated.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": false
+  },
+  {
+   "id": "1f-3",
+   "frq": "Bagels",
+   "part": "f",
+   "answer": "Overallocated because MC is bigger than MB.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": false
+  },
+  {
+   "id": "1f-4",
+   "frq": "Bagels",
+   "part": "f",
+   "answer": "The 80th bagel gives $8 of benefit but costs $13 to make, so too many bagels are made. Resources are overallocated.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "1f-5",
+   "frq": "Bagels",
+   "part": "f",
+   "answer": "MB $8, MC $13, underallocated.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": false
+  },
+  {
+   "id": "1g-1",
+   "frq": "Bagels",
+   "part": "g",
+   "answer": "60, because that's where MB = MC = $10.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "1g-2",
+   "frq": "Bagels",
+   "part": "g",
+   "answer": "60.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": false
+  },
+  {
+   "id": "1g-3",
+   "frq": "Bagels",
+   "part": "g",
+   "answer": "60, because it's the equilibrium quantity.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "1g-4",
+   "frq": "Bagels",
+   "part": "g",
+   "answer": "40, because consumers get the most benefit there.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": false
+  },
+  {
+   "id": "1g-5",
+   "frq": "Bagels",
+   "part": "g",
+   "answer": "Q_E, where demand crosses supply.",
+   "earlier_answers": {},
+   "graph_summary": "Where the curves meet these prices and quantities (computed from the curves, not labels the student placed):\nEquilibrium, where Demand crosses Supply: quantity 60, price $10.\nDemand (marginal benefit) at 40 bagels: quantity 40, price $12.\nSupply (marginal cost) at 40 bagels: quantity 40, price $7.\nPoints the student marked, with the axis labels the student placed at those values:\nMarked point at quantity 60, price $10 (labeled PE, QE).\nMarked point at quantity 40, price $12 (labeled MB, Q1).\nMarked point at quantity 40, price $7 (labeled MC, Q1).",
+   "earned": true
+  },
+  {
+   "id": "2a-1",
+   "frq": "Kayak tours",
+   "part": "a",
+   "answer": "4 tours, because MB = MC = $11 for the 4th one.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-2",
+   "frq": "Kayak tours",
+   "part": "a",
+   "answer": "4",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-3",
+   "frq": "Kayak tours",
+   "part": "a",
+   "answer": "1, because that's where marginal benefit is highest.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2a-4",
+   "frq": "Kayak tours",
+   "part": "a",
+   "answer": "4. After the 4th, each tour costs more to make than it's worth to buyers.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2a-5",
+   "frq": "Kayak tours",
+   "part": "a",
+   "answer": "3, because MB is still more than MC.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-1",
+   "frq": "Kayak tours",
+   "part": "b",
+   "answer": "Yes, the 3rd tour has MB $14 and MC $9, so MB > MC.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-2",
+   "frq": "Kayak tours",
+   "part": "b",
+   "answer": "Yes, because people want more tours.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-3",
+   "frq": "Kayak tours",
+   "part": "b",
+   "answer": "No, because marginal cost keeps going up.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2b-4",
+   "frq": "Kayak tours",
+   "part": "b",
+   "answer": "Yes. At 2 tours MB ($17) is more than MC ($7), so not enough are being sold.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2b-5",
+   "frq": "Kayak tours",
+   "part": "b",
+   "answer": "Yes, because it's not yet at the efficient quantity of 4.",
+   "earlier_answers": {
+    "a": "4, because MB = MC for the 4th tour."
+   },
+   "earned": false
+  },
+  {
+   "id": "2c-1",
+   "frq": "Kayak tours",
+   "part": "c",
+   "answer": "Overallocated, the 6th tour's MC is $15 but its MB is only $5.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-2",
+   "frq": "Kayak tours",
+   "part": "c",
+   "answer": "Underallocated, because MB is less than MC.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-3",
+   "frq": "Kayak tours",
+   "part": "c",
+   "answer": "Overallocated.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2c-4",
+   "frq": "Kayak tours",
+   "part": "c",
+   "answer": "Too many tours are sold. The 6th costs more to provide ($15) than it's worth to customers ($5).",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2c-5",
+   "frq": "Kayak tours",
+   "part": "c",
+   "answer": "Overallocated, because 6 is more than the efficient 4 tours.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-1",
+   "frq": "Kayak tours",
+   "part": "d",
+   "answer": "Demand is the MB curve and supply is the MC curve, so at equilibrium where they cross, MB = MC.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-2",
+   "frq": "Kayak tours",
+   "part": "d",
+   "answer": "Because the market goes to equilibrium.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-3",
+   "frq": "Kayak tours",
+   "part": "d",
+   "answer": "Because companies want to maximize profit.",
+   "earlier_answers": {},
+   "earned": false
+  },
+  {
+   "id": "2d-4",
+   "frq": "Kayak tours",
+   "part": "d",
+   "answer": "At equilibrium the marginal benefit to buyers equals the marginal cost to sellers, so it's allocatively efficient.",
+   "earlier_answers": {},
+   "earned": true
+  },
+  {
+   "id": "2d-5",
+   "frq": "Kayak tours",
+   "part": "d",
+   "answer": "If MB > MC, buyers would pay more so more would be sold, and if MC > MB sellers would cut back, so the market ends up where MB = MC.",
+   "earlier_answers": {},
+   "earned": true
+  }
+ ]
+}
